@@ -1,0 +1,9 @@
+question,mevs,gamma,dBIC_vs_best,LR_vs_null,note
+Q1,MEV_GB_Unemployment_yoy | MEV_US_House prices_yoy,[ 0.801 -0.431],0.0,69.47486345860489,
+Q2,MEV_US_GDP_yoy_4QMA | MEV_EU_Government debt_yoy,[-0.7    0.397],0.0,76.97223247730199,
+Q3,MEV_EU_Unemployment_yoy,[0.776],0.0,47.25799717523478,
+Q4,MEV_GB_Retail sales_yoy_4QMA | MEV_US_CPI_yoy,[-0.37   0.314],0.0,29.211651172463462,
+Q5,MEV_US_Retail sales_yoy | MEV_US_Real income_yoy_lag_1,[-0.522 -0.397],0.0,54.45030232465342,
+Q6,MEV_EU_GDP_yoy | MEV_US_GDP_yoy_lag_1,[-0.54  -0.233],0.0,57.837879771546795,
+Q7,MEV_US_Unemployment_yoy_4QMA | MEV_GB_Retail sales_yoy,[ 0.709 -0.245],0.0,56.10896922116808,
+Q8,MEV_GB_Real income_yoy_lag_1,[-0.584],0.0,37.490434395105694,

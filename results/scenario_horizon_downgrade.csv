@@ -1,0 +1,25 @@
+scenario_name,scenario,expected_downgrade_rate
+Adverse (about 1-in-5),Q+1,0.09011527288029074
+Adverse (about 1-in-5),Q+2,0.11577817741736686
+Adverse (about 1-in-5),Q+3,0.14682303350157583
+Adverse (about 1-in-5),Q+4,0.14682303350157583
+Adverse (about 1-in-5),Q+5,0.14682303350157583
+Adverse (about 1-in-5),Q+6,0.14682303350157583
+Baseline,Q+1,0.05605003208414052
+Baseline,Q+2,0.05605003208414052
+Baseline,Q+3,0.05605003208414052
+Baseline,Q+4,0.05605003208414052
+Baseline,Q+5,0.05605003208414052
+Baseline,Q+6,0.05605003208414052
+Extreme (about 1-in-20),Q+1,0.18005701820908368
+Extreme (about 1-in-20),Q+2,0.3073552632667511
+Extreme (about 1-in-20),Q+3,0.4292346958518865
+Extreme (about 1-in-20),Q+4,0.4292346958518865
+Extreme (about 1-in-20),Q+5,0.4292346958518865
+Extreme (about 1-in-20),Q+6,0.4292346958518865
+Severe (about 1-in-10),Q+1,0.13091424965889292
+Severe (about 1-in-10),Q+2,0.20297083653887846
+Severe (about 1-in-10),Q+3,0.2887437246574843
+Severe (about 1-in-10),Q+4,0.2887437246574843
+Severe (about 1-in-10),Q+5,0.2887437246574843
+Severe (about 1-in-10),Q+6,0.2887437246574843

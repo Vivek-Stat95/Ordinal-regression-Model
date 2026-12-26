@@ -1,0 +1,3 @@
+ranking,obligor_questions,actual_downgrades,allocated_downgrades,base_rate,precision_of_allocated,AUC_risk_score
+random order,12759,1948,2714,0.1526765420487499,0.20486366985998525,0.5104708357542141
+risk score,12759,1948,2714,0.1526765420487499,0.24649963154016213,0.5575134326833059

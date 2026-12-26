@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qordinal"
+version = "1.0.0"
+description = "Ordinal transition models with macroeconomic drivers and a common stress factor"
+requires-python = ">=3.10"
+dependencies = ["numpy", "scipy", "pandas"]
+
+[tool.setuptools]
+packages = ["qordinal"]

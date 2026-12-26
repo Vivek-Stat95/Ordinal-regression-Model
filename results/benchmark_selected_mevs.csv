@@ -1,0 +1,41 @@
+model,question,mevs
+B0 pooled matrix,Q1,
+B0 pooled matrix,Q2,
+B0 pooled matrix,Q3,
+B0 pooled matrix,Q4,
+B0 pooled matrix,Q5,
+B0 pooled matrix,Q6,
+B0 pooled matrix,Q7,
+B0 pooled matrix,Q8,
+B1 two-stage OLS,Q1,MEV_GB_Unemployment_yoy | MEV_US_Retail sales_yoy
+B1 two-stage OLS,Q2,MEV_US_GDP_yoy_lag_1 | MEV_US_Retail sales_yoy_lag_1
+B1 two-stage OLS,Q3,MEV_EU_Unemployment_yoy | MEV_GB_Oil_yoy
+B1 two-stage OLS,Q4,MEV_US_Policy rate_yoy | MEV_GB_Retail sales_yoy
+B1 two-stage OLS,Q5,MEV_US_House prices_yoy_4QMA | MEV_US_Retail sales_yoy
+B1 two-stage OLS,Q6,MEV_US_GDP_yoy_lag_1 | MEV_EU_GDP_yoy_lag_1
+B1 two-stage OLS,Q7,MEV_US_Unemployment_yoy_4QMA | MEV_EU_Equity_yoy_lag_1
+B1 two-stage OLS,Q8,MEV_GB_Real income_yoy_lag_1 | MEV_US_Unemployment_yoy_4QMA_lag_2
+B2 per-question RE,Q1,MEV_GB_Unemployment_yoy | MEV_US_Retail sales_yoy
+B2 per-question RE,Q2,MEV_US_Retail sales_yoy_lag_1 | MEV_EU_Policy rate_yoy_4QMA_lag_2
+B2 per-question RE,Q3,MEV_EU_Unemployment_yoy
+B2 per-question RE,Q4,MEV_US_Policy rate_yoy | MEV_GB_Retail sales_yoy
+B2 per-question RE,Q5,MEV_US_Retail sales_yoy_4QMA
+B2 per-question RE,Q6,MEV_US_GDP_yoy_lag_1 | MEV_EU_GDP_yoy_lag_1
+B2 per-question RE,Q7,MEV_EU_Policy rate_yoy_4QMA | MEV_EU_Oil_yoy
+B2 per-question RE,Q8,MEV_GB_Real income_yoy_lag_1 | MEV_US_Retail sales_yoy_lag_1
+B3 shared thresholds,Q1,MEV_GB_Unemployment_yoy | MEV_US_Retail sales_yoy
+B3 shared thresholds,Q2,MEV_US_Retail sales_yoy_lag_1 | MEV_EU_Policy rate_yoy_4QMA_lag_2
+B3 shared thresholds,Q3,MEV_EU_Unemployment_yoy
+B3 shared thresholds,Q4,MEV_US_Policy rate_yoy | MEV_GB_Retail sales_yoy
+B3 shared thresholds,Q5,MEV_US_Retail sales_yoy_4QMA
+B3 shared thresholds,Q6,MEV_US_GDP_yoy_lag_1 | MEV_EU_GDP_yoy_lag_1
+B3 shared thresholds,Q7,MEV_EU_Policy rate_yoy_4QMA | MEV_EU_Oil_yoy
+B3 shared thresholds,Q8,MEV_GB_Real income_yoy_lag_1 | MEV_US_Retail sales_yoy_lag_1
+B4 joint (proposed),Q1,MEV_GB_Unemployment_yoy | MEV_US_Retail sales_yoy
+B4 joint (proposed),Q2,MEV_US_Retail sales_yoy_lag_1 | MEV_EU_Policy rate_yoy_4QMA_lag_2
+B4 joint (proposed),Q3,MEV_EU_Unemployment_yoy
+B4 joint (proposed),Q4,MEV_US_Policy rate_yoy | MEV_GB_Retail sales_yoy
+B4 joint (proposed),Q5,MEV_US_Retail sales_yoy_4QMA
+B4 joint (proposed),Q6,MEV_US_GDP_yoy_lag_1 | MEV_EU_GDP_yoy_lag_1
+B4 joint (proposed),Q7,MEV_EU_Policy rate_yoy_4QMA | MEV_EU_Oil_yoy
+B4 joint (proposed),Q8,MEV_GB_Real income_yoy_lag_1 | MEV_US_Unemployment_yoy_4QMA_lag_2

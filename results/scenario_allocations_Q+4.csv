@@ -1,0 +1,6401 @@
+obligor_id,question,current_rating,scenario_name,allocated_response
+1,Q1,2,Baseline,1
+2,Q1,2,Baseline,2
+3,Q1,3,Baseline,3
+4,Q1,1,Baseline,1
+5,Q1,2,Baseline,2
+6,Q1,3,Baseline,3
+7,Q1,3,Baseline,3
+8,Q1,3,Baseline,3
+9,Q1,4,Baseline,4
+10,Q1,2,Baseline,2
+11,Q1,2,Baseline,2
+12,Q1,2,Baseline,1
+13,Q1,2,Baseline,2
+14,Q1,3,Baseline,3
+15,Q1,3,Baseline,3
+16,Q1,1,Baseline,1
+17,Q1,4,Baseline,4
+18,Q1,4,Baseline,4
+19,Q1,1,Baseline,1
+20,Q1,1,Baseline,1
+21,Q1,3,Baseline,2
+22,Q1,3,Baseline,3
+23,Q1,3,Baseline,1
+24,Q1,2,Baseline,2
+25,Q1,2,Baseline,2
+26,Q1,2,Baseline,2
+27,Q1,4,Baseline,4
+28,Q1,2,Baseline,2
+29,Q1,3,Baseline,3
+30,Q1,2,Baseline,2
+31,Q1,4,Baseline,4
+32,Q1,2,Baseline,2
+33,Q1,1,Baseline,1
+34,Q1,1,Baseline,1
+35,Q1,3,Baseline,3
+36,Q1,4,Baseline,4
+37,Q1,1,Baseline,1
+38,Q1,2,Baseline,2
+39,Q1,1,Baseline,1
+40,Q1,2,Baseline,2
+41,Q1,3,Baseline,3
+42,Q1,2,Baseline,1
+43,Q1,1,Baseline,1
+44,Q1,1,Baseline,1
+45,Q1,1,Baseline,1
+46,Q1,3,Baseline,3
+47,Q1,3,Baseline,3
+48,Q1,1,Baseline,1
+49,Q1,2,Baseline,2
+50,Q1,1,Baseline,1
+51,Q1,3,Baseline,2
+52,Q1,1,Baseline,1
+53,Q1,1,Baseline,1
+54,Q1,1,Baseline,1
+55,Q1,3,Baseline,3
+56,Q1,2,Baseline,2
+57,Q1,2,Baseline,2
+58,Q1,1,Baseline,1
+59,Q1,2,Baseline,2
+60,Q1,4,Baseline,3
+61,Q1,3,Baseline,3
+62,Q1,3,Baseline,3
+63,Q1,3,Baseline,3
+64,Q1,3,Baseline,3
+65,Q1,3,Baseline,3
+66,Q1,1,Baseline,1
+67,Q1,4,Baseline,4
+68,Q1,3,Baseline,3
+69,Q1,4,Baseline,4
+70,Q1,2,Baseline,2
+71,Q1,1,Baseline,1
+72,Q1,4,Baseline,4
+73,Q1,4,Baseline,4
+74,Q1,1,Baseline,1
+75,Q1,1,Baseline,1
+76,Q1,1,Baseline,1
+77,Q1,1,Baseline,1
+78,Q1,2,Baseline,2
+79,Q1,4,Baseline,4
+80,Q1,2,Baseline,2
+81,Q1,2,Baseline,2
+82,Q1,3,Baseline,4
+83,Q1,3,Baseline,3
+84,Q1,3,Baseline,3
+85,Q1,4,Baseline,4
+86,Q1,4,Baseline,4
+87,Q1,1,Baseline,1
+88,Q1,4,Baseline,3
+89,Q1,1,Baseline,1
+90,Q1,3,Baseline,4
+91,Q1,4,Baseline,4
+92,Q1,3,Baseline,3
+93,Q1,3,Baseline,3
+94,Q1,3,Baseline,3
+95,Q1,3,Baseline,3
+96,Q1,3,Baseline,3
+97,Q1,3,Baseline,3
+98,Q1,1,Baseline,1
+99,Q1,2,Baseline,2
+100,Q1,2,Baseline,2
+101,Q1,1,Baseline,1
+102,Q1,1,Baseline,2
+103,Q1,1,Baseline,1
+104,Q1,3,Baseline,3
+105,Q1,4,Baseline,4
+106,Q1,1,Baseline,1
+107,Q1,1,Baseline,1
+108,Q1,2,Baseline,2
+109,Q1,3,Baseline,3
+110,Q1,4,Baseline,4
+111,Q1,2,Baseline,2
+112,Q1,3,Baseline,3
+113,Q1,4,Baseline,4
+114,Q1,4,Baseline,3
+115,Q1,4,Baseline,2
+116,Q1,2,Baseline,4
+117,Q1,3,Baseline,3
+118,Q1,4,Baseline,4
+119,Q1,1,Baseline,1
+120,Q1,2,Baseline,2
+121,Q1,2,Baseline,2
+122,Q1,4,Baseline,4
+123,Q1,2,Baseline,2
+124,Q1,3,Baseline,3
+125,Q1,3,Baseline,4
+126,Q1,2,Baseline,3
+127,Q1,4,Baseline,4
+128,Q1,4,Baseline,4
+129,Q1,4,Baseline,4
+130,Q1,2,Baseline,2
+131,Q1,3,Baseline,3
+132,Q1,2,Baseline,3
+133,Q1,2,Baseline,2
+134,Q1,1,Baseline,1
+135,Q1,3,Baseline,3
+136,Q1,4,Baseline,4
+137,Q1,1,Baseline,1
+138,Q1,3,Baseline,3
+139,Q1,4,Baseline,4
+140,Q1,1,Baseline,1
+141,Q1,1,Baseline,1
+142,Q1,4,Baseline,4
+143,Q1,3,Baseline,3
+144,Q1,3,Baseline,4
+145,Q1,4,Baseline,4
+146,Q1,3,Baseline,2
+147,Q1,1,Baseline,1
+148,Q1,4,Baseline,4
+149,Q1,1,Baseline,1
+150,Q1,2,Baseline,2
+151,Q1,1,Baseline,2
+152,Q1,2,Baseline,2
+153,Q1,2,Baseline,2
+154,Q1,1,Baseline,1
+155,Q1,4,Baseline,4
+156,Q1,1,Baseline,1
+157,Q1,3,Baseline,2
+158,Q1,1,Baseline,1
+159,Q1,3,Baseline,3
+160,Q1,3,Baseline,3
+161,Q1,4,Baseline,4
+162,Q1,3,Baseline,3
+163,Q1,3,Baseline,3
+164,Q1,3,Baseline,3
+165,Q1,2,Baseline,2
+166,Q1,3,Baseline,3
+167,Q1,3,Baseline,4
+168,Q1,3,Baseline,3
+169,Q1,1,Baseline,1
+170,Q1,4,Baseline,4
+171,Q1,4,Baseline,4
+172,Q1,3,Baseline,3
+173,Q1,2,Baseline,2
+174,Q1,2,Baseline,2
+175,Q1,3,Baseline,3
+176,Q1,3,Baseline,3
+177,Q1,1,Baseline,3
+178,Q1,2,Baseline,2
+179,Q1,3,Baseline,4
+180,Q1,4,Baseline,4
+181,Q1,4,Baseline,4
+182,Q1,1,Baseline,1
+183,Q1,3,Baseline,2
+184,Q1,1,Baseline,2
+185,Q1,3,Baseline,3
+186,Q1,3,Baseline,3
+187,Q1,3,Baseline,3
+188,Q1,4,Baseline,4
+189,Q1,4,Baseline,4
+190,Q1,1,Baseline,1
+191,Q1,2,Baseline,2
+192,Q1,4,Baseline,3
+193,Q1,3,Baseline,2
+194,Q1,4,Baseline,4
+195,Q1,3,Baseline,3
+196,Q1,4,Baseline,4
+197,Q1,1,Baseline,1
+198,Q1,2,Baseline,3
+199,Q1,2,Baseline,2
+200,Q1,4,Baseline,4
+1,Q2,1,Baseline,1
+2,Q2,1,Baseline,1
+3,Q2,4,Baseline,3
+4,Q2,2,Baseline,1
+5,Q2,4,Baseline,4
+6,Q2,3,Baseline,3
+7,Q2,2,Baseline,2
+8,Q2,3,Baseline,3
+9,Q2,4,Baseline,4
+10,Q2,2,Baseline,2
+11,Q2,2,Baseline,2
+12,Q2,2,Baseline,1
+13,Q2,1,Baseline,1
+14,Q2,2,Baseline,2
+15,Q2,3,Baseline,3
+16,Q2,2,Baseline,2
+17,Q2,4,Baseline,4
+18,Q2,3,Baseline,3
+19,Q2,1,Baseline,1
+20,Q2,3,Baseline,2
+21,Q2,1,Baseline,1
+22,Q2,3,Baseline,3
+23,Q2,1,Baseline,1
+24,Q2,3,Baseline,2
+25,Q2,3,Baseline,3
+26,Q2,3,Baseline,3
+27,Q2,4,Baseline,4
+28,Q2,3,Baseline,1
+29,Q2,4,Baseline,4
+30,Q2,3,Baseline,3
+31,Q2,4,Baseline,4
+32,Q2,3,Baseline,3
+33,Q2,1,Baseline,1
+34,Q2,2,Baseline,1
+35,Q2,4,Baseline,4
+36,Q2,4,Baseline,4
+37,Q2,4,Baseline,3
+38,Q2,1,Baseline,1
+39,Q2,1,Baseline,1
+40,Q2,4,Baseline,4
+41,Q2,3,Baseline,3
+42,Q2,1,Baseline,1
+43,Q2,1,Baseline,1
+44,Q2,3,Baseline,2
+45,Q2,3,Baseline,3
+46,Q2,3,Baseline,3
+47,Q2,3,Baseline,3
+48,Q2,4,Baseline,4
+49,Q2,4,Baseline,4
+50,Q2,3,Baseline,3
+51,Q2,1,Baseline,1
+52,Q2,1,Baseline,1
+53,Q2,3,Baseline,3
+54,Q2,4,Baseline,4
+55,Q2,2,Baseline,2
+56,Q2,2,Baseline,2
+57,Q2,3,Baseline,3
+58,Q2,2,Baseline,2
+59,Q2,4,Baseline,4
+60,Q2,3,Baseline,3
+61,Q2,3,Baseline,3
+62,Q2,3,Baseline,3
+63,Q2,4,Baseline,4
+64,Q2,3,Baseline,3
+65,Q2,2,Baseline,2
+66,Q2,1,Baseline,1
+67,Q2,4,Baseline,4
+68,Q2,3,Baseline,3
+69,Q2,3,Baseline,3
+70,Q2,4,Baseline,4
+71,Q2,4,Baseline,3
+72,Q2,4,Baseline,4
+73,Q2,4,Baseline,4
+74,Q2,2,Baseline,2
+75,Q2,1,Baseline,1
+76,Q2,3,Baseline,2
+77,Q2,4,Baseline,1
+78,Q2,3,Baseline,3
+79,Q2,4,Baseline,4
+80,Q2,1,Baseline,1
+81,Q2,3,Baseline,3
+82,Q2,3,Baseline,4
+83,Q2,3,Baseline,3
+84,Q2,3,Baseline,3
+85,Q2,3,Baseline,4
+86,Q2,4,Baseline,4
+87,Q2,1,Baseline,1
+88,Q2,3,Baseline,3
+89,Q2,2,Baseline,2
+90,Q2,4,Baseline,4
+91,Q2,2,Baseline,3
+92,Q2,4,Baseline,3
+93,Q2,4,Baseline,4
+94,Q2,2,Baseline,3
+95,Q2,4,Baseline,4
+96,Q2,3,Baseline,3
+97,Q2,4,Baseline,4
+98,Q2,3,Baseline,3
+99,Q2,4,Baseline,3
+100,Q2,2,Baseline,2
+101,Q2,3,Baseline,3
+102,Q2,4,Baseline,4
+103,Q2,3,Baseline,3
+104,Q2,3,Baseline,3
+105,Q2,4,Baseline,4
+106,Q2,1,Baseline,1
+107,Q2,1,Baseline,1
+108,Q2,4,Baseline,2
+109,Q2,3,Baseline,3
+110,Q2,3,Baseline,3
+111,Q2,3,Baseline,3
+112,Q2,3,Baseline,3
+113,Q2,4,Baseline,4
+114,Q2,3,Baseline,3
+115,Q2,2,Baseline,2
+116,Q2,4,Baseline,4
+117,Q2,4,Baseline,4
+118,Q2,2,Baseline,3
+119,Q2,1,Baseline,1
+120,Q2,4,Baseline,4
+121,Q2,3,Baseline,3
+122,Q2,4,Baseline,4
+123,Q2,2,Baseline,2
+124,Q2,1,Baseline,1
+125,Q2,4,Baseline,4
+126,Q2,4,Baseline,4
+127,Q2,4,Baseline,4
+128,Q2,4,Baseline,4
+129,Q2,4,Baseline,4
+130,Q2,4,Baseline,4
+131,Q2,2,Baseline,2
+132,Q2,4,Baseline,4
+133,Q2,3,Baseline,2
+134,Q2,2,Baseline,2
+135,Q2,4,Baseline,4
+136,Q2,4,Baseline,4
+137,Q2,2,Baseline,2
+138,Q2,4,Baseline,4
+139,Q2,3,Baseline,3
+140,Q2,2,Baseline,2
+141,Q2,2,Baseline,2
+142,Q2,4,Baseline,4
+143,Q2,4,Baseline,4
+144,Q2,1,Baseline,2
+145,Q2,4,Baseline,4
+146,Q2,3,Baseline,3
+147,Q2,1,Baseline,1
+148,Q2,3,Baseline,3
+149,Q2,3,Baseline,3
+150,Q2,4,Baseline,4
+151,Q2,3,Baseline,4
+152,Q2,4,Baseline,4
+153,Q2,4,Baseline,4
+154,Q2,3,Baseline,2
+155,Q2,4,Baseline,4
+156,Q2,3,Baseline,3
+157,Q2,4,Baseline,3
+158,Q2,2,Baseline,2
+159,Q2,2,Baseline,2
+160,Q2,4,Baseline,4
+161,Q2,4,Baseline,4
+162,Q2,4,Baseline,4
+163,Q2,2,Baseline,2
+164,Q2,4,Baseline,4
+165,Q2,1,Baseline,1
+166,Q2,4,Baseline,4
+167,Q2,4,Baseline,4
+168,Q2,1,Baseline,1
+169,Q2,3,Baseline,3
+170,Q2,4,Baseline,4
+171,Q2,3,Baseline,3
+172,Q2,2,Baseline,2
+173,Q2,1,Baseline,1
+174,Q2,4,Baseline,3
+175,Q2,4,Baseline,4
+176,Q2,4,Baseline,4
+177,Q2,4,Baseline,4
+178,Q2,1,Baseline,1
+179,Q2,4,Baseline,4
+180,Q2,3,Baseline,4
+181,Q2,4,Baseline,4
+182,Q2,1,Baseline,1
+183,Q2,3,Baseline,3
+184,Q2,4,Baseline,4
+185,Q2,2,Baseline,2
+186,Q2,1,Baseline,2
+187,Q2,3,Baseline,3
+188,Q2,4,Baseline,4
+189,Q2,4,Baseline,4
+190,Q2,4,Baseline,4
+191,Q2,4,Baseline,4
+192,Q2,3,Baseline,3
+193,Q2,1,Baseline,1
+194,Q2,4,Baseline,4
+195,Q2,4,Baseline,4
+196,Q2,3,Baseline,4
+197,Q2,3,Baseline,3
+198,Q2,4,Baseline,4
+199,Q2,1,Baseline,1
+200,Q2,4,Baseline,4
+1,Q3,1,Baseline,1
+2,Q3,2,Baseline,2
+3,Q3,1,Baseline,1
+4,Q3,1,Baseline,1
+5,Q3,3,Baseline,3
+6,Q3,1,Baseline,1
+7,Q3,2,Baseline,2
+8,Q3,2,Baseline,2
+9,Q3,2,Baseline,2
+10,Q3,1,Baseline,1
+11,Q3,2,Baseline,2
+12,Q3,1,Baseline,1
+13,Q3,2,Baseline,1
+14,Q3,1,Baseline,1
+15,Q3,2,Baseline,2
+16,Q3,1,Baseline,1
+17,Q3,4,Baseline,4
+18,Q3,3,Baseline,3
+19,Q3,1,Baseline,1
+20,Q3,1,Baseline,1
+21,Q3,1,Baseline,1
+22,Q3,1,Baseline,1
+23,Q3,2,Baseline,1
+24,Q3,1,Baseline,1
+25,Q3,1,Baseline,1
+26,Q3,3,Baseline,3
+27,Q3,2,Baseline,2
+28,Q3,1,Baseline,1
+29,Q3,2,Baseline,2
+30,Q3,1,Baseline,1
+31,Q3,1,Baseline,1
+32,Q3,4,Baseline,4
+33,Q3,1,Baseline,1
+34,Q3,1,Baseline,1
+35,Q3,1,Baseline,2
+36,Q3,2,Baseline,2
+37,Q3,1,Baseline,1
+38,Q3,1,Baseline,1
+39,Q3,1,Baseline,1
+40,Q3,3,Baseline,3
+41,Q3,3,Baseline,3
+42,Q3,1,Baseline,1
+43,Q3,1,Baseline,1
+44,Q3,1,Baseline,1
+45,Q3,3,Baseline,2
+46,Q3,1,Baseline,1
+47,Q3,1,Baseline,1
+48,Q3,1,Baseline,1
+49,Q3,2,Baseline,2
+50,Q3,1,Baseline,1
+51,Q3,1,Baseline,1
+52,Q3,1,Baseline,1
+53,Q3,1,Baseline,1
+54,Q3,1,Baseline,1
+55,Q3,1,Baseline,1
+56,Q3,1,Baseline,1
+57,Q3,1,Baseline,1
+58,Q3,2,Baseline,2
+59,Q3,3,Baseline,3
+60,Q3,1,Baseline,1
+61,Q3,2,Baseline,2
+62,Q3,1,Baseline,1
+63,Q3,2,Baseline,2
+64,Q3,1,Baseline,1
+65,Q3,1,Baseline,1
+66,Q3,2,Baseline,2
+67,Q3,4,Baseline,4
+68,Q3,1,Baseline,1
+69,Q3,2,Baseline,2
+70,Q3,1,Baseline,1
+71,Q3,1,Baseline,1
+72,Q3,4,Baseline,4
+73,Q3,2,Baseline,2
+74,Q3,2,Baseline,1
+75,Q3,1,Baseline,1
+76,Q3,1,Baseline,1
+77,Q3,1,Baseline,1
+78,Q3,1,Baseline,1
+79,Q3,3,Baseline,3
+80,Q3,4,Baseline,3
+81,Q3,1,Baseline,1
+82,Q3,3,Baseline,3
+83,Q3,1,Baseline,1
+84,Q3,2,Baseline,2
+85,Q3,3,Baseline,3
+86,Q3,2,Baseline,2
+87,Q3,3,Baseline,1
+88,Q3,1,Baseline,1
+89,Q3,1,Baseline,1
+90,Q3,3,Baseline,3
+91,Q3,4,Baseline,4
+92,Q3,1,Baseline,1
+93,Q3,1,Baseline,1
+94,Q3,4,Baseline,4
+95,Q3,1,Baseline,1
+96,Q3,1,Baseline,1
+97,Q3,4,Baseline,3
+98,Q3,1,Baseline,1
+99,Q3,1,Baseline,1
+100,Q3,1,Baseline,1
+101,Q3,1,Baseline,1
+102,Q3,3,Baseline,3
+103,Q3,2,Baseline,2
+104,Q3,4,Baseline,4
+105,Q3,1,Baseline,1
+106,Q3,1,Baseline,1
+107,Q3,2,Baseline,1
+108,Q3,1,Baseline,1
+109,Q3,3,Baseline,3
+110,Q3,1,Baseline,1
+111,Q3,1,Baseline,1
+112,Q3,1,Baseline,2
+113,Q3,1,Baseline,2
+114,Q3,1,Baseline,1
+115,Q3,1,Baseline,1
+116,Q3,3,Baseline,3
+117,Q3,1,Baseline,1
+118,Q3,4,Baseline,4
+119,Q3,1,Baseline,1
+120,Q3,3,Baseline,3
+121,Q3,1,Baseline,1
+122,Q3,4,Baseline,4
+123,Q3,3,Baseline,2
+124,Q3,1,Baseline,1
+125,Q3,4,Baseline,4
+126,Q3,1,Baseline,1
+127,Q3,4,Baseline,4
+128,Q3,1,Baseline,4
+129,Q3,1,Baseline,2
+130,Q3,1,Baseline,1
+131,Q3,2,Baseline,2
+132,Q3,4,Baseline,4
+133,Q3,2,Baseline,1
+134,Q3,1,Baseline,1
+135,Q3,3,Baseline,3
+136,Q3,4,Baseline,4
+137,Q3,1,Baseline,1
+138,Q3,4,Baseline,4
+139,Q3,2,Baseline,2
+140,Q3,1,Baseline,1
+141,Q3,1,Baseline,1
+142,Q3,2,Baseline,3
+143,Q3,2,Baseline,2
+144,Q3,4,Baseline,4
+145,Q3,1,Baseline,2
+146,Q3,1,Baseline,1
+147,Q3,2,Baseline,2
+148,Q3,1,Baseline,1
+149,Q3,3,Baseline,3
+150,Q3,2,Baseline,2
+151,Q3,4,Baseline,4
+152,Q3,1,Baseline,1
+153,Q3,2,Baseline,2
+154,Q3,4,Baseline,2
+155,Q3,3,Baseline,3
+156,Q3,2,Baseline,2
+157,Q3,2,Baseline,2
+158,Q3,1,Baseline,1
+159,Q3,1,Baseline,1
+160,Q3,3,Baseline,3
+161,Q3,3,Baseline,3
+162,Q3,1,Baseline,1
+163,Q3,1,Baseline,1
+164,Q3,1,Baseline,1
+165,Q3,1,Baseline,1
+166,Q3,2,Baseline,2
+167,Q3,4,Baseline,4
+168,Q3,2,Baseline,2
+169,Q3,1,Baseline,1
+170,Q3,3,Baseline,4
+171,Q3,1,Baseline,1
+172,Q3,2,Baseline,2
+173,Q3,1,Baseline,1
+174,Q3,1,Baseline,1
+175,Q3,2,Baseline,3
+176,Q3,3,Baseline,3
+177,Q3,2,Baseline,3
+178,Q3,1,Baseline,1
+179,Q3,3,Baseline,4
+180,Q3,2,Baseline,2
+181,Q3,3,Baseline,4
+182,Q3,1,Baseline,1
+183,Q3,1,Baseline,1
+184,Q3,4,Baseline,4
+185,Q3,2,Baseline,2
+186,Q3,2,Baseline,2
+187,Q3,2,Baseline,2
+188,Q3,1,Baseline,3
+189,Q3,4,Baseline,4
+190,Q3,1,Baseline,1
+191,Q3,2,Baseline,2
+192,Q3,1,Baseline,1
+193,Q3,2,Baseline,2
+194,Q3,2,Baseline,3
+195,Q3,1,Baseline,2
+196,Q3,4,Baseline,4
+197,Q3,1,Baseline,1
+198,Q3,1,Baseline,2
+199,Q3,1,Baseline,1
+200,Q3,3,Baseline,3
+1,Q4,1,Baseline,1
+2,Q4,3,Baseline,2
+3,Q4,3,Baseline,3
+4,Q4,1,Baseline,1
+5,Q4,4,Baseline,4
+6,Q4,2,Baseline,2
+7,Q4,4,Baseline,4
+8,Q4,4,Baseline,4
+9,Q4,4,Baseline,4
+10,Q4,2,Baseline,2
+11,Q4,2,Baseline,2
+12,Q4,1,Baseline,1
+13,Q4,4,Baseline,2
+14,Q4,3,Baseline,3
+15,Q4,4,Baseline,4
+16,Q4,4,Baseline,3
+17,Q4,4,Baseline,4
+18,Q4,4,Baseline,4
+19,Q4,4,Baseline,3
+20,Q4,2,Baseline,2
+21,Q4,2,Baseline,2
+22,Q4,2,Baseline,2
+23,Q4,2,Baseline,2
+24,Q4,2,Baseline,2
+25,Q4,4,Baseline,4
+26,Q4,4,Baseline,4
+27,Q4,4,Baseline,4
+28,Q4,1,Baseline,1
+29,Q4,3,Baseline,3
+30,Q4,4,Baseline,4
+31,Q4,4,Baseline,4
+32,Q4,4,Baseline,4
+33,Q4,1,Baseline,1
+34,Q4,1,Baseline,1
+35,Q4,3,Baseline,3
+36,Q4,4,Baseline,4
+37,Q4,4,Baseline,3
+38,Q4,1,Baseline,1
+39,Q4,1,Baseline,1
+40,Q4,3,Baseline,3
+41,Q4,4,Baseline,4
+42,Q4,1,Baseline,1
+43,Q4,1,Baseline,1
+44,Q4,2,Baseline,2
+45,Q4,4,Baseline,4
+46,Q4,3,Baseline,3
+47,Q4,2,Baseline,2
+48,Q4,2,Baseline,2
+49,Q4,3,Baseline,3
+50,Q4,3,Baseline,3
+51,Q4,4,Baseline,3
+52,Q4,3,Baseline,1
+53,Q4,1,Baseline,1
+54,Q4,3,Baseline,3
+55,Q4,1,Baseline,1
+56,Q4,2,Baseline,2
+57,Q4,4,Baseline,3
+58,Q4,4,Baseline,3
+59,Q4,2,Baseline,3
+60,Q4,4,Baseline,4
+61,Q4,3,Baseline,3
+62,Q4,1,Baseline,1
+63,Q4,4,Baseline,4
+64,Q4,3,Baseline,3
+65,Q4,3,Baseline,3
+66,Q4,2,Baseline,2
+67,Q4,4,Baseline,4
+68,Q4,3,Baseline,3
+69,Q4,4,Baseline,4
+70,Q4,4,Baseline,4
+71,Q4,4,Baseline,4
+72,Q4,4,Baseline,4
+73,Q4,3,Baseline,3
+74,Q4,4,Baseline,1
+75,Q4,1,Baseline,1
+76,Q4,1,Baseline,1
+77,Q4,2,Baseline,1
+78,Q4,2,Baseline,2
+79,Q4,4,Baseline,4
+80,Q4,3,Baseline,3
+81,Q4,2,Baseline,2
+82,Q4,4,Baseline,4
+83,Q4,2,Baseline,2
+84,Q4,3,Baseline,3
+85,Q4,4,Baseline,4
+86,Q4,4,Baseline,4
+87,Q4,1,Baseline,1
+88,Q4,2,Baseline,2
+89,Q4,2,Baseline,1
+90,Q4,4,Baseline,4
+91,Q4,4,Baseline,4
+92,Q4,2,Baseline,2
+93,Q4,4,Baseline,4
+94,Q4,4,Baseline,4
+95,Q4,4,Baseline,4
+96,Q4,1,Baseline,2
+97,Q4,3,Baseline,3
+98,Q4,2,Baseline,2
+99,Q4,2,Baseline,2
+100,Q4,3,Baseline,3
+101,Q4,2,Baseline,2
+102,Q4,2,Baseline,3
+103,Q4,4,Baseline,4
+104,Q4,4,Baseline,4
+105,Q4,4,Baseline,4
+106,Q4,1,Baseline,1
+107,Q4,2,Baseline,2
+108,Q4,2,Baseline,2
+109,Q4,2,Baseline,2
+110,Q4,3,Baseline,3
+111,Q4,2,Baseline,2
+112,Q4,4,Baseline,4
+113,Q4,4,Baseline,4
+114,Q4,1,Baseline,1
+115,Q4,1,Baseline,1
+116,Q4,3,Baseline,4
+117,Q4,3,Baseline,3
+118,Q4,3,Baseline,3
+119,Q4,1,Baseline,1
+120,Q4,4,Baseline,4
+121,Q4,3,Baseline,3
+122,Q4,4,Baseline,4
+123,Q4,1,Baseline,1
+124,Q4,1,Baseline,1
+125,Q4,4,Baseline,4
+126,Q4,4,Baseline,4
+127,Q4,2,Baseline,3
+128,Q4,4,Baseline,4
+129,Q4,3,Baseline,4
+130,Q4,2,Baseline,2
+131,Q4,2,Baseline,2
+132,Q4,4,Baseline,4
+133,Q4,2,Baseline,2
+134,Q4,2,Baseline,1
+135,Q4,4,Baseline,4
+136,Q4,4,Baseline,4
+137,Q4,1,Baseline,1
+138,Q4,4,Baseline,4
+139,Q4,4,Baseline,4
+140,Q4,1,Baseline,1
+141,Q4,4,Baseline,4
+142,Q4,3,Baseline,4
+143,Q4,3,Baseline,3
+144,Q4,4,Baseline,4
+145,Q4,4,Baseline,4
+146,Q4,2,Baseline,2
+147,Q4,3,Baseline,3
+148,Q4,3,Baseline,3
+149,Q4,2,Baseline,2
+150,Q4,2,Baseline,2
+151,Q4,4,Baseline,4
+152,Q4,4,Baseline,4
+153,Q4,1,Baseline,1
+154,Q4,1,Baseline,1
+155,Q4,2,Baseline,4
+156,Q4,4,Baseline,3
+157,Q4,1,Baseline,1
+158,Q4,1,Baseline,1
+159,Q4,2,Baseline,2
+160,Q4,4,Baseline,4
+161,Q4,3,Baseline,4
+162,Q4,2,Baseline,2
+163,Q4,3,Baseline,2
+164,Q4,3,Baseline,3
+165,Q4,4,Baseline,3
+166,Q4,4,Baseline,4
+167,Q4,4,Baseline,4
+168,Q4,3,Baseline,3
+169,Q4,2,Baseline,2
+170,Q4,4,Baseline,4
+171,Q4,2,Baseline,2
+172,Q4,1,Baseline,1
+173,Q4,2,Baseline,1
+174,Q4,2,Baseline,2
+175,Q4,4,Baseline,4
+176,Q4,3,Baseline,4
+177,Q4,4,Baseline,4
+178,Q4,3,Baseline,2
+179,Q4,4,Baseline,4
+180,Q4,4,Baseline,4
+181,Q4,4,Baseline,4
+182,Q4,1,Baseline,1
+183,Q4,1,Baseline,1
+184,Q4,3,Baseline,3
+185,Q4,3,Baseline,3
+186,Q4,1,Baseline,3
+187,Q4,1,Baseline,1
+188,Q4,4,Baseline,4
+189,Q4,4,Baseline,4
+190,Q4,4,Baseline,4
+191,Q4,3,Baseline,3
+192,Q4,1,Baseline,2
+193,Q4,2,Baseline,2
+194,Q4,4,Baseline,4
+195,Q4,3,Baseline,3
+196,Q4,4,Baseline,4
+197,Q4,4,Baseline,4
+198,Q4,4,Baseline,4
+199,Q4,3,Baseline,3
+200,Q4,3,Baseline,3
+1,Q5,1,Baseline,1
+2,Q5,2,Baseline,2
+3,Q5,3,Baseline,3
+4,Q5,2,Baseline,1
+5,Q5,3,Baseline,3
+6,Q5,3,Baseline,3
+7,Q5,4,Baseline,4
+8,Q5,1,Baseline,1
+9,Q5,3,Baseline,3
+10,Q5,1,Baseline,1
+11,Q5,3,Baseline,3
+12,Q5,1,Baseline,1
+13,Q5,1,Baseline,1
+14,Q5,4,Baseline,4
+15,Q5,4,Baseline,4
+16,Q5,1,Baseline,1
+17,Q5,4,Baseline,4
+18,Q5,4,Baseline,4
+19,Q5,1,Baseline,1
+20,Q5,3,Baseline,3
+21,Q5,4,Baseline,3
+22,Q5,4,Baseline,4
+23,Q5,3,Baseline,3
+24,Q5,2,Baseline,2
+25,Q5,2,Baseline,2
+26,Q5,3,Baseline,3
+27,Q5,4,Baseline,4
+28,Q5,1,Baseline,1
+29,Q5,4,Baseline,4
+30,Q5,4,Baseline,4
+31,Q5,3,Baseline,3
+32,Q5,4,Baseline,4
+33,Q5,1,Baseline,1
+34,Q5,1,Baseline,1
+35,Q5,4,Baseline,4
+36,Q5,4,Baseline,4
+37,Q5,1,Baseline,1
+38,Q5,4,Baseline,2
+39,Q5,4,Baseline,3
+40,Q5,4,Baseline,4
+41,Q5,3,Baseline,3
+42,Q5,3,Baseline,1
+43,Q5,1,Baseline,1
+44,Q5,1,Baseline,1
+45,Q5,3,Baseline,3
+46,Q5,4,Baseline,4
+47,Q5,3,Baseline,3
+48,Q5,4,Baseline,4
+49,Q5,4,Baseline,4
+50,Q5,3,Baseline,3
+51,Q5,4,Baseline,3
+52,Q5,1,Baseline,1
+53,Q5,2,Baseline,2
+54,Q5,3,Baseline,3
+55,Q5,4,Baseline,4
+56,Q5,1,Baseline,1
+57,Q5,4,Baseline,3
+58,Q5,3,Baseline,3
+59,Q5,1,Baseline,2
+60,Q5,4,Baseline,4
+61,Q5,4,Baseline,4
+62,Q5,3,Baseline,3
+63,Q5,4,Baseline,4
+64,Q5,4,Baseline,4
+65,Q5,2,Baseline,2
+66,Q5,1,Baseline,1
+67,Q5,3,Baseline,4
+68,Q5,4,Baseline,4
+69,Q5,3,Baseline,3
+70,Q5,2,Baseline,2
+71,Q5,4,Baseline,4
+72,Q5,4,Baseline,4
+73,Q5,3,Baseline,4
+74,Q5,1,Baseline,1
+75,Q5,4,Baseline,3
+76,Q5,3,Baseline,2
+77,Q5,1,Baseline,1
+78,Q5,4,Baseline,4
+79,Q5,1,Baseline,2
+80,Q5,3,Baseline,3
+81,Q5,2,Baseline,2
+82,Q5,4,Baseline,4
+83,Q5,4,Baseline,3
+84,Q5,3,Baseline,3
+85,Q5,4,Baseline,4
+86,Q5,4,Baseline,4
+87,Q5,3,Baseline,2
+88,Q5,4,Baseline,4
+89,Q5,4,Baseline,1
+90,Q5,4,Baseline,4
+91,Q5,4,Baseline,4
+92,Q5,3,Baseline,3
+93,Q5,3,Baseline,3
+94,Q5,2,Baseline,2
+95,Q5,4,Baseline,4
+96,Q5,3,Baseline,3
+97,Q5,2,Baseline,2
+98,Q5,3,Baseline,3
+99,Q5,3,Baseline,3
+100,Q5,4,Baseline,4
+101,Q5,1,Baseline,1
+102,Q5,4,Baseline,4
+103,Q5,4,Baseline,4
+104,Q5,4,Baseline,4
+105,Q5,4,Baseline,4
+106,Q5,4,Baseline,3
+107,Q5,1,Baseline,1
+108,Q5,1,Baseline,1
+109,Q5,3,Baseline,3
+110,Q5,4,Baseline,4
+111,Q5,4,Baseline,4
+112,Q5,4,Baseline,4
+113,Q5,2,Baseline,3
+114,Q5,3,Baseline,3
+115,Q5,4,Baseline,3
+116,Q5,4,Baseline,4
+117,Q5,3,Baseline,3
+118,Q5,4,Baseline,4
+119,Q5,1,Baseline,1
+120,Q5,2,Baseline,2
+121,Q5,4,Baseline,4
+122,Q5,4,Baseline,4
+123,Q5,3,Baseline,3
+124,Q5,4,Baseline,3
+125,Q5,4,Baseline,4
+126,Q5,4,Baseline,4
+127,Q5,3,Baseline,3
+128,Q5,4,Baseline,4
+129,Q5,3,Baseline,4
+130,Q5,3,Baseline,3
+131,Q5,4,Baseline,4
+132,Q5,3,Baseline,3
+133,Q5,3,Baseline,3
+134,Q5,3,Baseline,2
+135,Q5,1,Baseline,2
+136,Q5,4,Baseline,4
+137,Q5,2,Baseline,2
+138,Q5,4,Baseline,4
+139,Q5,4,Baseline,4
+140,Q5,1,Baseline,1
+141,Q5,4,Baseline,4
+142,Q5,2,Baseline,3
+143,Q5,4,Baseline,4
+144,Q5,4,Baseline,4
+145,Q5,4,Baseline,4
+146,Q5,3,Baseline,3
+147,Q5,4,Baseline,4
+148,Q5,4,Baseline,4
+149,Q5,3,Baseline,3
+150,Q5,4,Baseline,4
+151,Q5,4,Baseline,4
+152,Q5,3,Baseline,3
+153,Q5,4,Baseline,4
+154,Q5,2,Baseline,2
+155,Q5,4,Baseline,4
+156,Q5,2,Baseline,2
+157,Q5,3,Baseline,3
+158,Q5,1,Baseline,1
+159,Q5,3,Baseline,3
+160,Q5,3,Baseline,4
+161,Q5,4,Baseline,4
+162,Q5,4,Baseline,4
+163,Q5,4,Baseline,3
+164,Q5,4,Baseline,4
+165,Q5,4,Baseline,4
+166,Q5,4,Baseline,4
+167,Q5,4,Baseline,4
+168,Q5,4,Baseline,4
+169,Q5,4,Baseline,4
+170,Q5,4,Baseline,4
+171,Q5,3,Baseline,3
+172,Q5,4,Baseline,4
+173,Q5,3,Baseline,2
+174,Q5,4,Baseline,3
+175,Q5,4,Baseline,4
+176,Q5,4,Baseline,4
+177,Q5,4,Baseline,4
+178,Q5,3,Baseline,3
+179,Q5,4,Baseline,4
+180,Q5,3,Baseline,4
+181,Q5,4,Baseline,4
+182,Q5,3,Baseline,3
+183,Q5,2,Baseline,2
+184,Q5,4,Baseline,4
+185,Q5,4,Baseline,4
+186,Q5,4,Baseline,4
+187,Q5,3,Baseline,3
+188,Q5,4,Baseline,4
+189,Q5,4,Baseline,4
+190,Q5,3,Baseline,3
+191,Q5,3,Baseline,3
+192,Q5,4,Baseline,4
+193,Q5,3,Baseline,3
+194,Q5,4,Baseline,4
+195,Q5,3,Baseline,3
+196,Q5,4,Baseline,4
+197,Q5,4,Baseline,4
+198,Q5,3,Baseline,3
+199,Q5,4,Baseline,4
+200,Q5,1,Baseline,1
+1,Q6,2,Baseline,1
+2,Q6,3,Baseline,2
+3,Q6,3,Baseline,3
+4,Q6,1,Baseline,1
+5,Q6,3,Baseline,3
+6,Q6,1,Baseline,1
+7,Q6,2,Baseline,2
+8,Q6,3,Baseline,3
+9,Q6,3,Baseline,3
+10,Q6,3,Baseline,1
+11,Q6,1,Baseline,1
+12,Q6,1,Baseline,1
+13,Q6,1,Baseline,1
+14,Q6,3,Baseline,3
+15,Q6,3,Baseline,3
+16,Q6,1,Baseline,1
+17,Q6,3,Baseline,3
+18,Q6,3,Baseline,3
+19,Q6,1,Baseline,1
+20,Q6,1,Baseline,1
+21,Q6,1,Baseline,1
+22,Q6,3,Baseline,3
+23,Q6,1,Baseline,1
+24,Q6,1,Baseline,1
+25,Q6,3,Baseline,3
+26,Q6,3,Baseline,3
+27,Q6,2,Baseline,3
+28,Q6,1,Baseline,1
+29,Q6,3,Baseline,3
+30,Q6,3,Baseline,3
+31,Q6,3,Baseline,3
+32,Q6,3,Baseline,3
+33,Q6,2,Baseline,1
+34,Q6,1,Baseline,1
+35,Q6,3,Baseline,3
+36,Q6,2,Baseline,2
+37,Q6,3,Baseline,2
+38,Q6,2,Baseline,2
+39,Q6,1,Baseline,1
+40,Q6,2,Baseline,2
+41,Q6,1,Baseline,3
+42,Q6,1,Baseline,1
+43,Q6,3,Baseline,1
+44,Q6,2,Baseline,2
+45,Q6,2,Baseline,2
+46,Q6,3,Baseline,3
+47,Q6,3,Baseline,3
+48,Q6,3,Baseline,3
+49,Q6,3,Baseline,3
+50,Q6,3,Baseline,3
+51,Q6,1,Baseline,1
+52,Q6,1,Baseline,1
+53,Q6,3,Baseline,3
+54,Q6,3,Baseline,3
+55,Q6,2,Baseline,2
+56,Q6,1,Baseline,1
+57,Q6,1,Baseline,1
+58,Q6,2,Baseline,2
+59,Q6,3,Baseline,3
+60,Q6,2,Baseline,2
+61,Q6,3,Baseline,3
+62,Q6,3,Baseline,3
+63,Q6,2,Baseline,2
+64,Q6,3,Baseline,3
+65,Q6,3,Baseline,3
+66,Q6,2,Baseline,2
+67,Q6,3,Baseline,3
+68,Q6,2,Baseline,2
+69,Q6,3,Baseline,3
+70,Q6,3,Baseline,3
+71,Q6,1,Baseline,1
+72,Q6,3,Baseline,3
+73,Q6,2,Baseline,3
+74,Q6,1,Baseline,1
+75,Q6,3,Baseline,2
+76,Q6,2,Baseline,1
+77,Q6,1,Baseline,1
+78,Q6,3,Baseline,3
+79,Q6,3,Baseline,3
+80,Q6,3,Baseline,3
+81,Q6,3,Baseline,3
+82,Q6,3,Baseline,3
+83,Q6,2,Baseline,2
+84,Q6,2,Baseline,2
+85,Q6,3,Baseline,3
+86,Q6,3,Baseline,3
+87,Q6,1,Baseline,1
+88,Q6,2,Baseline,2
+89,Q6,1,Baseline,1
+90,Q6,2,Baseline,3
+91,Q6,3,Baseline,3
+92,Q6,3,Baseline,3
+93,Q6,2,Baseline,2
+94,Q6,3,Baseline,3
+95,Q6,3,Baseline,3
+96,Q6,3,Baseline,3
+97,Q6,3,Baseline,3
+98,Q6,3,Baseline,2
+99,Q6,2,Baseline,2
+100,Q6,2,Baseline,2
+101,Q6,3,Baseline,2
+102,Q6,3,Baseline,3
+103,Q6,3,Baseline,3
+104,Q6,3,Baseline,3
+105,Q6,3,Baseline,3
+106,Q6,2,Baseline,2
+107,Q6,1,Baseline,1
+108,Q6,2,Baseline,2
+109,Q6,3,Baseline,3
+110,Q6,2,Baseline,2
+111,Q6,1,Baseline,2
+112,Q6,3,Baseline,3
+113,Q6,3,Baseline,3
+114,Q6,3,Baseline,3
+115,Q6,1,Baseline,1
+116,Q6,3,Baseline,3
+117,Q6,3,Baseline,3
+118,Q6,3,Baseline,3
+119,Q6,3,Baseline,1
+120,Q6,2,Baseline,2
+121,Q6,3,Baseline,3
+122,Q6,3,Baseline,3
+123,Q6,3,Baseline,3
+124,Q6,3,Baseline,2
+125,Q6,3,Baseline,3
+126,Q6,3,Baseline,3
+127,Q6,3,Baseline,3
+128,Q6,3,Baseline,3
+129,Q6,3,Baseline,3
+130,Q6,3,Baseline,3
+131,Q6,1,Baseline,2
+132,Q6,3,Baseline,3
+133,Q6,1,Baseline,1
+134,Q6,1,Baseline,1
+135,Q6,3,Baseline,3
+136,Q6,3,Baseline,3
+137,Q6,3,Baseline,2
+138,Q6,3,Baseline,3
+139,Q6,3,Baseline,3
+140,Q6,3,Baseline,2
+141,Q6,3,Baseline,3
+142,Q6,3,Baseline,3
+143,Q6,2,Baseline,2
+144,Q6,3,Baseline,3
+145,Q6,3,Baseline,3
+146,Q6,2,Baseline,2
+147,Q6,2,Baseline,2
+148,Q6,2,Baseline,2
+149,Q6,2,Baseline,2
+150,Q6,3,Baseline,3
+151,Q6,3,Baseline,3
+152,Q6,3,Baseline,3
+153,Q6,3,Baseline,3
+154,Q6,2,Baseline,2
+155,Q6,3,Baseline,3
+156,Q6,2,Baseline,2
+157,Q6,1,Baseline,1
+158,Q6,2,Baseline,1
+159,Q6,1,Baseline,1
+160,Q6,3,Baseline,3
+161,Q6,3,Baseline,3
+162,Q6,3,Baseline,3
+163,Q6,2,Baseline,2
+164,Q6,3,Baseline,3
+165,Q6,3,Baseline,3
+166,Q6,3,Baseline,3
+167,Q6,3,Baseline,3
+168,Q6,2,Baseline,2
+169,Q6,3,Baseline,3
+170,Q6,3,Baseline,3
+171,Q6,3,Baseline,3
+172,Q6,2,Baseline,2
+173,Q6,1,Baseline,1
+174,Q6,2,Baseline,2
+175,Q6,3,Baseline,3
+176,Q6,3,Baseline,3
+177,Q6,3,Baseline,3
+178,Q6,3,Baseline,3
+179,Q6,3,Baseline,3
+180,Q6,3,Baseline,3
+181,Q6,3,Baseline,3
+182,Q6,3,Baseline,2
+183,Q6,3,Baseline,2
+184,Q6,3,Baseline,3
+185,Q6,3,Baseline,3
+186,Q6,3,Baseline,3
+187,Q6,2,Baseline,2
+188,Q6,3,Baseline,3
+189,Q6,3,Baseline,3
+190,Q6,3,Baseline,3
+191,Q6,2,Baseline,2
+192,Q6,3,Baseline,3
+193,Q6,1,Baseline,1
+194,Q6,3,Baseline,3
+195,Q6,3,Baseline,3
+196,Q6,2,Baseline,3
+197,Q6,3,Baseline,3
+198,Q6,3,Baseline,3
+199,Q6,3,Baseline,3
+200,Q6,3,Baseline,3
+1,Q7,1,Baseline,1
+2,Q7,1,Baseline,1
+3,Q7,1,Baseline,1
+4,Q7,1,Baseline,1
+5,Q7,2,Baseline,2
+6,Q7,1,Baseline,1
+7,Q7,2,Baseline,2
+8,Q7,2,Baseline,2
+9,Q7,1,Baseline,1
+10,Q7,1,Baseline,1
+11,Q7,2,Baseline,2
+12,Q7,1,Baseline,1
+13,Q7,1,Baseline,1
+14,Q7,2,Baseline,2
+15,Q7,2,Baseline,2
+16,Q7,1,Baseline,1
+17,Q7,3,Baseline,3
+18,Q7,1,Baseline,1
+19,Q7,1,Baseline,1
+20,Q7,2,Baseline,1
+21,Q7,3,Baseline,2
+22,Q7,2,Baseline,2
+23,Q7,1,Baseline,1
+24,Q7,2,Baseline,1
+25,Q7,3,Baseline,3
+26,Q7,3,Baseline,3
+27,Q7,3,Baseline,3
+28,Q7,2,Baseline,1
+29,Q7,1,Baseline,1
+30,Q7,3,Baseline,3
+31,Q7,1,Baseline,1
+32,Q7,2,Baseline,2
+33,Q7,2,Baseline,1
+34,Q7,1,Baseline,1
+35,Q7,3,Baseline,3
+36,Q7,1,Baseline,2
+37,Q7,1,Baseline,1
+38,Q7,1,Baseline,1
+39,Q7,2,Baseline,1
+40,Q7,2,Baseline,2
+41,Q7,3,Baseline,3
+42,Q7,1,Baseline,1
+43,Q7,3,Baseline,2
+44,Q7,2,Baseline,1
+45,Q7,1,Baseline,1
+46,Q7,1,Baseline,1
+47,Q7,3,Baseline,3
+48,Q7,3,Baseline,3
+49,Q7,1,Baseline,1
+50,Q7,2,Baseline,2
+51,Q7,1,Baseline,1
+52,Q7,3,Baseline,1
+53,Q7,3,Baseline,3
+54,Q7,2,Baseline,2
+55,Q7,2,Baseline,2
+56,Q7,3,Baseline,2
+57,Q7,1,Baseline,1
+58,Q7,2,Baseline,2
+59,Q7,3,Baseline,3
+60,Q7,1,Baseline,1
+61,Q7,2,Baseline,2
+62,Q7,2,Baseline,2
+63,Q7,1,Baseline,1
+64,Q7,1,Baseline,1
+65,Q7,2,Baseline,2
+66,Q7,2,Baseline,2
+67,Q7,2,Baseline,3
+68,Q7,3,Baseline,3
+69,Q7,2,Baseline,2
+70,Q7,2,Baseline,2
+71,Q7,1,Baseline,1
+72,Q7,1,Baseline,3
+73,Q7,3,Baseline,3
+74,Q7,1,Baseline,1
+75,Q7,2,Baseline,2
+76,Q7,1,Baseline,1
+77,Q7,1,Baseline,1
+78,Q7,2,Baseline,2
+79,Q7,2,Baseline,2
+80,Q7,2,Baseline,2
+81,Q7,3,Baseline,3
+82,Q7,3,Baseline,3
+83,Q7,2,Baseline,2
+84,Q7,2,Baseline,2
+85,Q7,2,Baseline,3
+86,Q7,2,Baseline,2
+87,Q7,1,Baseline,1
+88,Q7,2,Baseline,2
+89,Q7,1,Baseline,1
+90,Q7,3,Baseline,3
+91,Q7,3,Baseline,3
+92,Q7,1,Baseline,1
+93,Q7,2,Baseline,2
+94,Q7,2,Baseline,2
+95,Q7,1,Baseline,1
+96,Q7,3,Baseline,3
+97,Q7,1,Baseline,1
+98,Q7,2,Baseline,2
+99,Q7,1,Baseline,1
+100,Q7,3,Baseline,3
+101,Q7,2,Baseline,2
+102,Q7,3,Baseline,3
+103,Q7,2,Baseline,2
+104,Q7,2,Baseline,2
+105,Q7,1,Baseline,1
+106,Q7,1,Baseline,1
+107,Q7,2,Baseline,1
+108,Q7,1,Baseline,1
+109,Q7,2,Baseline,2
+110,Q7,2,Baseline,2
+111,Q7,3,Baseline,3
+112,Q7,2,Baseline,2
+113,Q7,3,Baseline,3
+114,Q7,2,Baseline,2
+115,Q7,2,Baseline,2
+116,Q7,3,Baseline,3
+117,Q7,2,Baseline,2
+118,Q7,3,Baseline,3
+119,Q7,1,Baseline,1
+120,Q7,2,Baseline,2
+121,Q7,1,Baseline,1
+122,Q7,3,Baseline,3
+123,Q7,3,Baseline,3
+124,Q7,1,Baseline,1
+125,Q7,3,Baseline,3
+126,Q7,3,Baseline,3
+127,Q7,1,Baseline,2
+128,Q7,2,Baseline,2
+129,Q7,3,Baseline,3
+130,Q7,1,Baseline,1
+131,Q7,3,Baseline,3
+132,Q7,2,Baseline,2
+133,Q7,1,Baseline,1
+134,Q7,1,Baseline,1
+135,Q7,2,Baseline,2
+136,Q7,2,Baseline,3
+137,Q7,3,Baseline,2
+138,Q7,2,Baseline,2
+139,Q7,1,Baseline,2
+140,Q7,1,Baseline,1
+141,Q7,1,Baseline,1
+142,Q7,3,Baseline,3
+143,Q7,2,Baseline,2
+144,Q7,3,Baseline,3
+145,Q7,3,Baseline,3
+146,Q7,1,Baseline,1
+147,Q7,2,Baseline,2
+148,Q7,2,Baseline,2
+149,Q7,3,Baseline,3
+150,Q7,2,Baseline,2
+151,Q7,3,Baseline,3
+152,Q7,2,Baseline,2
+153,Q7,1,Baseline,1
+154,Q7,1,Baseline,1
+155,Q7,2,Baseline,2
+156,Q7,1,Baseline,1
+157,Q7,2,Baseline,2
+158,Q7,2,Baseline,1
+159,Q7,3,Baseline,3
+160,Q7,2,Baseline,2
+161,Q7,2,Baseline,3
+162,Q7,2,Baseline,2
+163,Q7,2,Baseline,2
+164,Q7,2,Baseline,2
+165,Q7,2,Baseline,2
+166,Q7,3,Baseline,3
+167,Q7,3,Baseline,3
+168,Q7,1,Baseline,1
+169,Q7,1,Baseline,1
+170,Q7,3,Baseline,3
+171,Q7,3,Baseline,3
+172,Q7,2,Baseline,2
+173,Q7,1,Baseline,1
+174,Q7,2,Baseline,2
+175,Q7,2,Baseline,3
+176,Q7,2,Baseline,2
+177,Q7,3,Baseline,3
+178,Q7,1,Baseline,1
+179,Q7,3,Baseline,3
+180,Q7,3,Baseline,3
+181,Q7,3,Baseline,3
+182,Q7,1,Baseline,1
+183,Q7,2,Baseline,2
+184,Q7,2,Baseline,2
+185,Q7,2,Baseline,2
+186,Q7,3,Baseline,3
+187,Q7,3,Baseline,2
+188,Q7,3,Baseline,3
+189,Q7,2,Baseline,3
+190,Q7,2,Baseline,2
+191,Q7,1,Baseline,1
+192,Q7,1,Baseline,1
+193,Q7,1,Baseline,1
+194,Q7,1,Baseline,2
+195,Q7,3,Baseline,3
+196,Q7,2,Baseline,3
+197,Q7,1,Baseline,1
+198,Q7,3,Baseline,3
+199,Q7,1,Baseline,1
+200,Q7,3,Baseline,3
+1,Q8,1,Baseline,1
+2,Q8,2,Baseline,2
+3,Q8,1,Baseline,1
+4,Q8,1,Baseline,1
+5,Q8,2,Baseline,2
+6,Q8,3,Baseline,2
+7,Q8,2,Baseline,2
+8,Q8,1,Baseline,1
+9,Q8,2,Baseline,2
+10,Q8,1,Baseline,1
+11,Q8,2,Baseline,1
+12,Q8,1,Baseline,1
+13,Q8,1,Baseline,1
+14,Q8,3,Baseline,3
+15,Q8,2,Baseline,2
+16,Q8,2,Baseline,1
+17,Q8,3,Baseline,3
+18,Q8,1,Baseline,1
+19,Q8,3,Baseline,1
+20,Q8,1,Baseline,1
+21,Q8,1,Baseline,1
+22,Q8,3,Baseline,3
+23,Q8,1,Baseline,1
+24,Q8,1,Baseline,1
+25,Q8,3,Baseline,3
+26,Q8,1,Baseline,1
+27,Q8,2,Baseline,3
+28,Q8,1,Baseline,1
+29,Q8,3,Baseline,3
+30,Q8,2,Baseline,2
+31,Q8,3,Baseline,3
+32,Q8,1,Baseline,2
+33,Q8,1,Baseline,1
+34,Q8,1,Baseline,1
+35,Q8,3,Baseline,3
+36,Q8,3,Baseline,3
+37,Q8,1,Baseline,1
+38,Q8,1,Baseline,1
+39,Q8,3,Baseline,2
+40,Q8,3,Baseline,3
+41,Q8,3,Baseline,3
+42,Q8,1,Baseline,1
+43,Q8,1,Baseline,1
+44,Q8,1,Baseline,1
+45,Q8,2,Baseline,2
+46,Q8,3,Baseline,3
+47,Q8,1,Baseline,1
+48,Q8,2,Baseline,2
+49,Q8,3,Baseline,3
+50,Q8,2,Baseline,2
+51,Q8,1,Baseline,1
+52,Q8,1,Baseline,1
+53,Q8,3,Baseline,3
+54,Q8,3,Baseline,3
+55,Q8,3,Baseline,3
+56,Q8,1,Baseline,1
+57,Q8,1,Baseline,1
+58,Q8,1,Baseline,1
+59,Q8,3,Baseline,3
+60,Q8,1,Baseline,1
+61,Q8,3,Baseline,3
+62,Q8,2,Baseline,2
+63,Q8,3,Baseline,3
+64,Q8,1,Baseline,1
+65,Q8,2,Baseline,2
+66,Q8,3,Baseline,2
+67,Q8,3,Baseline,3
+68,Q8,3,Baseline,3
+69,Q8,2,Baseline,2
+70,Q8,3,Baseline,3
+71,Q8,3,Baseline,3
+72,Q8,2,Baseline,3
+73,Q8,3,Baseline,3
+74,Q8,1,Baseline,1
+75,Q8,3,Baseline,2
+76,Q8,1,Baseline,1
+77,Q8,1,Baseline,1
+78,Q8,2,Baseline,2
+79,Q8,2,Baseline,2
+80,Q8,1,Baseline,1
+81,Q8,3,Baseline,3
+82,Q8,3,Baseline,3
+83,Q8,1,Baseline,1
+84,Q8,2,Baseline,2
+85,Q8,3,Baseline,3
+86,Q8,2,Baseline,2
+87,Q8,1,Baseline,1
+88,Q8,2,Baseline,2
+89,Q8,1,Baseline,1
+90,Q8,3,Baseline,3
+91,Q8,2,Baseline,3
+92,Q8,1,Baseline,1
+93,Q8,2,Baseline,2
+94,Q8,3,Baseline,3
+95,Q8,1,Baseline,1
+96,Q8,2,Baseline,2
+97,Q8,2,Baseline,2
+98,Q8,1,Baseline,1
+99,Q8,2,Baseline,2
+100,Q8,2,Baseline,2
+101,Q8,3,Baseline,2
+102,Q8,3,Baseline,3
+103,Q8,1,Baseline,1
+104,Q8,1,Baseline,2
+105,Q8,2,Baseline,2
+106,Q8,3,Baseline,2
+107,Q8,2,Baseline,1
+108,Q8,2,Baseline,1
+109,Q8,1,Baseline,1
+110,Q8,2,Baseline,2
+111,Q8,3,Baseline,3
+112,Q8,3,Baseline,3
+113,Q8,3,Baseline,3
+114,Q8,2,Baseline,2
+115,Q8,1,Baseline,1
+116,Q8,3,Baseline,3
+117,Q8,1,Baseline,1
+118,Q8,1,Baseline,2
+119,Q8,2,Baseline,1
+120,Q8,1,Baseline,1
+121,Q8,2,Baseline,2
+122,Q8,3,Baseline,3
+123,Q8,1,Baseline,1
+124,Q8,3,Baseline,3
+125,Q8,3,Baseline,3
+126,Q8,2,Baseline,2
+127,Q8,3,Baseline,3
+128,Q8,3,Baseline,3
+129,Q8,3,Baseline,3
+130,Q8,3,Baseline,3
+131,Q8,2,Baseline,2
+132,Q8,2,Baseline,2
+133,Q8,1,Baseline,1
+134,Q8,1,Baseline,1
+135,Q8,3,Baseline,3
+136,Q8,3,Baseline,3
+137,Q8,2,Baseline,2
+138,Q8,1,Baseline,3
+139,Q8,3,Baseline,3
+140,Q8,3,Baseline,1
+141,Q8,3,Baseline,3
+142,Q8,3,Baseline,3
+143,Q8,2,Baseline,2
+144,Q8,3,Baseline,3
+145,Q8,2,Baseline,3
+146,Q8,2,Baseline,2
+147,Q8,3,Baseline,3
+148,Q8,3,Baseline,3
+149,Q8,2,Baseline,2
+150,Q8,1,Baseline,1
+151,Q8,2,Baseline,2
+152,Q8,1,Baseline,1
+153,Q8,2,Baseline,2
+154,Q8,1,Baseline,1
+155,Q8,3,Baseline,3
+156,Q8,1,Baseline,1
+157,Q8,1,Baseline,1
+158,Q8,2,Baseline,1
+159,Q8,3,Baseline,3
+160,Q8,3,Baseline,3
+161,Q8,3,Baseline,3
+162,Q8,1,Baseline,1
+163,Q8,1,Baseline,1
+164,Q8,3,Baseline,3
+165,Q8,1,Baseline,1
+166,Q8,1,Baseline,2
+167,Q8,3,Baseline,3
+168,Q8,3,Baseline,3
+169,Q8,3,Baseline,3
+170,Q8,3,Baseline,3
+171,Q8,2,Baseline,2
+172,Q8,3,Baseline,3
+173,Q8,1,Baseline,1
+174,Q8,1,Baseline,1
+175,Q8,3,Baseline,3
+176,Q8,3,Baseline,3
+177,Q8,3,Baseline,3
+178,Q8,3,Baseline,3
+179,Q8,3,Baseline,3
+180,Q8,2,Baseline,2
+181,Q8,3,Baseline,3
+182,Q8,3,Baseline,2
+183,Q8,1,Baseline,1
+184,Q8,3,Baseline,3
+185,Q8,2,Baseline,2
+186,Q8,3,Baseline,3
+187,Q8,1,Baseline,1
+188,Q8,2,Baseline,3
+189,Q8,3,Baseline,3
+190,Q8,3,Baseline,3
+191,Q8,2,Baseline,2
+192,Q8,3,Baseline,3
+193,Q8,3,Baseline,2
+194,Q8,3,Baseline,3
+195,Q8,3,Baseline,3
+196,Q8,3,Baseline,3
+197,Q8,2,Baseline,2
+198,Q8,3,Baseline,3
+199,Q8,3,Baseline,3
+200,Q8,1,Baseline,1
+1,Q1,2,Adverse (about 1-in-5),2
+2,Q1,2,Adverse (about 1-in-5),2
+3,Q1,3,Adverse (about 1-in-5),3
+4,Q1,1,Adverse (about 1-in-5),1
+5,Q1,2,Adverse (about 1-in-5),3
+6,Q1,3,Adverse (about 1-in-5),3
+7,Q1,3,Adverse (about 1-in-5),3
+8,Q1,3,Adverse (about 1-in-5),3
+9,Q1,4,Adverse (about 1-in-5),4
+10,Q1,2,Adverse (about 1-in-5),2
+11,Q1,2,Adverse (about 1-in-5),2
+12,Q1,2,Adverse (about 1-in-5),1
+13,Q1,2,Adverse (about 1-in-5),2
+14,Q1,3,Adverse (about 1-in-5),3
+15,Q1,3,Adverse (about 1-in-5),4
+16,Q1,1,Adverse (about 1-in-5),1
+17,Q1,4,Adverse (about 1-in-5),4
+18,Q1,4,Adverse (about 1-in-5),4
+19,Q1,1,Adverse (about 1-in-5),1
+20,Q1,1,Adverse (about 1-in-5),1
+21,Q1,3,Adverse (about 1-in-5),3
+22,Q1,3,Adverse (about 1-in-5),3
+23,Q1,3,Adverse (about 1-in-5),2
+24,Q1,2,Adverse (about 1-in-5),2
+25,Q1,2,Adverse (about 1-in-5),3
+26,Q1,2,Adverse (about 1-in-5),3
+27,Q1,4,Adverse (about 1-in-5),4
+28,Q1,2,Adverse (about 1-in-5),2
+29,Q1,3,Adverse (about 1-in-5),3
+30,Q1,2,Adverse (about 1-in-5),3
+31,Q1,4,Adverse (about 1-in-5),4
+32,Q1,2,Adverse (about 1-in-5),3
+33,Q1,1,Adverse (about 1-in-5),1
+34,Q1,1,Adverse (about 1-in-5),1
+35,Q1,3,Adverse (about 1-in-5),4
+36,Q1,4,Adverse (about 1-in-5),4
+37,Q1,1,Adverse (about 1-in-5),1
+38,Q1,2,Adverse (about 1-in-5),2
+39,Q1,1,Adverse (about 1-in-5),1
+40,Q1,2,Adverse (about 1-in-5),3
+41,Q1,3,Adverse (about 1-in-5),3
+42,Q1,2,Adverse (about 1-in-5),2
+43,Q1,1,Adverse (about 1-in-5),1
+44,Q1,1,Adverse (about 1-in-5),1
+45,Q1,1,Adverse (about 1-in-5),2
+46,Q1,3,Adverse (about 1-in-5),3
+47,Q1,3,Adverse (about 1-in-5),3
+48,Q1,1,Adverse (about 1-in-5),2
+49,Q1,2,Adverse (about 1-in-5),3
+50,Q1,1,Adverse (about 1-in-5),1
+51,Q1,3,Adverse (about 1-in-5),3
+52,Q1,1,Adverse (about 1-in-5),1
+53,Q1,1,Adverse (about 1-in-5),2
+54,Q1,1,Adverse (about 1-in-5),2
+55,Q1,3,Adverse (about 1-in-5),3
+56,Q1,2,Adverse (about 1-in-5),2
+57,Q1,2,Adverse (about 1-in-5),2
+58,Q1,1,Adverse (about 1-in-5),1
+59,Q1,2,Adverse (about 1-in-5),3
+60,Q1,4,Adverse (about 1-in-5),4
+61,Q1,3,Adverse (about 1-in-5),4
+62,Q1,3,Adverse (about 1-in-5),3
+63,Q1,3,Adverse (about 1-in-5),3
+64,Q1,3,Adverse (about 1-in-5),3
+65,Q1,3,Adverse (about 1-in-5),3
+66,Q1,1,Adverse (about 1-in-5),1
+67,Q1,4,Adverse (about 1-in-5),4
+68,Q1,3,Adverse (about 1-in-5),3
+69,Q1,4,Adverse (about 1-in-5),4
+70,Q1,2,Adverse (about 1-in-5),3
+71,Q1,1,Adverse (about 1-in-5),1
+72,Q1,4,Adverse (about 1-in-5),4
+73,Q1,4,Adverse (about 1-in-5),4
+74,Q1,1,Adverse (about 1-in-5),1
+75,Q1,1,Adverse (about 1-in-5),1
+76,Q1,1,Adverse (about 1-in-5),1
+77,Q1,1,Adverse (about 1-in-5),1
+78,Q1,2,Adverse (about 1-in-5),2
+79,Q1,4,Adverse (about 1-in-5),4
+80,Q1,2,Adverse (about 1-in-5),2
+81,Q1,2,Adverse (about 1-in-5),3
+82,Q1,3,Adverse (about 1-in-5),4
+83,Q1,3,Adverse (about 1-in-5),3
+84,Q1,3,Adverse (about 1-in-5),3
+85,Q1,4,Adverse (about 1-in-5),4
+86,Q1,4,Adverse (about 1-in-5),4
+87,Q1,1,Adverse (about 1-in-5),1
+88,Q1,4,Adverse (about 1-in-5),4
+89,Q1,1,Adverse (about 1-in-5),1
+90,Q1,3,Adverse (about 1-in-5),4
+91,Q1,4,Adverse (about 1-in-5),4
+92,Q1,3,Adverse (about 1-in-5),3
+93,Q1,3,Adverse (about 1-in-5),3
+94,Q1,3,Adverse (about 1-in-5),4
+95,Q1,3,Adverse (about 1-in-5),3
+96,Q1,3,Adverse (about 1-in-5),3
+97,Q1,3,Adverse (about 1-in-5),3
+98,Q1,1,Adverse (about 1-in-5),1
+99,Q1,2,Adverse (about 1-in-5),2
+100,Q1,2,Adverse (about 1-in-5),2
+101,Q1,1,Adverse (about 1-in-5),1
+102,Q1,1,Adverse (about 1-in-5),3
+103,Q1,1,Adverse (about 1-in-5),2
+104,Q1,3,Adverse (about 1-in-5),4
+105,Q1,4,Adverse (about 1-in-5),4
+106,Q1,1,Adverse (about 1-in-5),1
+107,Q1,1,Adverse (about 1-in-5),1
+108,Q1,2,Adverse (about 1-in-5),2
+109,Q1,3,Adverse (about 1-in-5),3
+110,Q1,4,Adverse (about 1-in-5),4
+111,Q1,2,Adverse (about 1-in-5),2
+112,Q1,3,Adverse (about 1-in-5),4
+113,Q1,4,Adverse (about 1-in-5),4
+114,Q1,4,Adverse (about 1-in-5),4
+115,Q1,4,Adverse (about 1-in-5),3
+116,Q1,2,Adverse (about 1-in-5),4
+117,Q1,3,Adverse (about 1-in-5),3
+118,Q1,4,Adverse (about 1-in-5),4
+119,Q1,1,Adverse (about 1-in-5),1
+120,Q1,2,Adverse (about 1-in-5),2
+121,Q1,2,Adverse (about 1-in-5),2
+122,Q1,4,Adverse (about 1-in-5),4
+123,Q1,2,Adverse (about 1-in-5),2
+124,Q1,3,Adverse (about 1-in-5),3
+125,Q1,3,Adverse (about 1-in-5),4
+126,Q1,2,Adverse (about 1-in-5),3
+127,Q1,4,Adverse (about 1-in-5),4
+128,Q1,4,Adverse (about 1-in-5),4
+129,Q1,4,Adverse (about 1-in-5),4
+130,Q1,2,Adverse (about 1-in-5),2
+131,Q1,3,Adverse (about 1-in-5),3
+132,Q1,2,Adverse (about 1-in-5),4
+133,Q1,2,Adverse (about 1-in-5),2
+134,Q1,1,Adverse (about 1-in-5),1
+135,Q1,3,Adverse (about 1-in-5),4
+136,Q1,4,Adverse (about 1-in-5),4
+137,Q1,1,Adverse (about 1-in-5),1
+138,Q1,3,Adverse (about 1-in-5),4
+139,Q1,4,Adverse (about 1-in-5),4
+140,Q1,1,Adverse (about 1-in-5),1
+141,Q1,1,Adverse (about 1-in-5),2
+142,Q1,4,Adverse (about 1-in-5),4
+143,Q1,3,Adverse (about 1-in-5),3
+144,Q1,3,Adverse (about 1-in-5),4
+145,Q1,4,Adverse (about 1-in-5),4
+146,Q1,3,Adverse (about 1-in-5),3
+147,Q1,1,Adverse (about 1-in-5),2
+148,Q1,4,Adverse (about 1-in-5),4
+149,Q1,1,Adverse (about 1-in-5),2
+150,Q1,2,Adverse (about 1-in-5),2
+151,Q1,1,Adverse (about 1-in-5),3
+152,Q1,2,Adverse (about 1-in-5),2
+153,Q1,2,Adverse (about 1-in-5),2
+154,Q1,1,Adverse (about 1-in-5),1
+155,Q1,4,Adverse (about 1-in-5),4
+156,Q1,1,Adverse (about 1-in-5),1
+157,Q1,3,Adverse (about 1-in-5),3
+158,Q1,1,Adverse (about 1-in-5),1
+159,Q1,3,Adverse (about 1-in-5),3
+160,Q1,3,Adverse (about 1-in-5),4
+161,Q1,4,Adverse (about 1-in-5),4
+162,Q1,3,Adverse (about 1-in-5),3
+163,Q1,3,Adverse (about 1-in-5),3
+164,Q1,3,Adverse (about 1-in-5),4
+165,Q1,2,Adverse (about 1-in-5),2
+166,Q1,3,Adverse (about 1-in-5),4
+167,Q1,3,Adverse (about 1-in-5),4
+168,Q1,3,Adverse (about 1-in-5),3
+169,Q1,1,Adverse (about 1-in-5),2
+170,Q1,4,Adverse (about 1-in-5),4
+171,Q1,4,Adverse (about 1-in-5),4
+172,Q1,3,Adverse (about 1-in-5),3
+173,Q1,2,Adverse (about 1-in-5),2
+174,Q1,2,Adverse (about 1-in-5),2
+175,Q1,3,Adverse (about 1-in-5),4
+176,Q1,3,Adverse (about 1-in-5),4
+177,Q1,1,Adverse (about 1-in-5),4
+178,Q1,2,Adverse (about 1-in-5),2
+179,Q1,3,Adverse (about 1-in-5),4
+180,Q1,4,Adverse (about 1-in-5),4
+181,Q1,4,Adverse (about 1-in-5),4
+182,Q1,1,Adverse (about 1-in-5),1
+183,Q1,3,Adverse (about 1-in-5),3
+184,Q1,1,Adverse (about 1-in-5),3
+185,Q1,3,Adverse (about 1-in-5),3
+186,Q1,3,Adverse (about 1-in-5),3
+187,Q1,3,Adverse (about 1-in-5),3
+188,Q1,4,Adverse (about 1-in-5),4
+189,Q1,4,Adverse (about 1-in-5),4
+190,Q1,1,Adverse (about 1-in-5),2
+191,Q1,2,Adverse (about 1-in-5),2
+192,Q1,4,Adverse (about 1-in-5),4
+193,Q1,3,Adverse (about 1-in-5),3
+194,Q1,4,Adverse (about 1-in-5),4
+195,Q1,3,Adverse (about 1-in-5),4
+196,Q1,4,Adverse (about 1-in-5),4
+197,Q1,1,Adverse (about 1-in-5),2
+198,Q1,2,Adverse (about 1-in-5),3
+199,Q1,2,Adverse (about 1-in-5),2
+200,Q1,4,Adverse (about 1-in-5),4
+1,Q2,1,Adverse (about 1-in-5),1
+2,Q2,1,Adverse (about 1-in-5),1
+3,Q2,4,Adverse (about 1-in-5),4
+4,Q2,2,Adverse (about 1-in-5),2
+5,Q2,4,Adverse (about 1-in-5),4
+6,Q2,3,Adverse (about 1-in-5),3
+7,Q2,2,Adverse (about 1-in-5),3
+8,Q2,3,Adverse (about 1-in-5),3
+9,Q2,4,Adverse (about 1-in-5),4
+10,Q2,2,Adverse (about 1-in-5),2
+11,Q2,2,Adverse (about 1-in-5),2
+12,Q2,2,Adverse (about 1-in-5),2
+13,Q2,1,Adverse (about 1-in-5),1
+14,Q2,2,Adverse (about 1-in-5),3
+15,Q2,3,Adverse (about 1-in-5),4
+16,Q2,2,Adverse (about 1-in-5),2
+17,Q2,4,Adverse (about 1-in-5),4
+18,Q2,3,Adverse (about 1-in-5),3
+19,Q2,1,Adverse (about 1-in-5),1
+20,Q2,3,Adverse (about 1-in-5),3
+21,Q2,1,Adverse (about 1-in-5),1
+22,Q2,3,Adverse (about 1-in-5),3
+23,Q2,1,Adverse (about 1-in-5),1
+24,Q2,3,Adverse (about 1-in-5),3
+25,Q2,3,Adverse (about 1-in-5),3
+26,Q2,3,Adverse (about 1-in-5),4
+27,Q2,4,Adverse (about 1-in-5),4
+28,Q2,3,Adverse (about 1-in-5),2
+29,Q2,4,Adverse (about 1-in-5),4
+30,Q2,3,Adverse (about 1-in-5),4
+31,Q2,4,Adverse (about 1-in-5),4
+32,Q2,3,Adverse (about 1-in-5),4
+33,Q2,1,Adverse (about 1-in-5),1
+34,Q2,2,Adverse (about 1-in-5),1
+35,Q2,4,Adverse (about 1-in-5),4
+36,Q2,4,Adverse (about 1-in-5),4
+37,Q2,4,Adverse (about 1-in-5),3
+38,Q2,1,Adverse (about 1-in-5),1
+39,Q2,1,Adverse (about 1-in-5),1
+40,Q2,4,Adverse (about 1-in-5),4
+41,Q2,3,Adverse (about 1-in-5),4
+42,Q2,1,Adverse (about 1-in-5),1
+43,Q2,1,Adverse (about 1-in-5),1
+44,Q2,3,Adverse (about 1-in-5),3
+45,Q2,3,Adverse (about 1-in-5),3
+46,Q2,3,Adverse (about 1-in-5),3
+47,Q2,3,Adverse (about 1-in-5),3
+48,Q2,4,Adverse (about 1-in-5),4
+49,Q2,4,Adverse (about 1-in-5),4
+50,Q2,3,Adverse (about 1-in-5),3
+51,Q2,1,Adverse (about 1-in-5),1
+52,Q2,1,Adverse (about 1-in-5),1
+53,Q2,3,Adverse (about 1-in-5),3
+54,Q2,4,Adverse (about 1-in-5),4
+55,Q2,2,Adverse (about 1-in-5),2
+56,Q2,2,Adverse (about 1-in-5),2
+57,Q2,3,Adverse (about 1-in-5),3
+58,Q2,2,Adverse (about 1-in-5),2
+59,Q2,4,Adverse (about 1-in-5),4
+60,Q2,3,Adverse (about 1-in-5),3
+61,Q2,3,Adverse (about 1-in-5),4
+62,Q2,3,Adverse (about 1-in-5),3
+63,Q2,4,Adverse (about 1-in-5),4
+64,Q2,3,Adverse (about 1-in-5),3
+65,Q2,2,Adverse (about 1-in-5),2
+66,Q2,1,Adverse (about 1-in-5),1
+67,Q2,4,Adverse (about 1-in-5),4
+68,Q2,3,Adverse (about 1-in-5),4
+69,Q2,3,Adverse (about 1-in-5),4
+70,Q2,4,Adverse (about 1-in-5),4
+71,Q2,4,Adverse (about 1-in-5),4
+72,Q2,4,Adverse (about 1-in-5),4
+73,Q2,4,Adverse (about 1-in-5),4
+74,Q2,2,Adverse (about 1-in-5),2
+75,Q2,1,Adverse (about 1-in-5),1
+76,Q2,3,Adverse (about 1-in-5),2
+77,Q2,4,Adverse (about 1-in-5),3
+78,Q2,3,Adverse (about 1-in-5),3
+79,Q2,4,Adverse (about 1-in-5),4
+80,Q2,1,Adverse (about 1-in-5),2
+81,Q2,3,Adverse (about 1-in-5),3
+82,Q2,3,Adverse (about 1-in-5),4
+83,Q2,3,Adverse (about 1-in-5),3
+84,Q2,3,Adverse (about 1-in-5),3
+85,Q2,3,Adverse (about 1-in-5),4
+86,Q2,4,Adverse (about 1-in-5),4
+87,Q2,1,Adverse (about 1-in-5),1
+88,Q2,3,Adverse (about 1-in-5),3
+89,Q2,2,Adverse (about 1-in-5),2
+90,Q2,4,Adverse (about 1-in-5),4
+91,Q2,2,Adverse (about 1-in-5),4
+92,Q2,4,Adverse (about 1-in-5),4
+93,Q2,4,Adverse (about 1-in-5),4
+94,Q2,2,Adverse (about 1-in-5),3
+95,Q2,4,Adverse (about 1-in-5),4
+96,Q2,3,Adverse (about 1-in-5),3
+97,Q2,4,Adverse (about 1-in-5),4
+98,Q2,3,Adverse (about 1-in-5),3
+99,Q2,4,Adverse (about 1-in-5),4
+100,Q2,2,Adverse (about 1-in-5),3
+101,Q2,3,Adverse (about 1-in-5),3
+102,Q2,4,Adverse (about 1-in-5),4
+103,Q2,3,Adverse (about 1-in-5),3
+104,Q2,3,Adverse (about 1-in-5),4
+105,Q2,4,Adverse (about 1-in-5),4
+106,Q2,1,Adverse (about 1-in-5),1
+107,Q2,1,Adverse (about 1-in-5),1
+108,Q2,4,Adverse (about 1-in-5),3
+109,Q2,3,Adverse (about 1-in-5),3
+110,Q2,3,Adverse (about 1-in-5),3
+111,Q2,3,Adverse (about 1-in-5),3
+112,Q2,3,Adverse (about 1-in-5),4
+113,Q2,4,Adverse (about 1-in-5),4
+114,Q2,3,Adverse (about 1-in-5),3
+115,Q2,2,Adverse (about 1-in-5),2
+116,Q2,4,Adverse (about 1-in-5),4
+117,Q2,4,Adverse (about 1-in-5),4
+118,Q2,2,Adverse (about 1-in-5),3
+119,Q2,1,Adverse (about 1-in-5),1
+120,Q2,4,Adverse (about 1-in-5),4
+121,Q2,3,Adverse (about 1-in-5),3
+122,Q2,4,Adverse (about 1-in-5),4
+123,Q2,2,Adverse (about 1-in-5),2
+124,Q2,1,Adverse (about 1-in-5),1
+125,Q2,4,Adverse (about 1-in-5),4
+126,Q2,4,Adverse (about 1-in-5),4
+127,Q2,4,Adverse (about 1-in-5),4
+128,Q2,4,Adverse (about 1-in-5),4
+129,Q2,4,Adverse (about 1-in-5),4
+130,Q2,4,Adverse (about 1-in-5),4
+131,Q2,2,Adverse (about 1-in-5),2
+132,Q2,4,Adverse (about 1-in-5),4
+133,Q2,3,Adverse (about 1-in-5),3
+134,Q2,2,Adverse (about 1-in-5),2
+135,Q2,4,Adverse (about 1-in-5),4
+136,Q2,4,Adverse (about 1-in-5),4
+137,Q2,2,Adverse (about 1-in-5),2
+138,Q2,4,Adverse (about 1-in-5),4
+139,Q2,3,Adverse (about 1-in-5),4
+140,Q2,2,Adverse (about 1-in-5),2
+141,Q2,2,Adverse (about 1-in-5),2
+142,Q2,4,Adverse (about 1-in-5),4
+143,Q2,4,Adverse (about 1-in-5),4
+144,Q2,1,Adverse (about 1-in-5),3
+145,Q2,4,Adverse (about 1-in-5),4
+146,Q2,3,Adverse (about 1-in-5),3
+147,Q2,1,Adverse (about 1-in-5),2
+148,Q2,3,Adverse (about 1-in-5),3
+149,Q2,3,Adverse (about 1-in-5),3
+150,Q2,4,Adverse (about 1-in-5),4
+151,Q2,3,Adverse (about 1-in-5),4
+152,Q2,4,Adverse (about 1-in-5),4
+153,Q2,4,Adverse (about 1-in-5),4
+154,Q2,3,Adverse (about 1-in-5),3
+155,Q2,4,Adverse (about 1-in-5),4
+156,Q2,3,Adverse (about 1-in-5),3
+157,Q2,4,Adverse (about 1-in-5),4
+158,Q2,2,Adverse (about 1-in-5),2
+159,Q2,2,Adverse (about 1-in-5),2
+160,Q2,4,Adverse (about 1-in-5),4
+161,Q2,4,Adverse (about 1-in-5),4
+162,Q2,4,Adverse (about 1-in-5),4
+163,Q2,2,Adverse (about 1-in-5),2
+164,Q2,4,Adverse (about 1-in-5),4
+165,Q2,1,Adverse (about 1-in-5),2
+166,Q2,4,Adverse (about 1-in-5),4
+167,Q2,4,Adverse (about 1-in-5),4
+168,Q2,1,Adverse (about 1-in-5),2
+169,Q2,3,Adverse (about 1-in-5),3
+170,Q2,4,Adverse (about 1-in-5),4
+171,Q2,3,Adverse (about 1-in-5),3
+172,Q2,2,Adverse (about 1-in-5),3
+173,Q2,1,Adverse (about 1-in-5),1
+174,Q2,4,Adverse (about 1-in-5),4
+175,Q2,4,Adverse (about 1-in-5),4
+176,Q2,4,Adverse (about 1-in-5),4
+177,Q2,4,Adverse (about 1-in-5),4
+178,Q2,1,Adverse (about 1-in-5),1
+179,Q2,4,Adverse (about 1-in-5),4
+180,Q2,3,Adverse (about 1-in-5),4
+181,Q2,4,Adverse (about 1-in-5),4
+182,Q2,1,Adverse (about 1-in-5),1
+183,Q2,3,Adverse (about 1-in-5),3
+184,Q2,4,Adverse (about 1-in-5),4
+185,Q2,2,Adverse (about 1-in-5),3
+186,Q2,1,Adverse (about 1-in-5),3
+187,Q2,3,Adverse (about 1-in-5),3
+188,Q2,4,Adverse (about 1-in-5),4
+189,Q2,4,Adverse (about 1-in-5),4
+190,Q2,4,Adverse (about 1-in-5),4
+191,Q2,4,Adverse (about 1-in-5),4
+192,Q2,3,Adverse (about 1-in-5),3
+193,Q2,1,Adverse (about 1-in-5),1
+194,Q2,4,Adverse (about 1-in-5),4
+195,Q2,4,Adverse (about 1-in-5),4
+196,Q2,3,Adverse (about 1-in-5),4
+197,Q2,3,Adverse (about 1-in-5),3
+198,Q2,4,Adverse (about 1-in-5),4
+199,Q2,1,Adverse (about 1-in-5),2
+200,Q2,4,Adverse (about 1-in-5),4
+1,Q3,1,Adverse (about 1-in-5),1
+2,Q3,2,Adverse (about 1-in-5),2
+3,Q3,1,Adverse (about 1-in-5),1
+4,Q3,1,Adverse (about 1-in-5),1
+5,Q3,3,Adverse (about 1-in-5),3
+6,Q3,1,Adverse (about 1-in-5),1
+7,Q3,2,Adverse (about 1-in-5),2
+8,Q3,2,Adverse (about 1-in-5),2
+9,Q3,2,Adverse (about 1-in-5),2
+10,Q3,1,Adverse (about 1-in-5),1
+11,Q3,2,Adverse (about 1-in-5),2
+12,Q3,1,Adverse (about 1-in-5),1
+13,Q3,2,Adverse (about 1-in-5),1
+14,Q3,1,Adverse (about 1-in-5),2
+15,Q3,2,Adverse (about 1-in-5),2
+16,Q3,1,Adverse (about 1-in-5),1
+17,Q3,4,Adverse (about 1-in-5),4
+18,Q3,3,Adverse (about 1-in-5),3
+19,Q3,1,Adverse (about 1-in-5),1
+20,Q3,1,Adverse (about 1-in-5),1
+21,Q3,1,Adverse (about 1-in-5),1
+22,Q3,1,Adverse (about 1-in-5),2
+23,Q3,2,Adverse (about 1-in-5),2
+24,Q3,1,Adverse (about 1-in-5),1
+25,Q3,1,Adverse (about 1-in-5),2
+26,Q3,3,Adverse (about 1-in-5),3
+27,Q3,2,Adverse (about 1-in-5),3
+28,Q3,1,Adverse (about 1-in-5),1
+29,Q3,2,Adverse (about 1-in-5),2
+30,Q3,1,Adverse (about 1-in-5),2
+31,Q3,1,Adverse (about 1-in-5),2
+32,Q3,4,Adverse (about 1-in-5),4
+33,Q3,1,Adverse (about 1-in-5),1
+34,Q3,1,Adverse (about 1-in-5),1
+35,Q3,1,Adverse (about 1-in-5),3
+36,Q3,2,Adverse (about 1-in-5),2
+37,Q3,1,Adverse (about 1-in-5),1
+38,Q3,1,Adverse (about 1-in-5),1
+39,Q3,1,Adverse (about 1-in-5),1
+40,Q3,3,Adverse (about 1-in-5),3
+41,Q3,3,Adverse (about 1-in-5),3
+42,Q3,1,Adverse (about 1-in-5),1
+43,Q3,1,Adverse (about 1-in-5),1
+44,Q3,1,Adverse (about 1-in-5),1
+45,Q3,3,Adverse (about 1-in-5),3
+46,Q3,1,Adverse (about 1-in-5),2
+47,Q3,1,Adverse (about 1-in-5),1
+48,Q3,1,Adverse (about 1-in-5),1
+49,Q3,2,Adverse (about 1-in-5),2
+50,Q3,1,Adverse (about 1-in-5),1
+51,Q3,1,Adverse (about 1-in-5),1
+52,Q3,1,Adverse (about 1-in-5),1
+53,Q3,1,Adverse (about 1-in-5),1
+54,Q3,1,Adverse (about 1-in-5),1
+55,Q3,1,Adverse (about 1-in-5),1
+56,Q3,1,Adverse (about 1-in-5),1
+57,Q3,1,Adverse (about 1-in-5),1
+58,Q3,2,Adverse (about 1-in-5),2
+59,Q3,3,Adverse (about 1-in-5),3
+60,Q3,1,Adverse (about 1-in-5),1
+61,Q3,2,Adverse (about 1-in-5),2
+62,Q3,1,Adverse (about 1-in-5),1
+63,Q3,2,Adverse (about 1-in-5),2
+64,Q3,1,Adverse (about 1-in-5),1
+65,Q3,1,Adverse (about 1-in-5),1
+66,Q3,2,Adverse (about 1-in-5),2
+67,Q3,4,Adverse (about 1-in-5),4
+68,Q3,1,Adverse (about 1-in-5),2
+69,Q3,2,Adverse (about 1-in-5),2
+70,Q3,1,Adverse (about 1-in-5),2
+71,Q3,1,Adverse (about 1-in-5),1
+72,Q3,4,Adverse (about 1-in-5),4
+73,Q3,2,Adverse (about 1-in-5),3
+74,Q3,2,Adverse (about 1-in-5),2
+75,Q3,1,Adverse (about 1-in-5),1
+76,Q3,1,Adverse (about 1-in-5),1
+77,Q3,1,Adverse (about 1-in-5),1
+78,Q3,1,Adverse (about 1-in-5),1
+79,Q3,3,Adverse (about 1-in-5),3
+80,Q3,4,Adverse (about 1-in-5),4
+81,Q3,1,Adverse (about 1-in-5),1
+82,Q3,3,Adverse (about 1-in-5),4
+83,Q3,1,Adverse (about 1-in-5),1
+84,Q3,2,Adverse (about 1-in-5),2
+85,Q3,3,Adverse (about 1-in-5),3
+86,Q3,2,Adverse (about 1-in-5),3
+87,Q3,3,Adverse (about 1-in-5),2
+88,Q3,1,Adverse (about 1-in-5),1
+89,Q3,1,Adverse (about 1-in-5),1
+90,Q3,3,Adverse (about 1-in-5),4
+91,Q3,4,Adverse (about 1-in-5),4
+92,Q3,1,Adverse (about 1-in-5),1
+93,Q3,1,Adverse (about 1-in-5),1
+94,Q3,4,Adverse (about 1-in-5),4
+95,Q3,1,Adverse (about 1-in-5),1
+96,Q3,1,Adverse (about 1-in-5),1
+97,Q3,4,Adverse (about 1-in-5),4
+98,Q3,1,Adverse (about 1-in-5),1
+99,Q3,1,Adverse (about 1-in-5),1
+100,Q3,1,Adverse (about 1-in-5),1
+101,Q3,1,Adverse (about 1-in-5),1
+102,Q3,3,Adverse (about 1-in-5),3
+103,Q3,2,Adverse (about 1-in-5),2
+104,Q3,4,Adverse (about 1-in-5),4
+105,Q3,1,Adverse (about 1-in-5),2
+106,Q3,1,Adverse (about 1-in-5),1
+107,Q3,2,Adverse (about 1-in-5),2
+108,Q3,1,Adverse (about 1-in-5),1
+109,Q3,3,Adverse (about 1-in-5),3
+110,Q3,1,Adverse (about 1-in-5),1
+111,Q3,1,Adverse (about 1-in-5),1
+112,Q3,1,Adverse (about 1-in-5),2
+113,Q3,1,Adverse (about 1-in-5),3
+114,Q3,1,Adverse (about 1-in-5),1
+115,Q3,1,Adverse (about 1-in-5),1
+116,Q3,3,Adverse (about 1-in-5),3
+117,Q3,1,Adverse (about 1-in-5),1
+118,Q3,4,Adverse (about 1-in-5),4
+119,Q3,1,Adverse (about 1-in-5),1
+120,Q3,3,Adverse (about 1-in-5),3
+121,Q3,1,Adverse (about 1-in-5),1
+122,Q3,4,Adverse (about 1-in-5),4
+123,Q3,3,Adverse (about 1-in-5),3
+124,Q3,1,Adverse (about 1-in-5),1
+125,Q3,4,Adverse (about 1-in-5),4
+126,Q3,1,Adverse (about 1-in-5),2
+127,Q3,4,Adverse (about 1-in-5),4
+128,Q3,1,Adverse (about 1-in-5),4
+129,Q3,1,Adverse (about 1-in-5),3
+130,Q3,1,Adverse (about 1-in-5),1
+131,Q3,2,Adverse (about 1-in-5),2
+132,Q3,4,Adverse (about 1-in-5),4
+133,Q3,2,Adverse (about 1-in-5),2
+134,Q3,1,Adverse (about 1-in-5),1
+135,Q3,3,Adverse (about 1-in-5),3
+136,Q3,4,Adverse (about 1-in-5),4
+137,Q3,1,Adverse (about 1-in-5),1
+138,Q3,4,Adverse (about 1-in-5),4
+139,Q3,2,Adverse (about 1-in-5),2
+140,Q3,1,Adverse (about 1-in-5),1
+141,Q3,1,Adverse (about 1-in-5),1
+142,Q3,2,Adverse (about 1-in-5),3
+143,Q3,2,Adverse (about 1-in-5),2
+144,Q3,4,Adverse (about 1-in-5),4
+145,Q3,1,Adverse (about 1-in-5),3
+146,Q3,1,Adverse (about 1-in-5),1
+147,Q3,2,Adverse (about 1-in-5),2
+148,Q3,1,Adverse (about 1-in-5),2
+149,Q3,3,Adverse (about 1-in-5),3
+150,Q3,2,Adverse (about 1-in-5),2
+151,Q3,4,Adverse (about 1-in-5),4
+152,Q3,1,Adverse (about 1-in-5),1
+153,Q3,2,Adverse (about 1-in-5),2
+154,Q3,4,Adverse (about 1-in-5),3
+155,Q3,3,Adverse (about 1-in-5),3
+156,Q3,2,Adverse (about 1-in-5),2
+157,Q3,2,Adverse (about 1-in-5),2
+158,Q3,1,Adverse (about 1-in-5),1
+159,Q3,1,Adverse (about 1-in-5),1
+160,Q3,3,Adverse (about 1-in-5),3
+161,Q3,3,Adverse (about 1-in-5),4
+162,Q3,1,Adverse (about 1-in-5),1
+163,Q3,1,Adverse (about 1-in-5),1
+164,Q3,1,Adverse (about 1-in-5),2
+165,Q3,1,Adverse (about 1-in-5),1
+166,Q3,2,Adverse (about 1-in-5),3
+167,Q3,4,Adverse (about 1-in-5),4
+168,Q3,2,Adverse (about 1-in-5),2
+169,Q3,1,Adverse (about 1-in-5),1
+170,Q3,3,Adverse (about 1-in-5),4
+171,Q3,1,Adverse (about 1-in-5),2
+172,Q3,2,Adverse (about 1-in-5),2
+173,Q3,1,Adverse (about 1-in-5),1
+174,Q3,1,Adverse (about 1-in-5),1
+175,Q3,2,Adverse (about 1-in-5),4
+176,Q3,3,Adverse (about 1-in-5),3
+177,Q3,2,Adverse (about 1-in-5),3
+178,Q3,1,Adverse (about 1-in-5),1
+179,Q3,3,Adverse (about 1-in-5),4
+180,Q3,2,Adverse (about 1-in-5),3
+181,Q3,3,Adverse (about 1-in-5),4
+182,Q3,1,Adverse (about 1-in-5),1
+183,Q3,1,Adverse (about 1-in-5),1
+184,Q3,4,Adverse (about 1-in-5),4
+185,Q3,2,Adverse (about 1-in-5),2
+186,Q3,2,Adverse (about 1-in-5),2
+187,Q3,2,Adverse (about 1-in-5),2
+188,Q3,1,Adverse (about 1-in-5),4
+189,Q3,4,Adverse (about 1-in-5),4
+190,Q3,1,Adverse (about 1-in-5),2
+191,Q3,2,Adverse (about 1-in-5),2
+192,Q3,1,Adverse (about 1-in-5),1
+193,Q3,2,Adverse (about 1-in-5),2
+194,Q3,2,Adverse (about 1-in-5),3
+195,Q3,1,Adverse (about 1-in-5),2
+196,Q3,4,Adverse (about 1-in-5),4
+197,Q3,1,Adverse (about 1-in-5),1
+198,Q3,1,Adverse (about 1-in-5),2
+199,Q3,1,Adverse (about 1-in-5),1
+200,Q3,3,Adverse (about 1-in-5),3
+1,Q4,1,Adverse (about 1-in-5),1
+2,Q4,3,Adverse (about 1-in-5),2
+3,Q4,3,Adverse (about 1-in-5),3
+4,Q4,1,Adverse (about 1-in-5),1
+5,Q4,4,Adverse (about 1-in-5),4
+6,Q4,2,Adverse (about 1-in-5),2
+7,Q4,4,Adverse (about 1-in-5),4
+8,Q4,4,Adverse (about 1-in-5),4
+9,Q4,4,Adverse (about 1-in-5),4
+10,Q4,2,Adverse (about 1-in-5),2
+11,Q4,2,Adverse (about 1-in-5),2
+12,Q4,1,Adverse (about 1-in-5),1
+13,Q4,4,Adverse (about 1-in-5),3
+14,Q4,3,Adverse (about 1-in-5),3
+15,Q4,4,Adverse (about 1-in-5),4
+16,Q4,4,Adverse (about 1-in-5),3
+17,Q4,4,Adverse (about 1-in-5),4
+18,Q4,4,Adverse (about 1-in-5),4
+19,Q4,4,Adverse (about 1-in-5),3
+20,Q4,2,Adverse (about 1-in-5),2
+21,Q4,2,Adverse (about 1-in-5),2
+22,Q4,2,Adverse (about 1-in-5),3
+23,Q4,2,Adverse (about 1-in-5),2
+24,Q4,2,Adverse (about 1-in-5),2
+25,Q4,4,Adverse (about 1-in-5),4
+26,Q4,4,Adverse (about 1-in-5),4
+27,Q4,4,Adverse (about 1-in-5),4
+28,Q4,1,Adverse (about 1-in-5),1
+29,Q4,3,Adverse (about 1-in-5),3
+30,Q4,4,Adverse (about 1-in-5),4
+31,Q4,4,Adverse (about 1-in-5),4
+32,Q4,4,Adverse (about 1-in-5),4
+33,Q4,1,Adverse (about 1-in-5),1
+34,Q4,1,Adverse (about 1-in-5),1
+35,Q4,3,Adverse (about 1-in-5),4
+36,Q4,4,Adverse (about 1-in-5),4
+37,Q4,4,Adverse (about 1-in-5),4
+38,Q4,1,Adverse (about 1-in-5),1
+39,Q4,1,Adverse (about 1-in-5),1
+40,Q4,3,Adverse (about 1-in-5),3
+41,Q4,4,Adverse (about 1-in-5),4
+42,Q4,1,Adverse (about 1-in-5),1
+43,Q4,1,Adverse (about 1-in-5),1
+44,Q4,2,Adverse (about 1-in-5),2
+45,Q4,4,Adverse (about 1-in-5),4
+46,Q4,3,Adverse (about 1-in-5),3
+47,Q4,2,Adverse (about 1-in-5),2
+48,Q4,2,Adverse (about 1-in-5),3
+49,Q4,3,Adverse (about 1-in-5),3
+50,Q4,3,Adverse (about 1-in-5),3
+51,Q4,4,Adverse (about 1-in-5),3
+52,Q4,3,Adverse (about 1-in-5),2
+53,Q4,1,Adverse (about 1-in-5),1
+54,Q4,3,Adverse (about 1-in-5),3
+55,Q4,1,Adverse (about 1-in-5),1
+56,Q4,2,Adverse (about 1-in-5),2
+57,Q4,4,Adverse (about 1-in-5),4
+58,Q4,4,Adverse (about 1-in-5),4
+59,Q4,2,Adverse (about 1-in-5),3
+60,Q4,4,Adverse (about 1-in-5),4
+61,Q4,3,Adverse (about 1-in-5),3
+62,Q4,1,Adverse (about 1-in-5),1
+63,Q4,4,Adverse (about 1-in-5),4
+64,Q4,3,Adverse (about 1-in-5),3
+65,Q4,3,Adverse (about 1-in-5),3
+66,Q4,2,Adverse (about 1-in-5),2
+67,Q4,4,Adverse (about 1-in-5),4
+68,Q4,3,Adverse (about 1-in-5),3
+69,Q4,4,Adverse (about 1-in-5),4
+70,Q4,4,Adverse (about 1-in-5),4
+71,Q4,4,Adverse (about 1-in-5),4
+72,Q4,4,Adverse (about 1-in-5),4
+73,Q4,3,Adverse (about 1-in-5),4
+74,Q4,4,Adverse (about 1-in-5),2
+75,Q4,1,Adverse (about 1-in-5),1
+76,Q4,1,Adverse (about 1-in-5),1
+77,Q4,2,Adverse (about 1-in-5),2
+78,Q4,2,Adverse (about 1-in-5),2
+79,Q4,4,Adverse (about 1-in-5),4
+80,Q4,3,Adverse (about 1-in-5),3
+81,Q4,2,Adverse (about 1-in-5),3
+82,Q4,4,Adverse (about 1-in-5),4
+83,Q4,2,Adverse (about 1-in-5),2
+84,Q4,3,Adverse (about 1-in-5),3
+85,Q4,4,Adverse (about 1-in-5),4
+86,Q4,4,Adverse (about 1-in-5),4
+87,Q4,1,Adverse (about 1-in-5),1
+88,Q4,2,Adverse (about 1-in-5),2
+89,Q4,2,Adverse (about 1-in-5),2
+90,Q4,4,Adverse (about 1-in-5),4
+91,Q4,4,Adverse (about 1-in-5),4
+92,Q4,2,Adverse (about 1-in-5),2
+93,Q4,4,Adverse (about 1-in-5),4
+94,Q4,4,Adverse (about 1-in-5),4
+95,Q4,4,Adverse (about 1-in-5),4
+96,Q4,1,Adverse (about 1-in-5),2
+97,Q4,3,Adverse (about 1-in-5),3
+98,Q4,2,Adverse (about 1-in-5),2
+99,Q4,2,Adverse (about 1-in-5),2
+100,Q4,3,Adverse (about 1-in-5),3
+101,Q4,2,Adverse (about 1-in-5),2
+102,Q4,2,Adverse (about 1-in-5),3
+103,Q4,4,Adverse (about 1-in-5),4
+104,Q4,4,Adverse (about 1-in-5),4
+105,Q4,4,Adverse (about 1-in-5),4
+106,Q4,1,Adverse (about 1-in-5),1
+107,Q4,2,Adverse (about 1-in-5),2
+108,Q4,2,Adverse (about 1-in-5),2
+109,Q4,2,Adverse (about 1-in-5),2
+110,Q4,3,Adverse (about 1-in-5),3
+111,Q4,2,Adverse (about 1-in-5),2
+112,Q4,4,Adverse (about 1-in-5),4
+113,Q4,4,Adverse (about 1-in-5),4
+114,Q4,1,Adverse (about 1-in-5),2
+115,Q4,1,Adverse (about 1-in-5),1
+116,Q4,3,Adverse (about 1-in-5),4
+117,Q4,3,Adverse (about 1-in-5),3
+118,Q4,3,Adverse (about 1-in-5),4
+119,Q4,1,Adverse (about 1-in-5),1
+120,Q4,4,Adverse (about 1-in-5),4
+121,Q4,3,Adverse (about 1-in-5),3
+122,Q4,4,Adverse (about 1-in-5),4
+123,Q4,1,Adverse (about 1-in-5),1
+124,Q4,1,Adverse (about 1-in-5),1
+125,Q4,4,Adverse (about 1-in-5),4
+126,Q4,4,Adverse (about 1-in-5),4
+127,Q4,2,Adverse (about 1-in-5),3
+128,Q4,4,Adverse (about 1-in-5),4
+129,Q4,3,Adverse (about 1-in-5),4
+130,Q4,2,Adverse (about 1-in-5),2
+131,Q4,2,Adverse (about 1-in-5),2
+132,Q4,4,Adverse (about 1-in-5),4
+133,Q4,2,Adverse (about 1-in-5),2
+134,Q4,2,Adverse (about 1-in-5),1
+135,Q4,4,Adverse (about 1-in-5),4
+136,Q4,4,Adverse (about 1-in-5),4
+137,Q4,1,Adverse (about 1-in-5),1
+138,Q4,4,Adverse (about 1-in-5),4
+139,Q4,4,Adverse (about 1-in-5),4
+140,Q4,1,Adverse (about 1-in-5),1
+141,Q4,4,Adverse (about 1-in-5),4
+142,Q4,3,Adverse (about 1-in-5),4
+143,Q4,3,Adverse (about 1-in-5),3
+144,Q4,4,Adverse (about 1-in-5),4
+145,Q4,4,Adverse (about 1-in-5),4
+146,Q4,2,Adverse (about 1-in-5),2
+147,Q4,3,Adverse (about 1-in-5),3
+148,Q4,3,Adverse (about 1-in-5),3
+149,Q4,2,Adverse (about 1-in-5),2
+150,Q4,2,Adverse (about 1-in-5),2
+151,Q4,4,Adverse (about 1-in-5),4
+152,Q4,4,Adverse (about 1-in-5),4
+153,Q4,1,Adverse (about 1-in-5),2
+154,Q4,1,Adverse (about 1-in-5),1
+155,Q4,2,Adverse (about 1-in-5),4
+156,Q4,4,Adverse (about 1-in-5),4
+157,Q4,1,Adverse (about 1-in-5),1
+158,Q4,1,Adverse (about 1-in-5),1
+159,Q4,2,Adverse (about 1-in-5),2
+160,Q4,4,Adverse (about 1-in-5),4
+161,Q4,3,Adverse (about 1-in-5),4
+162,Q4,2,Adverse (about 1-in-5),2
+163,Q4,3,Adverse (about 1-in-5),3
+164,Q4,3,Adverse (about 1-in-5),3
+165,Q4,4,Adverse (about 1-in-5),4
+166,Q4,4,Adverse (about 1-in-5),4
+167,Q4,4,Adverse (about 1-in-5),4
+168,Q4,3,Adverse (about 1-in-5),3
+169,Q4,2,Adverse (about 1-in-5),2
+170,Q4,4,Adverse (about 1-in-5),4
+171,Q4,2,Adverse (about 1-in-5),3
+172,Q4,1,Adverse (about 1-in-5),2
+173,Q4,2,Adverse (about 1-in-5),1
+174,Q4,2,Adverse (about 1-in-5),2
+175,Q4,4,Adverse (about 1-in-5),4
+176,Q4,3,Adverse (about 1-in-5),4
+177,Q4,4,Adverse (about 1-in-5),4
+178,Q4,3,Adverse (about 1-in-5),3
+179,Q4,4,Adverse (about 1-in-5),4
+180,Q4,4,Adverse (about 1-in-5),4
+181,Q4,4,Adverse (about 1-in-5),4
+182,Q4,1,Adverse (about 1-in-5),1
+183,Q4,1,Adverse (about 1-in-5),1
+184,Q4,3,Adverse (about 1-in-5),4
+185,Q4,3,Adverse (about 1-in-5),3
+186,Q4,1,Adverse (about 1-in-5),3
+187,Q4,1,Adverse (about 1-in-5),1
+188,Q4,4,Adverse (about 1-in-5),4
+189,Q4,4,Adverse (about 1-in-5),4
+190,Q4,4,Adverse (about 1-in-5),4
+191,Q4,3,Adverse (about 1-in-5),3
+192,Q4,1,Adverse (about 1-in-5),2
+193,Q4,2,Adverse (about 1-in-5),2
+194,Q4,4,Adverse (about 1-in-5),4
+195,Q4,3,Adverse (about 1-in-5),3
+196,Q4,4,Adverse (about 1-in-5),4
+197,Q4,4,Adverse (about 1-in-5),4
+198,Q4,4,Adverse (about 1-in-5),4
+199,Q4,3,Adverse (about 1-in-5),3
+200,Q4,3,Adverse (about 1-in-5),3
+1,Q5,1,Adverse (about 1-in-5),1
+2,Q5,2,Adverse (about 1-in-5),2
+3,Q5,3,Adverse (about 1-in-5),3
+4,Q5,2,Adverse (about 1-in-5),2
+5,Q5,3,Adverse (about 1-in-5),4
+6,Q5,3,Adverse (about 1-in-5),3
+7,Q5,4,Adverse (about 1-in-5),4
+8,Q5,1,Adverse (about 1-in-5),2
+9,Q5,3,Adverse (about 1-in-5),4
+10,Q5,1,Adverse (about 1-in-5),1
+11,Q5,3,Adverse (about 1-in-5),3
+12,Q5,1,Adverse (about 1-in-5),1
+13,Q5,1,Adverse (about 1-in-5),1
+14,Q5,4,Adverse (about 1-in-5),4
+15,Q5,4,Adverse (about 1-in-5),4
+16,Q5,1,Adverse (about 1-in-5),1
+17,Q5,4,Adverse (about 1-in-5),4
+18,Q5,4,Adverse (about 1-in-5),4
+19,Q5,1,Adverse (about 1-in-5),1
+20,Q5,3,Adverse (about 1-in-5),3
+21,Q5,4,Adverse (about 1-in-5),4
+22,Q5,4,Adverse (about 1-in-5),4
+23,Q5,3,Adverse (about 1-in-5),3
+24,Q5,2,Adverse (about 1-in-5),2
+25,Q5,2,Adverse (about 1-in-5),3
+26,Q5,3,Adverse (about 1-in-5),3
+27,Q5,4,Adverse (about 1-in-5),4
+28,Q5,1,Adverse (about 1-in-5),1
+29,Q5,4,Adverse (about 1-in-5),4
+30,Q5,4,Adverse (about 1-in-5),4
+31,Q5,3,Adverse (about 1-in-5),4
+32,Q5,4,Adverse (about 1-in-5),4
+33,Q5,1,Adverse (about 1-in-5),1
+34,Q5,1,Adverse (about 1-in-5),1
+35,Q5,4,Adverse (about 1-in-5),4
+36,Q5,4,Adverse (about 1-in-5),4
+37,Q5,1,Adverse (about 1-in-5),1
+38,Q5,4,Adverse (about 1-in-5),3
+39,Q5,4,Adverse (about 1-in-5),3
+40,Q5,4,Adverse (about 1-in-5),4
+41,Q5,3,Adverse (about 1-in-5),4
+42,Q5,3,Adverse (about 1-in-5),2
+43,Q5,1,Adverse (about 1-in-5),1
+44,Q5,1,Adverse (about 1-in-5),1
+45,Q5,3,Adverse (about 1-in-5),3
+46,Q5,4,Adverse (about 1-in-5),4
+47,Q5,3,Adverse (about 1-in-5),3
+48,Q5,4,Adverse (about 1-in-5),4
+49,Q5,4,Adverse (about 1-in-5),4
+50,Q5,3,Adverse (about 1-in-5),3
+51,Q5,4,Adverse (about 1-in-5),4
+52,Q5,1,Adverse (about 1-in-5),1
+53,Q5,2,Adverse (about 1-in-5),2
+54,Q5,3,Adverse (about 1-in-5),3
+55,Q5,4,Adverse (about 1-in-5),4
+56,Q5,1,Adverse (about 1-in-5),1
+57,Q5,4,Adverse (about 1-in-5),4
+58,Q5,3,Adverse (about 1-in-5),3
+59,Q5,1,Adverse (about 1-in-5),2
+60,Q5,4,Adverse (about 1-in-5),4
+61,Q5,4,Adverse (about 1-in-5),4
+62,Q5,3,Adverse (about 1-in-5),3
+63,Q5,4,Adverse (about 1-in-5),4
+64,Q5,4,Adverse (about 1-in-5),4
+65,Q5,2,Adverse (about 1-in-5),2
+66,Q5,1,Adverse (about 1-in-5),1
+67,Q5,3,Adverse (about 1-in-5),4
+68,Q5,4,Adverse (about 1-in-5),4
+69,Q5,3,Adverse (about 1-in-5),4
+70,Q5,2,Adverse (about 1-in-5),2
+71,Q5,4,Adverse (about 1-in-5),4
+72,Q5,4,Adverse (about 1-in-5),4
+73,Q5,3,Adverse (about 1-in-5),4
+74,Q5,1,Adverse (about 1-in-5),1
+75,Q5,4,Adverse (about 1-in-5),4
+76,Q5,3,Adverse (about 1-in-5),3
+77,Q5,1,Adverse (about 1-in-5),1
+78,Q5,4,Adverse (about 1-in-5),4
+79,Q5,1,Adverse (about 1-in-5),2
+80,Q5,3,Adverse (about 1-in-5),3
+81,Q5,2,Adverse (about 1-in-5),2
+82,Q5,4,Adverse (about 1-in-5),4
+83,Q5,4,Adverse (about 1-in-5),4
+84,Q5,3,Adverse (about 1-in-5),3
+85,Q5,4,Adverse (about 1-in-5),4
+86,Q5,4,Adverse (about 1-in-5),4
+87,Q5,3,Adverse (about 1-in-5),3
+88,Q5,4,Adverse (about 1-in-5),4
+89,Q5,4,Adverse (about 1-in-5),2
+90,Q5,4,Adverse (about 1-in-5),4
+91,Q5,4,Adverse (about 1-in-5),4
+92,Q5,3,Adverse (about 1-in-5),3
+93,Q5,3,Adverse (about 1-in-5),3
+94,Q5,2,Adverse (about 1-in-5),3
+95,Q5,4,Adverse (about 1-in-5),4
+96,Q5,3,Adverse (about 1-in-5),3
+97,Q5,2,Adverse (about 1-in-5),2
+98,Q5,3,Adverse (about 1-in-5),3
+99,Q5,3,Adverse (about 1-in-5),3
+100,Q5,4,Adverse (about 1-in-5),4
+101,Q5,1,Adverse (about 1-in-5),2
+102,Q5,4,Adverse (about 1-in-5),4
+103,Q5,4,Adverse (about 1-in-5),4
+104,Q5,4,Adverse (about 1-in-5),4
+105,Q5,4,Adverse (about 1-in-5),4
+106,Q5,4,Adverse (about 1-in-5),3
+107,Q5,1,Adverse (about 1-in-5),1
+108,Q5,1,Adverse (about 1-in-5),1
+109,Q5,3,Adverse (about 1-in-5),3
+110,Q5,4,Adverse (about 1-in-5),4
+111,Q5,4,Adverse (about 1-in-5),4
+112,Q5,4,Adverse (about 1-in-5),4
+113,Q5,2,Adverse (about 1-in-5),4
+114,Q5,3,Adverse (about 1-in-5),3
+115,Q5,4,Adverse (about 1-in-5),4
+116,Q5,4,Adverse (about 1-in-5),4
+117,Q5,3,Adverse (about 1-in-5),3
+118,Q5,4,Adverse (about 1-in-5),4
+119,Q5,1,Adverse (about 1-in-5),1
+120,Q5,2,Adverse (about 1-in-5),2
+121,Q5,4,Adverse (about 1-in-5),4
+122,Q5,4,Adverse (about 1-in-5),4
+123,Q5,3,Adverse (about 1-in-5),3
+124,Q5,4,Adverse (about 1-in-5),4
+125,Q5,4,Adverse (about 1-in-5),4
+126,Q5,4,Adverse (about 1-in-5),4
+127,Q5,3,Adverse (about 1-in-5),4
+128,Q5,4,Adverse (about 1-in-5),4
+129,Q5,3,Adverse (about 1-in-5),4
+130,Q5,3,Adverse (about 1-in-5),3
+131,Q5,4,Adverse (about 1-in-5),4
+132,Q5,3,Adverse (about 1-in-5),4
+133,Q5,3,Adverse (about 1-in-5),3
+134,Q5,3,Adverse (about 1-in-5),3
+135,Q5,1,Adverse (about 1-in-5),3
+136,Q5,4,Adverse (about 1-in-5),4
+137,Q5,2,Adverse (about 1-in-5),2
+138,Q5,4,Adverse (about 1-in-5),4
+139,Q5,4,Adverse (about 1-in-5),4
+140,Q5,1,Adverse (about 1-in-5),1
+141,Q5,4,Adverse (about 1-in-5),4
+142,Q5,2,Adverse (about 1-in-5),3
+143,Q5,4,Adverse (about 1-in-5),4
+144,Q5,4,Adverse (about 1-in-5),4
+145,Q5,4,Adverse (about 1-in-5),4
+146,Q5,3,Adverse (about 1-in-5),3
+147,Q5,4,Adverse (about 1-in-5),4
+148,Q5,4,Adverse (about 1-in-5),4
+149,Q5,3,Adverse (about 1-in-5),3
+150,Q5,4,Adverse (about 1-in-5),4
+151,Q5,4,Adverse (about 1-in-5),4
+152,Q5,3,Adverse (about 1-in-5),3
+153,Q5,4,Adverse (about 1-in-5),4
+154,Q5,2,Adverse (about 1-in-5),2
+155,Q5,4,Adverse (about 1-in-5),4
+156,Q5,2,Adverse (about 1-in-5),2
+157,Q5,3,Adverse (about 1-in-5),3
+158,Q5,1,Adverse (about 1-in-5),1
+159,Q5,3,Adverse (about 1-in-5),3
+160,Q5,3,Adverse (about 1-in-5),4
+161,Q5,4,Adverse (about 1-in-5),4
+162,Q5,4,Adverse (about 1-in-5),4
+163,Q5,4,Adverse (about 1-in-5),4
+164,Q5,4,Adverse (about 1-in-5),4
+165,Q5,4,Adverse (about 1-in-5),4
+166,Q5,4,Adverse (about 1-in-5),4
+167,Q5,4,Adverse (about 1-in-5),4
+168,Q5,4,Adverse (about 1-in-5),4
+169,Q5,4,Adverse (about 1-in-5),4
+170,Q5,4,Adverse (about 1-in-5),4
+171,Q5,3,Adverse (about 1-in-5),3
+172,Q5,4,Adverse (about 1-in-5),4
+173,Q5,3,Adverse (about 1-in-5),2
+174,Q5,4,Adverse (about 1-in-5),4
+175,Q5,4,Adverse (about 1-in-5),4
+176,Q5,4,Adverse (about 1-in-5),4
+177,Q5,4,Adverse (about 1-in-5),4
+178,Q5,3,Adverse (about 1-in-5),3
+179,Q5,4,Adverse (about 1-in-5),4
+180,Q5,3,Adverse (about 1-in-5),4
+181,Q5,4,Adverse (about 1-in-5),4
+182,Q5,3,Adverse (about 1-in-5),3
+183,Q5,2,Adverse (about 1-in-5),2
+184,Q5,4,Adverse (about 1-in-5),4
+185,Q5,4,Adverse (about 1-in-5),4
+186,Q5,4,Adverse (about 1-in-5),4
+187,Q5,3,Adverse (about 1-in-5),3
+188,Q5,4,Adverse (about 1-in-5),4
+189,Q5,4,Adverse (about 1-in-5),4
+190,Q5,3,Adverse (about 1-in-5),3
+191,Q5,3,Adverse (about 1-in-5),3
+192,Q5,4,Adverse (about 1-in-5),4
+193,Q5,3,Adverse (about 1-in-5),3
+194,Q5,4,Adverse (about 1-in-5),4
+195,Q5,3,Adverse (about 1-in-5),4
+196,Q5,4,Adverse (about 1-in-5),4
+197,Q5,4,Adverse (about 1-in-5),4
+198,Q5,3,Adverse (about 1-in-5),4
+199,Q5,4,Adverse (about 1-in-5),4
+200,Q5,1,Adverse (about 1-in-5),2
+1,Q6,2,Adverse (about 1-in-5),1
+2,Q6,3,Adverse (about 1-in-5),3
+3,Q6,3,Adverse (about 1-in-5),3
+4,Q6,1,Adverse (about 1-in-5),1
+5,Q6,3,Adverse (about 1-in-5),3
+6,Q6,1,Adverse (about 1-in-5),2
+7,Q6,2,Adverse (about 1-in-5),2
+8,Q6,3,Adverse (about 1-in-5),3
+9,Q6,3,Adverse (about 1-in-5),3
+10,Q6,3,Adverse (about 1-in-5),2
+11,Q6,1,Adverse (about 1-in-5),1
+12,Q6,1,Adverse (about 1-in-5),1
+13,Q6,1,Adverse (about 1-in-5),1
+14,Q6,3,Adverse (about 1-in-5),3
+15,Q6,3,Adverse (about 1-in-5),3
+16,Q6,1,Adverse (about 1-in-5),1
+17,Q6,3,Adverse (about 1-in-5),3
+18,Q6,3,Adverse (about 1-in-5),3
+19,Q6,1,Adverse (about 1-in-5),1
+20,Q6,1,Adverse (about 1-in-5),1
+21,Q6,1,Adverse (about 1-in-5),1
+22,Q6,3,Adverse (about 1-in-5),3
+23,Q6,1,Adverse (about 1-in-5),1
+24,Q6,1,Adverse (about 1-in-5),1
+25,Q6,3,Adverse (about 1-in-5),3
+26,Q6,3,Adverse (about 1-in-5),3
+27,Q6,2,Adverse (about 1-in-5),3
+28,Q6,1,Adverse (about 1-in-5),1
+29,Q6,3,Adverse (about 1-in-5),3
+30,Q6,3,Adverse (about 1-in-5),3
+31,Q6,3,Adverse (about 1-in-5),3
+32,Q6,3,Adverse (about 1-in-5),3
+33,Q6,2,Adverse (about 1-in-5),2
+34,Q6,1,Adverse (about 1-in-5),1
+35,Q6,3,Adverse (about 1-in-5),3
+36,Q6,2,Adverse (about 1-in-5),3
+37,Q6,3,Adverse (about 1-in-5),3
+38,Q6,2,Adverse (about 1-in-5),2
+39,Q6,1,Adverse (about 1-in-5),1
+40,Q6,2,Adverse (about 1-in-5),3
+41,Q6,1,Adverse (about 1-in-5),3
+42,Q6,1,Adverse (about 1-in-5),1
+43,Q6,3,Adverse (about 1-in-5),2
+44,Q6,2,Adverse (about 1-in-5),2
+45,Q6,2,Adverse (about 1-in-5),2
+46,Q6,3,Adverse (about 1-in-5),3
+47,Q6,3,Adverse (about 1-in-5),3
+48,Q6,3,Adverse (about 1-in-5),3
+49,Q6,3,Adverse (about 1-in-5),3
+50,Q6,3,Adverse (about 1-in-5),3
+51,Q6,1,Adverse (about 1-in-5),1
+52,Q6,1,Adverse (about 1-in-5),1
+53,Q6,3,Adverse (about 1-in-5),3
+54,Q6,3,Adverse (about 1-in-5),3
+55,Q6,2,Adverse (about 1-in-5),2
+56,Q6,1,Adverse (about 1-in-5),1
+57,Q6,1,Adverse (about 1-in-5),1
+58,Q6,2,Adverse (about 1-in-5),2
+59,Q6,3,Adverse (about 1-in-5),3
+60,Q6,2,Adverse (about 1-in-5),2
+61,Q6,3,Adverse (about 1-in-5),3
+62,Q6,3,Adverse (about 1-in-5),3
+63,Q6,2,Adverse (about 1-in-5),3
+64,Q6,3,Adverse (about 1-in-5),3
+65,Q6,3,Adverse (about 1-in-5),3
+66,Q6,2,Adverse (about 1-in-5),2
+67,Q6,3,Adverse (about 1-in-5),3
+68,Q6,2,Adverse (about 1-in-5),3
+69,Q6,3,Adverse (about 1-in-5),3
+70,Q6,3,Adverse (about 1-in-5),3
+71,Q6,1,Adverse (about 1-in-5),2
+72,Q6,3,Adverse (about 1-in-5),3
+73,Q6,2,Adverse (about 1-in-5),3
+74,Q6,1,Adverse (about 1-in-5),1
+75,Q6,3,Adverse (about 1-in-5),3
+76,Q6,2,Adverse (about 1-in-5),2
+77,Q6,1,Adverse (about 1-in-5),1
+78,Q6,3,Adverse (about 1-in-5),3
+79,Q6,3,Adverse (about 1-in-5),3
+80,Q6,3,Adverse (about 1-in-5),3
+81,Q6,3,Adverse (about 1-in-5),3
+82,Q6,3,Adverse (about 1-in-5),3
+83,Q6,2,Adverse (about 1-in-5),2
+84,Q6,2,Adverse (about 1-in-5),2
+85,Q6,3,Adverse (about 1-in-5),3
+86,Q6,3,Adverse (about 1-in-5),3
+87,Q6,1,Adverse (about 1-in-5),1
+88,Q6,2,Adverse (about 1-in-5),2
+89,Q6,1,Adverse (about 1-in-5),1
+90,Q6,2,Adverse (about 1-in-5),3
+91,Q6,3,Adverse (about 1-in-5),3
+92,Q6,3,Adverse (about 1-in-5),3
+93,Q6,2,Adverse (about 1-in-5),2
+94,Q6,3,Adverse (about 1-in-5),3
+95,Q6,3,Adverse (about 1-in-5),3
+96,Q6,3,Adverse (about 1-in-5),3
+97,Q6,3,Adverse (about 1-in-5),3
+98,Q6,3,Adverse (about 1-in-5),3
+99,Q6,2,Adverse (about 1-in-5),2
+100,Q6,2,Adverse (about 1-in-5),2
+101,Q6,3,Adverse (about 1-in-5),3
+102,Q6,3,Adverse (about 1-in-5),3
+103,Q6,3,Adverse (about 1-in-5),3
+104,Q6,3,Adverse (about 1-in-5),3
+105,Q6,3,Adverse (about 1-in-5),3
+106,Q6,2,Adverse (about 1-in-5),2
+107,Q6,1,Adverse (about 1-in-5),1
+108,Q6,2,Adverse (about 1-in-5),2
+109,Q6,3,Adverse (about 1-in-5),3
+110,Q6,2,Adverse (about 1-in-5),2
+111,Q6,1,Adverse (about 1-in-5),3
+112,Q6,3,Adverse (about 1-in-5),3
+113,Q6,3,Adverse (about 1-in-5),3
+114,Q6,3,Adverse (about 1-in-5),3
+115,Q6,1,Adverse (about 1-in-5),1
+116,Q6,3,Adverse (about 1-in-5),3
+117,Q6,3,Adverse (about 1-in-5),3
+118,Q6,3,Adverse (about 1-in-5),3
+119,Q6,3,Adverse (about 1-in-5),1
+120,Q6,2,Adverse (about 1-in-5),2
+121,Q6,3,Adverse (about 1-in-5),3
+122,Q6,3,Adverse (about 1-in-5),3
+123,Q6,3,Adverse (about 1-in-5),3
+124,Q6,3,Adverse (about 1-in-5),3
+125,Q6,3,Adverse (about 1-in-5),3
+126,Q6,3,Adverse (about 1-in-5),3
+127,Q6,3,Adverse (about 1-in-5),3
+128,Q6,3,Adverse (about 1-in-5),3
+129,Q6,3,Adverse (about 1-in-5),3
+130,Q6,3,Adverse (about 1-in-5),3
+131,Q6,1,Adverse (about 1-in-5),2
+132,Q6,3,Adverse (about 1-in-5),3
+133,Q6,1,Adverse (about 1-in-5),1
+134,Q6,1,Adverse (about 1-in-5),1
+135,Q6,3,Adverse (about 1-in-5),3
+136,Q6,3,Adverse (about 1-in-5),3
+137,Q6,3,Adverse (about 1-in-5),3
+138,Q6,3,Adverse (about 1-in-5),3
+139,Q6,3,Adverse (about 1-in-5),3
+140,Q6,3,Adverse (about 1-in-5),2
+141,Q6,3,Adverse (about 1-in-5),3
+142,Q6,3,Adverse (about 1-in-5),3
+143,Q6,2,Adverse (about 1-in-5),3
+144,Q6,3,Adverse (about 1-in-5),3
+145,Q6,3,Adverse (about 1-in-5),3
+146,Q6,2,Adverse (about 1-in-5),2
+147,Q6,2,Adverse (about 1-in-5),2
+148,Q6,2,Adverse (about 1-in-5),3
+149,Q6,2,Adverse (about 1-in-5),2
+150,Q6,3,Adverse (about 1-in-5),3
+151,Q6,3,Adverse (about 1-in-5),3
+152,Q6,3,Adverse (about 1-in-5),3
+153,Q6,3,Adverse (about 1-in-5),3
+154,Q6,2,Adverse (about 1-in-5),2
+155,Q6,3,Adverse (about 1-in-5),3
+156,Q6,2,Adverse (about 1-in-5),2
+157,Q6,1,Adverse (about 1-in-5),2
+158,Q6,2,Adverse (about 1-in-5),2
+159,Q6,1,Adverse (about 1-in-5),2
+160,Q6,3,Adverse (about 1-in-5),3
+161,Q6,3,Adverse (about 1-in-5),3
+162,Q6,3,Adverse (about 1-in-5),3
+163,Q6,2,Adverse (about 1-in-5),2
+164,Q6,3,Adverse (about 1-in-5),3
+165,Q6,3,Adverse (about 1-in-5),3
+166,Q6,3,Adverse (about 1-in-5),3
+167,Q6,3,Adverse (about 1-in-5),3
+168,Q6,2,Adverse (about 1-in-5),2
+169,Q6,3,Adverse (about 1-in-5),3
+170,Q6,3,Adverse (about 1-in-5),3
+171,Q6,3,Adverse (about 1-in-5),3
+172,Q6,2,Adverse (about 1-in-5),2
+173,Q6,1,Adverse (about 1-in-5),1
+174,Q6,2,Adverse (about 1-in-5),2
+175,Q6,3,Adverse (about 1-in-5),3
+176,Q6,3,Adverse (about 1-in-5),3
+177,Q6,3,Adverse (about 1-in-5),3
+178,Q6,3,Adverse (about 1-in-5),3
+179,Q6,3,Adverse (about 1-in-5),3
+180,Q6,3,Adverse (about 1-in-5),3
+181,Q6,3,Adverse (about 1-in-5),3
+182,Q6,3,Adverse (about 1-in-5),2
+183,Q6,3,Adverse (about 1-in-5),3
+184,Q6,3,Adverse (about 1-in-5),3
+185,Q6,3,Adverse (about 1-in-5),3
+186,Q6,3,Adverse (about 1-in-5),3
+187,Q6,2,Adverse (about 1-in-5),2
+188,Q6,3,Adverse (about 1-in-5),3
+189,Q6,3,Adverse (about 1-in-5),3
+190,Q6,3,Adverse (about 1-in-5),3
+191,Q6,2,Adverse (about 1-in-5),2
+192,Q6,3,Adverse (about 1-in-5),3
+193,Q6,1,Adverse (about 1-in-5),1
+194,Q6,3,Adverse (about 1-in-5),3
+195,Q6,3,Adverse (about 1-in-5),3
+196,Q6,2,Adverse (about 1-in-5),3
+197,Q6,3,Adverse (about 1-in-5),3
+198,Q6,3,Adverse (about 1-in-5),3
+199,Q6,3,Adverse (about 1-in-5),3
+200,Q6,3,Adverse (about 1-in-5),3
+1,Q7,1,Adverse (about 1-in-5),1
+2,Q7,1,Adverse (about 1-in-5),1
+3,Q7,1,Adverse (about 1-in-5),1
+4,Q7,1,Adverse (about 1-in-5),1
+5,Q7,2,Adverse (about 1-in-5),2
+6,Q7,1,Adverse (about 1-in-5),1
+7,Q7,2,Adverse (about 1-in-5),2
+8,Q7,2,Adverse (about 1-in-5),2
+9,Q7,1,Adverse (about 1-in-5),2
+10,Q7,1,Adverse (about 1-in-5),1
+11,Q7,2,Adverse (about 1-in-5),2
+12,Q7,1,Adverse (about 1-in-5),1
+13,Q7,1,Adverse (about 1-in-5),1
+14,Q7,2,Adverse (about 1-in-5),2
+15,Q7,2,Adverse (about 1-in-5),2
+16,Q7,1,Adverse (about 1-in-5),1
+17,Q7,3,Adverse (about 1-in-5),3
+18,Q7,1,Adverse (about 1-in-5),2
+19,Q7,1,Adverse (about 1-in-5),1
+20,Q7,2,Adverse (about 1-in-5),2
+21,Q7,3,Adverse (about 1-in-5),3
+22,Q7,2,Adverse (about 1-in-5),2
+23,Q7,1,Adverse (about 1-in-5),1
+24,Q7,2,Adverse (about 1-in-5),2
+25,Q7,3,Adverse (about 1-in-5),3
+26,Q7,3,Adverse (about 1-in-5),3
+27,Q7,3,Adverse (about 1-in-5),3
+28,Q7,2,Adverse (about 1-in-5),1
+29,Q7,1,Adverse (about 1-in-5),2
+30,Q7,3,Adverse (about 1-in-5),3
+31,Q7,1,Adverse (about 1-in-5),2
+32,Q7,2,Adverse (about 1-in-5),2
+33,Q7,2,Adverse (about 1-in-5),1
+34,Q7,1,Adverse (about 1-in-5),1
+35,Q7,3,Adverse (about 1-in-5),3
+36,Q7,1,Adverse (about 1-in-5),2
+37,Q7,1,Adverse (about 1-in-5),1
+38,Q7,1,Adverse (about 1-in-5),1
+39,Q7,2,Adverse (about 1-in-5),2
+40,Q7,2,Adverse (about 1-in-5),2
+41,Q7,3,Adverse (about 1-in-5),3
+42,Q7,1,Adverse (about 1-in-5),1
+43,Q7,3,Adverse (about 1-in-5),2
+44,Q7,2,Adverse (about 1-in-5),2
+45,Q7,1,Adverse (about 1-in-5),1
+46,Q7,1,Adverse (about 1-in-5),2
+47,Q7,3,Adverse (about 1-in-5),3
+48,Q7,3,Adverse (about 1-in-5),3
+49,Q7,1,Adverse (about 1-in-5),2
+50,Q7,2,Adverse (about 1-in-5),2
+51,Q7,1,Adverse (about 1-in-5),1
+52,Q7,3,Adverse (about 1-in-5),2
+53,Q7,3,Adverse (about 1-in-5),3
+54,Q7,2,Adverse (about 1-in-5),2
+55,Q7,2,Adverse (about 1-in-5),2
+56,Q7,3,Adverse (about 1-in-5),3
+57,Q7,1,Adverse (about 1-in-5),1
+58,Q7,2,Adverse (about 1-in-5),2
+59,Q7,3,Adverse (about 1-in-5),3
+60,Q7,1,Adverse (about 1-in-5),1
+61,Q7,2,Adverse (about 1-in-5),2
+62,Q7,2,Adverse (about 1-in-5),2
+63,Q7,1,Adverse (about 1-in-5),2
+64,Q7,1,Adverse (about 1-in-5),1
+65,Q7,2,Adverse (about 1-in-5),2
+66,Q7,2,Adverse (about 1-in-5),2
+67,Q7,2,Adverse (about 1-in-5),3
+68,Q7,3,Adverse (about 1-in-5),3
+69,Q7,2,Adverse (about 1-in-5),2
+70,Q7,2,Adverse (about 1-in-5),2
+71,Q7,1,Adverse (about 1-in-5),1
+72,Q7,1,Adverse (about 1-in-5),3
+73,Q7,3,Adverse (about 1-in-5),3
+74,Q7,1,Adverse (about 1-in-5),1
+75,Q7,2,Adverse (about 1-in-5),2
+76,Q7,1,Adverse (about 1-in-5),1
+77,Q7,1,Adverse (about 1-in-5),1
+78,Q7,2,Adverse (about 1-in-5),2
+79,Q7,2,Adverse (about 1-in-5),2
+80,Q7,2,Adverse (about 1-in-5),2
+81,Q7,3,Adverse (about 1-in-5),3
+82,Q7,3,Adverse (about 1-in-5),3
+83,Q7,2,Adverse (about 1-in-5),2
+84,Q7,2,Adverse (about 1-in-5),2
+85,Q7,2,Adverse (about 1-in-5),3
+86,Q7,2,Adverse (about 1-in-5),3
+87,Q7,1,Adverse (about 1-in-5),1
+88,Q7,2,Adverse (about 1-in-5),2
+89,Q7,1,Adverse (about 1-in-5),1
+90,Q7,3,Adverse (about 1-in-5),3
+91,Q7,3,Adverse (about 1-in-5),3
+92,Q7,1,Adverse (about 1-in-5),1
+93,Q7,2,Adverse (about 1-in-5),2
+94,Q7,2,Adverse (about 1-in-5),3
+95,Q7,1,Adverse (about 1-in-5),1
+96,Q7,3,Adverse (about 1-in-5),3
+97,Q7,1,Adverse (about 1-in-5),2
+98,Q7,2,Adverse (about 1-in-5),2
+99,Q7,1,Adverse (about 1-in-5),1
+100,Q7,3,Adverse (about 1-in-5),3
+101,Q7,2,Adverse (about 1-in-5),2
+102,Q7,3,Adverse (about 1-in-5),3
+103,Q7,2,Adverse (about 1-in-5),2
+104,Q7,2,Adverse (about 1-in-5),2
+105,Q7,1,Adverse (about 1-in-5),2
+106,Q7,1,Adverse (about 1-in-5),1
+107,Q7,2,Adverse (about 1-in-5),2
+108,Q7,1,Adverse (about 1-in-5),1
+109,Q7,2,Adverse (about 1-in-5),2
+110,Q7,2,Adverse (about 1-in-5),2
+111,Q7,3,Adverse (about 1-in-5),3
+112,Q7,2,Adverse (about 1-in-5),3
+113,Q7,3,Adverse (about 1-in-5),3
+114,Q7,2,Adverse (about 1-in-5),2
+115,Q7,2,Adverse (about 1-in-5),2
+116,Q7,3,Adverse (about 1-in-5),3
+117,Q7,2,Adverse (about 1-in-5),2
+118,Q7,3,Adverse (about 1-in-5),3
+119,Q7,1,Adverse (about 1-in-5),1
+120,Q7,2,Adverse (about 1-in-5),2
+121,Q7,1,Adverse (about 1-in-5),1
+122,Q7,3,Adverse (about 1-in-5),3
+123,Q7,3,Adverse (about 1-in-5),3
+124,Q7,1,Adverse (about 1-in-5),1
+125,Q7,3,Adverse (about 1-in-5),3
+126,Q7,3,Adverse (about 1-in-5),3
+127,Q7,1,Adverse (about 1-in-5),2
+128,Q7,2,Adverse (about 1-in-5),3
+129,Q7,3,Adverse (about 1-in-5),3
+130,Q7,1,Adverse (about 1-in-5),1
+131,Q7,3,Adverse (about 1-in-5),3
+132,Q7,2,Adverse (about 1-in-5),3
+133,Q7,1,Adverse (about 1-in-5),1
+134,Q7,1,Adverse (about 1-in-5),1
+135,Q7,2,Adverse (about 1-in-5),3
+136,Q7,2,Adverse (about 1-in-5),3
+137,Q7,3,Adverse (about 1-in-5),3
+138,Q7,2,Adverse (about 1-in-5),3
+139,Q7,1,Adverse (about 1-in-5),3
+140,Q7,1,Adverse (about 1-in-5),1
+141,Q7,1,Adverse (about 1-in-5),1
+142,Q7,3,Adverse (about 1-in-5),3
+143,Q7,2,Adverse (about 1-in-5),2
+144,Q7,3,Adverse (about 1-in-5),3
+145,Q7,3,Adverse (about 1-in-5),3
+146,Q7,1,Adverse (about 1-in-5),1
+147,Q7,2,Adverse (about 1-in-5),2
+148,Q7,2,Adverse (about 1-in-5),2
+149,Q7,3,Adverse (about 1-in-5),3
+150,Q7,2,Adverse (about 1-in-5),2
+151,Q7,3,Adverse (about 1-in-5),3
+152,Q7,2,Adverse (about 1-in-5),2
+153,Q7,1,Adverse (about 1-in-5),1
+154,Q7,1,Adverse (about 1-in-5),1
+155,Q7,2,Adverse (about 1-in-5),3
+156,Q7,1,Adverse (about 1-in-5),1
+157,Q7,2,Adverse (about 1-in-5),2
+158,Q7,2,Adverse (about 1-in-5),2
+159,Q7,3,Adverse (about 1-in-5),3
+160,Q7,2,Adverse (about 1-in-5),3
+161,Q7,2,Adverse (about 1-in-5),3
+162,Q7,2,Adverse (about 1-in-5),2
+163,Q7,2,Adverse (about 1-in-5),2
+164,Q7,2,Adverse (about 1-in-5),2
+165,Q7,2,Adverse (about 1-in-5),2
+166,Q7,3,Adverse (about 1-in-5),3
+167,Q7,3,Adverse (about 1-in-5),3
+168,Q7,1,Adverse (about 1-in-5),1
+169,Q7,1,Adverse (about 1-in-5),1
+170,Q7,3,Adverse (about 1-in-5),3
+171,Q7,3,Adverse (about 1-in-5),3
+172,Q7,2,Adverse (about 1-in-5),2
+173,Q7,1,Adverse (about 1-in-5),1
+174,Q7,2,Adverse (about 1-in-5),2
+175,Q7,2,Adverse (about 1-in-5),3
+176,Q7,2,Adverse (about 1-in-5),3
+177,Q7,3,Adverse (about 1-in-5),3
+178,Q7,1,Adverse (about 1-in-5),1
+179,Q7,3,Adverse (about 1-in-5),3
+180,Q7,3,Adverse (about 1-in-5),3
+181,Q7,3,Adverse (about 1-in-5),3
+182,Q7,1,Adverse (about 1-in-5),1
+183,Q7,2,Adverse (about 1-in-5),2
+184,Q7,2,Adverse (about 1-in-5),3
+185,Q7,2,Adverse (about 1-in-5),2
+186,Q7,3,Adverse (about 1-in-5),3
+187,Q7,3,Adverse (about 1-in-5),3
+188,Q7,3,Adverse (about 1-in-5),3
+189,Q7,2,Adverse (about 1-in-5),3
+190,Q7,2,Adverse (about 1-in-5),2
+191,Q7,1,Adverse (about 1-in-5),1
+192,Q7,1,Adverse (about 1-in-5),1
+193,Q7,1,Adverse (about 1-in-5),1
+194,Q7,1,Adverse (about 1-in-5),3
+195,Q7,3,Adverse (about 1-in-5),3
+196,Q7,2,Adverse (about 1-in-5),3
+197,Q7,1,Adverse (about 1-in-5),1
+198,Q7,3,Adverse (about 1-in-5),3
+199,Q7,1,Adverse (about 1-in-5),1
+200,Q7,3,Adverse (about 1-in-5),3
+1,Q8,1,Adverse (about 1-in-5),1
+2,Q8,2,Adverse (about 1-in-5),2
+3,Q8,1,Adverse (about 1-in-5),1
+4,Q8,1,Adverse (about 1-in-5),1
+5,Q8,2,Adverse (about 1-in-5),2
+6,Q8,3,Adverse (about 1-in-5),3
+7,Q8,2,Adverse (about 1-in-5),2
+8,Q8,1,Adverse (about 1-in-5),1
+9,Q8,2,Adverse (about 1-in-5),2
+10,Q8,1,Adverse (about 1-in-5),1
+11,Q8,2,Adverse (about 1-in-5),2
+12,Q8,1,Adverse (about 1-in-5),1
+13,Q8,1,Adverse (about 1-in-5),1
+14,Q8,3,Adverse (about 1-in-5),3
+15,Q8,2,Adverse (about 1-in-5),2
+16,Q8,2,Adverse (about 1-in-5),2
+17,Q8,3,Adverse (about 1-in-5),3
+18,Q8,1,Adverse (about 1-in-5),2
+19,Q8,3,Adverse (about 1-in-5),1
+20,Q8,1,Adverse (about 1-in-5),1
+21,Q8,1,Adverse (about 1-in-5),1
+22,Q8,3,Adverse (about 1-in-5),3
+23,Q8,1,Adverse (about 1-in-5),1
+24,Q8,1,Adverse (about 1-in-5),1
+25,Q8,3,Adverse (about 1-in-5),3
+26,Q8,1,Adverse (about 1-in-5),2
+27,Q8,2,Adverse (about 1-in-5),3
+28,Q8,1,Adverse (about 1-in-5),1
+29,Q8,3,Adverse (about 1-in-5),3
+30,Q8,2,Adverse (about 1-in-5),2
+31,Q8,3,Adverse (about 1-in-5),3
+32,Q8,1,Adverse (about 1-in-5),2
+33,Q8,1,Adverse (about 1-in-5),1
+34,Q8,1,Adverse (about 1-in-5),1
+35,Q8,3,Adverse (about 1-in-5),3
+36,Q8,3,Adverse (about 1-in-5),3
+37,Q8,1,Adverse (about 1-in-5),1
+38,Q8,1,Adverse (about 1-in-5),1
+39,Q8,3,Adverse (about 1-in-5),2
+40,Q8,3,Adverse (about 1-in-5),3
+41,Q8,3,Adverse (about 1-in-5),3
+42,Q8,1,Adverse (about 1-in-5),1
+43,Q8,1,Adverse (about 1-in-5),1
+44,Q8,1,Adverse (about 1-in-5),1
+45,Q8,2,Adverse (about 1-in-5),2
+46,Q8,3,Adverse (about 1-in-5),3
+47,Q8,1,Adverse (about 1-in-5),1
+48,Q8,2,Adverse (about 1-in-5),2
+49,Q8,3,Adverse (about 1-in-5),3
+50,Q8,2,Adverse (about 1-in-5),2
+51,Q8,1,Adverse (about 1-in-5),1
+52,Q8,1,Adverse (about 1-in-5),1
+53,Q8,3,Adverse (about 1-in-5),3
+54,Q8,3,Adverse (about 1-in-5),3
+55,Q8,3,Adverse (about 1-in-5),3
+56,Q8,1,Adverse (about 1-in-5),1
+57,Q8,1,Adverse (about 1-in-5),1
+58,Q8,1,Adverse (about 1-in-5),1
+59,Q8,3,Adverse (about 1-in-5),3
+60,Q8,1,Adverse (about 1-in-5),1
+61,Q8,3,Adverse (about 1-in-5),3
+62,Q8,2,Adverse (about 1-in-5),2
+63,Q8,3,Adverse (about 1-in-5),3
+64,Q8,1,Adverse (about 1-in-5),1
+65,Q8,2,Adverse (about 1-in-5),2
+66,Q8,3,Adverse (about 1-in-5),3
+67,Q8,3,Adverse (about 1-in-5),3
+68,Q8,3,Adverse (about 1-in-5),3
+69,Q8,2,Adverse (about 1-in-5),2
+70,Q8,3,Adverse (about 1-in-5),3
+71,Q8,3,Adverse (about 1-in-5),3
+72,Q8,2,Adverse (about 1-in-5),3
+73,Q8,3,Adverse (about 1-in-5),3
+74,Q8,1,Adverse (about 1-in-5),1
+75,Q8,3,Adverse (about 1-in-5),3
+76,Q8,1,Adverse (about 1-in-5),1
+77,Q8,1,Adverse (about 1-in-5),1
+78,Q8,2,Adverse (about 1-in-5),2
+79,Q8,2,Adverse (about 1-in-5),2
+80,Q8,1,Adverse (about 1-in-5),1
+81,Q8,3,Adverse (about 1-in-5),3
+82,Q8,3,Adverse (about 1-in-5),3
+83,Q8,1,Adverse (about 1-in-5),1
+84,Q8,2,Adverse (about 1-in-5),2
+85,Q8,3,Adverse (about 1-in-5),3
+86,Q8,2,Adverse (about 1-in-5),3
+87,Q8,1,Adverse (about 1-in-5),1
+88,Q8,2,Adverse (about 1-in-5),2
+89,Q8,1,Adverse (about 1-in-5),1
+90,Q8,3,Adverse (about 1-in-5),3
+91,Q8,2,Adverse (about 1-in-5),3
+92,Q8,1,Adverse (about 1-in-5),1
+93,Q8,2,Adverse (about 1-in-5),2
+94,Q8,3,Adverse (about 1-in-5),3
+95,Q8,1,Adverse (about 1-in-5),2
+96,Q8,2,Adverse (about 1-in-5),2
+97,Q8,2,Adverse (about 1-in-5),2
+98,Q8,1,Adverse (about 1-in-5),1
+99,Q8,2,Adverse (about 1-in-5),2
+100,Q8,2,Adverse (about 1-in-5),2
+101,Q8,3,Adverse (about 1-in-5),3
+102,Q8,3,Adverse (about 1-in-5),3
+103,Q8,1,Adverse (about 1-in-5),1
+104,Q8,1,Adverse (about 1-in-5),2
+105,Q8,2,Adverse (about 1-in-5),2
+106,Q8,3,Adverse (about 1-in-5),2
+107,Q8,2,Adverse (about 1-in-5),1
+108,Q8,2,Adverse (about 1-in-5),2
+109,Q8,1,Adverse (about 1-in-5),1
+110,Q8,2,Adverse (about 1-in-5),2
+111,Q8,3,Adverse (about 1-in-5),3
+112,Q8,3,Adverse (about 1-in-5),3
+113,Q8,3,Adverse (about 1-in-5),3
+114,Q8,2,Adverse (about 1-in-5),2
+115,Q8,1,Adverse (about 1-in-5),1
+116,Q8,3,Adverse (about 1-in-5),3
+117,Q8,1,Adverse (about 1-in-5),1
+118,Q8,1,Adverse (about 1-in-5),3
+119,Q8,2,Adverse (about 1-in-5),1
+120,Q8,1,Adverse (about 1-in-5),1
+121,Q8,2,Adverse (about 1-in-5),2
+122,Q8,3,Adverse (about 1-in-5),3
+123,Q8,1,Adverse (about 1-in-5),1
+124,Q8,3,Adverse (about 1-in-5),3
+125,Q8,3,Adverse (about 1-in-5),3
+126,Q8,2,Adverse (about 1-in-5),3
+127,Q8,3,Adverse (about 1-in-5),3
+128,Q8,3,Adverse (about 1-in-5),3
+129,Q8,3,Adverse (about 1-in-5),3
+130,Q8,3,Adverse (about 1-in-5),3
+131,Q8,2,Adverse (about 1-in-5),2
+132,Q8,2,Adverse (about 1-in-5),3
+133,Q8,1,Adverse (about 1-in-5),1
+134,Q8,1,Adverse (about 1-in-5),1
+135,Q8,3,Adverse (about 1-in-5),3
+136,Q8,3,Adverse (about 1-in-5),3
+137,Q8,2,Adverse (about 1-in-5),2
+138,Q8,1,Adverse (about 1-in-5),3
+139,Q8,3,Adverse (about 1-in-5),3
+140,Q8,3,Adverse (about 1-in-5),2
+141,Q8,3,Adverse (about 1-in-5),3
+142,Q8,3,Adverse (about 1-in-5),3
+143,Q8,2,Adverse (about 1-in-5),2
+144,Q8,3,Adverse (about 1-in-5),3
+145,Q8,2,Adverse (about 1-in-5),3
+146,Q8,2,Adverse (about 1-in-5),2
+147,Q8,3,Adverse (about 1-in-5),3
+148,Q8,3,Adverse (about 1-in-5),3
+149,Q8,2,Adverse (about 1-in-5),2
+150,Q8,1,Adverse (about 1-in-5),1
+151,Q8,2,Adverse (about 1-in-5),3
+152,Q8,1,Adverse (about 1-in-5),2
+153,Q8,2,Adverse (about 1-in-5),2
+154,Q8,1,Adverse (about 1-in-5),1
+155,Q8,3,Adverse (about 1-in-5),3
+156,Q8,1,Adverse (about 1-in-5),1
+157,Q8,1,Adverse (about 1-in-5),1
+158,Q8,2,Adverse (about 1-in-5),1
+159,Q8,3,Adverse (about 1-in-5),3
+160,Q8,3,Adverse (about 1-in-5),3
+161,Q8,3,Adverse (about 1-in-5),3
+162,Q8,1,Adverse (about 1-in-5),2
+163,Q8,1,Adverse (about 1-in-5),1
+164,Q8,3,Adverse (about 1-in-5),3
+165,Q8,1,Adverse (about 1-in-5),1
+166,Q8,1,Adverse (about 1-in-5),3
+167,Q8,3,Adverse (about 1-in-5),3
+168,Q8,3,Adverse (about 1-in-5),3
+169,Q8,3,Adverse (about 1-in-5),3
+170,Q8,3,Adverse (about 1-in-5),3
+171,Q8,2,Adverse (about 1-in-5),2
+172,Q8,3,Adverse (about 1-in-5),3
+173,Q8,1,Adverse (about 1-in-5),1
+174,Q8,1,Adverse (about 1-in-5),1
+175,Q8,3,Adverse (about 1-in-5),3
+176,Q8,3,Adverse (about 1-in-5),3
+177,Q8,3,Adverse (about 1-in-5),3
+178,Q8,3,Adverse (about 1-in-5),3
+179,Q8,3,Adverse (about 1-in-5),3
+180,Q8,2,Adverse (about 1-in-5),3
+181,Q8,3,Adverse (about 1-in-5),3
+182,Q8,3,Adverse (about 1-in-5),3
+183,Q8,1,Adverse (about 1-in-5),1
+184,Q8,3,Adverse (about 1-in-5),3
+185,Q8,2,Adverse (about 1-in-5),2
+186,Q8,3,Adverse (about 1-in-5),3
+187,Q8,1,Adverse (about 1-in-5),1
+188,Q8,2,Adverse (about 1-in-5),3
+189,Q8,3,Adverse (about 1-in-5),3
+190,Q8,3,Adverse (about 1-in-5),3
+191,Q8,2,Adverse (about 1-in-5),2
+192,Q8,3,Adverse (about 1-in-5),3
+193,Q8,3,Adverse (about 1-in-5),3
+194,Q8,3,Adverse (about 1-in-5),3
+195,Q8,3,Adverse (about 1-in-5),3
+196,Q8,3,Adverse (about 1-in-5),3
+197,Q8,2,Adverse (about 1-in-5),2
+198,Q8,3,Adverse (about 1-in-5),3
+199,Q8,3,Adverse (about 1-in-5),3
+200,Q8,1,Adverse (about 1-in-5),2
+1,Q1,2,Severe (about 1-in-10),2
+2,Q1,2,Severe (about 1-in-10),2
+3,Q1,3,Severe (about 1-in-10),3
+4,Q1,1,Severe (about 1-in-10),1
+5,Q1,2,Severe (about 1-in-10),4
+6,Q1,3,Severe (about 1-in-10),3
+7,Q1,3,Severe (about 1-in-10),4
+8,Q1,3,Severe (about 1-in-10),3
+9,Q1,4,Severe (about 1-in-10),4
+10,Q1,2,Severe (about 1-in-10),2
+11,Q1,2,Severe (about 1-in-10),2
+12,Q1,2,Severe (about 1-in-10),2
+13,Q1,2,Severe (about 1-in-10),2
+14,Q1,3,Severe (about 1-in-10),4
+15,Q1,3,Severe (about 1-in-10),4
+16,Q1,1,Severe (about 1-in-10),1
+17,Q1,4,Severe (about 1-in-10),4
+18,Q1,4,Severe (about 1-in-10),4
+19,Q1,1,Severe (about 1-in-10),1
+20,Q1,1,Severe (about 1-in-10),2
+21,Q1,3,Severe (about 1-in-10),3
+22,Q1,3,Severe (about 1-in-10),4
+23,Q1,3,Severe (about 1-in-10),3
+24,Q1,2,Severe (about 1-in-10),2
+25,Q1,2,Severe (about 1-in-10),4
+26,Q1,2,Severe (about 1-in-10),3
+27,Q1,4,Severe (about 1-in-10),4
+28,Q1,2,Severe (about 1-in-10),2
+29,Q1,3,Severe (about 1-in-10),4
+30,Q1,2,Severe (about 1-in-10),4
+31,Q1,4,Severe (about 1-in-10),4
+32,Q1,2,Severe (about 1-in-10),4
+33,Q1,1,Severe (about 1-in-10),1
+34,Q1,1,Severe (about 1-in-10),1
+35,Q1,3,Severe (about 1-in-10),4
+36,Q1,4,Severe (about 1-in-10),4
+37,Q1,1,Severe (about 1-in-10),2
+38,Q1,2,Severe (about 1-in-10),2
+39,Q1,1,Severe (about 1-in-10),2
+40,Q1,2,Severe (about 1-in-10),4
+41,Q1,3,Severe (about 1-in-10),4
+42,Q1,2,Severe (about 1-in-10),2
+43,Q1,1,Severe (about 1-in-10),1
+44,Q1,1,Severe (about 1-in-10),1
+45,Q1,1,Severe (about 1-in-10),3
+46,Q1,3,Severe (about 1-in-10),4
+47,Q1,3,Severe (about 1-in-10),4
+48,Q1,1,Severe (about 1-in-10),3
+49,Q1,2,Severe (about 1-in-10),3
+50,Q1,1,Severe (about 1-in-10),2
+51,Q1,3,Severe (about 1-in-10),3
+52,Q1,1,Severe (about 1-in-10),1
+53,Q1,1,Severe (about 1-in-10),3
+54,Q1,1,Severe (about 1-in-10),3
+55,Q1,3,Severe (about 1-in-10),3
+56,Q1,2,Severe (about 1-in-10),2
+57,Q1,2,Severe (about 1-in-10),2
+58,Q1,1,Severe (about 1-in-10),2
+59,Q1,2,Severe (about 1-in-10),3
+60,Q1,4,Severe (about 1-in-10),4
+61,Q1,3,Severe (about 1-in-10),4
+62,Q1,3,Severe (about 1-in-10),3
+63,Q1,3,Severe (about 1-in-10),4
+64,Q1,3,Severe (about 1-in-10),3
+65,Q1,3,Severe (about 1-in-10),3
+66,Q1,1,Severe (about 1-in-10),2
+67,Q1,4,Severe (about 1-in-10),4
+68,Q1,3,Severe (about 1-in-10),4
+69,Q1,4,Severe (about 1-in-10),4
+70,Q1,2,Severe (about 1-in-10),3
+71,Q1,1,Severe (about 1-in-10),2
+72,Q1,4,Severe (about 1-in-10),4
+73,Q1,4,Severe (about 1-in-10),4
+74,Q1,1,Severe (about 1-in-10),1
+75,Q1,1,Severe (about 1-in-10),2
+76,Q1,1,Severe (about 1-in-10),1
+77,Q1,1,Severe (about 1-in-10),1
+78,Q1,2,Severe (about 1-in-10),3
+79,Q1,4,Severe (about 1-in-10),4
+80,Q1,2,Severe (about 1-in-10),3
+81,Q1,2,Severe (about 1-in-10),3
+82,Q1,3,Severe (about 1-in-10),4
+83,Q1,3,Severe (about 1-in-10),3
+84,Q1,3,Severe (about 1-in-10),4
+85,Q1,4,Severe (about 1-in-10),4
+86,Q1,4,Severe (about 1-in-10),4
+87,Q1,1,Severe (about 1-in-10),1
+88,Q1,4,Severe (about 1-in-10),4
+89,Q1,1,Severe (about 1-in-10),1
+90,Q1,3,Severe (about 1-in-10),4
+91,Q1,4,Severe (about 1-in-10),4
+92,Q1,3,Severe (about 1-in-10),3
+93,Q1,3,Severe (about 1-in-10),4
+94,Q1,3,Severe (about 1-in-10),4
+95,Q1,3,Severe (about 1-in-10),4
+96,Q1,3,Severe (about 1-in-10),4
+97,Q1,3,Severe (about 1-in-10),4
+98,Q1,1,Severe (about 1-in-10),2
+99,Q1,2,Severe (about 1-in-10),2
+100,Q1,2,Severe (about 1-in-10),3
+101,Q1,1,Severe (about 1-in-10),2
+102,Q1,1,Severe (about 1-in-10),3
+103,Q1,1,Severe (about 1-in-10),3
+104,Q1,3,Severe (about 1-in-10),4
+105,Q1,4,Severe (about 1-in-10),4
+106,Q1,1,Severe (about 1-in-10),2
+107,Q1,1,Severe (about 1-in-10),1
+108,Q1,2,Severe (about 1-in-10),2
+109,Q1,3,Severe (about 1-in-10),4
+110,Q1,4,Severe (about 1-in-10),4
+111,Q1,2,Severe (about 1-in-10),3
+112,Q1,3,Severe (about 1-in-10),4
+113,Q1,4,Severe (about 1-in-10),4
+114,Q1,4,Severe (about 1-in-10),4
+115,Q1,4,Severe (about 1-in-10),4
+116,Q1,2,Severe (about 1-in-10),4
+117,Q1,3,Severe (about 1-in-10),4
+118,Q1,4,Severe (about 1-in-10),4
+119,Q1,1,Severe (about 1-in-10),1
+120,Q1,2,Severe (about 1-in-10),3
+121,Q1,2,Severe (about 1-in-10),3
+122,Q1,4,Severe (about 1-in-10),4
+123,Q1,2,Severe (about 1-in-10),3
+124,Q1,3,Severe (about 1-in-10),3
+125,Q1,3,Severe (about 1-in-10),4
+126,Q1,2,Severe (about 1-in-10),4
+127,Q1,4,Severe (about 1-in-10),4
+128,Q1,4,Severe (about 1-in-10),4
+129,Q1,4,Severe (about 1-in-10),4
+130,Q1,2,Severe (about 1-in-10),3
+131,Q1,3,Severe (about 1-in-10),3
+132,Q1,2,Severe (about 1-in-10),4
+133,Q1,2,Severe (about 1-in-10),2
+134,Q1,1,Severe (about 1-in-10),1
+135,Q1,3,Severe (about 1-in-10),4
+136,Q1,4,Severe (about 1-in-10),4
+137,Q1,1,Severe (about 1-in-10),2
+138,Q1,3,Severe (about 1-in-10),4
+139,Q1,4,Severe (about 1-in-10),4
+140,Q1,1,Severe (about 1-in-10),2
+141,Q1,1,Severe (about 1-in-10),3
+142,Q1,4,Severe (about 1-in-10),4
+143,Q1,3,Severe (about 1-in-10),4
+144,Q1,3,Severe (about 1-in-10),4
+145,Q1,4,Severe (about 1-in-10),4
+146,Q1,3,Severe (about 1-in-10),3
+147,Q1,1,Severe (about 1-in-10),2
+148,Q1,4,Severe (about 1-in-10),4
+149,Q1,1,Severe (about 1-in-10),3
+150,Q1,2,Severe (about 1-in-10),3
+151,Q1,1,Severe (about 1-in-10),4
+152,Q1,2,Severe (about 1-in-10),3
+153,Q1,2,Severe (about 1-in-10),3
+154,Q1,1,Severe (about 1-in-10),2
+155,Q1,4,Severe (about 1-in-10),4
+156,Q1,1,Severe (about 1-in-10),2
+157,Q1,3,Severe (about 1-in-10),3
+158,Q1,1,Severe (about 1-in-10),1
+159,Q1,3,Severe (about 1-in-10),3
+160,Q1,3,Severe (about 1-in-10),4
+161,Q1,4,Severe (about 1-in-10),4
+162,Q1,3,Severe (about 1-in-10),4
+163,Q1,3,Severe (about 1-in-10),3
+164,Q1,3,Severe (about 1-in-10),4
+165,Q1,2,Severe (about 1-in-10),3
+166,Q1,3,Severe (about 1-in-10),4
+167,Q1,3,Severe (about 1-in-10),4
+168,Q1,3,Severe (about 1-in-10),4
+169,Q1,1,Severe (about 1-in-10),2
+170,Q1,4,Severe (about 1-in-10),4
+171,Q1,4,Severe (about 1-in-10),4
+172,Q1,3,Severe (about 1-in-10),4
+173,Q1,2,Severe (about 1-in-10),2
+174,Q1,2,Severe (about 1-in-10),3
+175,Q1,3,Severe (about 1-in-10),4
+176,Q1,3,Severe (about 1-in-10),4
+177,Q1,1,Severe (about 1-in-10),4
+178,Q1,2,Severe (about 1-in-10),3
+179,Q1,3,Severe (about 1-in-10),4
+180,Q1,4,Severe (about 1-in-10),4
+181,Q1,4,Severe (about 1-in-10),4
+182,Q1,1,Severe (about 1-in-10),2
+183,Q1,3,Severe (about 1-in-10),3
+184,Q1,1,Severe (about 1-in-10),4
+185,Q1,3,Severe (about 1-in-10),4
+186,Q1,3,Severe (about 1-in-10),4
+187,Q1,3,Severe (about 1-in-10),3
+188,Q1,4,Severe (about 1-in-10),4
+189,Q1,4,Severe (about 1-in-10),4
+190,Q1,1,Severe (about 1-in-10),3
+191,Q1,2,Severe (about 1-in-10),3
+192,Q1,4,Severe (about 1-in-10),4
+193,Q1,3,Severe (about 1-in-10),3
+194,Q1,4,Severe (about 1-in-10),4
+195,Q1,3,Severe (about 1-in-10),4
+196,Q1,4,Severe (about 1-in-10),4
+197,Q1,1,Severe (about 1-in-10),3
+198,Q1,2,Severe (about 1-in-10),4
+199,Q1,2,Severe (about 1-in-10),3
+200,Q1,4,Severe (about 1-in-10),4
+1,Q2,1,Severe (about 1-in-10),1
+2,Q2,1,Severe (about 1-in-10),2
+3,Q2,4,Severe (about 1-in-10),4
+4,Q2,2,Severe (about 1-in-10),2
+5,Q2,4,Severe (about 1-in-10),4
+6,Q2,3,Severe (about 1-in-10),3
+7,Q2,2,Severe (about 1-in-10),3
+8,Q2,3,Severe (about 1-in-10),3
+9,Q2,4,Severe (about 1-in-10),4
+10,Q2,2,Severe (about 1-in-10),2
+11,Q2,2,Severe (about 1-in-10),2
+12,Q2,2,Severe (about 1-in-10),2
+13,Q2,1,Severe (about 1-in-10),1
+14,Q2,2,Severe (about 1-in-10),4
+15,Q2,3,Severe (about 1-in-10),4
+16,Q2,2,Severe (about 1-in-10),2
+17,Q2,4,Severe (about 1-in-10),4
+18,Q2,3,Severe (about 1-in-10),4
+19,Q2,1,Severe (about 1-in-10),1
+20,Q2,3,Severe (about 1-in-10),3
+21,Q2,1,Severe (about 1-in-10),2
+22,Q2,3,Severe (about 1-in-10),4
+23,Q2,1,Severe (about 1-in-10),1
+24,Q2,3,Severe (about 1-in-10),3
+25,Q2,3,Severe (about 1-in-10),4
+26,Q2,3,Severe (about 1-in-10),4
+27,Q2,4,Severe (about 1-in-10),4
+28,Q2,3,Severe (about 1-in-10),2
+29,Q2,4,Severe (about 1-in-10),4
+30,Q2,3,Severe (about 1-in-10),4
+31,Q2,4,Severe (about 1-in-10),4
+32,Q2,3,Severe (about 1-in-10),4
+33,Q2,1,Severe (about 1-in-10),1
+34,Q2,2,Severe (about 1-in-10),2
+35,Q2,4,Severe (about 1-in-10),4
+36,Q2,4,Severe (about 1-in-10),4
+37,Q2,4,Severe (about 1-in-10),4
+38,Q2,1,Severe (about 1-in-10),1
+39,Q2,1,Severe (about 1-in-10),1
+40,Q2,4,Severe (about 1-in-10),4
+41,Q2,3,Severe (about 1-in-10),4
+42,Q2,1,Severe (about 1-in-10),1
+43,Q2,1,Severe (about 1-in-10),1
+44,Q2,3,Severe (about 1-in-10),3
+45,Q2,3,Severe (about 1-in-10),3
+46,Q2,3,Severe (about 1-in-10),4
+47,Q2,3,Severe (about 1-in-10),4
+48,Q2,4,Severe (about 1-in-10),4
+49,Q2,4,Severe (about 1-in-10),4
+50,Q2,3,Severe (about 1-in-10),3
+51,Q2,1,Severe (about 1-in-10),2
+52,Q2,1,Severe (about 1-in-10),1
+53,Q2,3,Severe (about 1-in-10),3
+54,Q2,4,Severe (about 1-in-10),4
+55,Q2,2,Severe (about 1-in-10),3
+56,Q2,2,Severe (about 1-in-10),2
+57,Q2,3,Severe (about 1-in-10),3
+58,Q2,2,Severe (about 1-in-10),3
+59,Q2,4,Severe (about 1-in-10),4
+60,Q2,3,Severe (about 1-in-10),3
+61,Q2,3,Severe (about 1-in-10),4
+62,Q2,3,Severe (about 1-in-10),3
+63,Q2,4,Severe (about 1-in-10),4
+64,Q2,3,Severe (about 1-in-10),3
+65,Q2,2,Severe (about 1-in-10),3
+66,Q2,1,Severe (about 1-in-10),1
+67,Q2,4,Severe (about 1-in-10),4
+68,Q2,3,Severe (about 1-in-10),4
+69,Q2,3,Severe (about 1-in-10),4
+70,Q2,4,Severe (about 1-in-10),4
+71,Q2,4,Severe (about 1-in-10),4
+72,Q2,4,Severe (about 1-in-10),4
+73,Q2,4,Severe (about 1-in-10),4
+74,Q2,2,Severe (about 1-in-10),2
+75,Q2,1,Severe (about 1-in-10),2
+76,Q2,3,Severe (about 1-in-10),3
+77,Q2,4,Severe (about 1-in-10),3
+78,Q2,3,Severe (about 1-in-10),3
+79,Q2,4,Severe (about 1-in-10),4
+80,Q2,1,Severe (about 1-in-10),3
+81,Q2,3,Severe (about 1-in-10),4
+82,Q2,3,Severe (about 1-in-10),4
+83,Q2,3,Severe (about 1-in-10),3
+84,Q2,3,Severe (about 1-in-10),4
+85,Q2,3,Severe (about 1-in-10),4
+86,Q2,4,Severe (about 1-in-10),4
+87,Q2,1,Severe (about 1-in-10),1
+88,Q2,3,Severe (about 1-in-10),4
+89,Q2,2,Severe (about 1-in-10),2
+90,Q2,4,Severe (about 1-in-10),4
+91,Q2,2,Severe (about 1-in-10),4
+92,Q2,4,Severe (about 1-in-10),4
+93,Q2,4,Severe (about 1-in-10),4
+94,Q2,2,Severe (about 1-in-10),4
+95,Q2,4,Severe (about 1-in-10),4
+96,Q2,3,Severe (about 1-in-10),4
+97,Q2,4,Severe (about 1-in-10),4
+98,Q2,3,Severe (about 1-in-10),3
+99,Q2,4,Severe (about 1-in-10),4
+100,Q2,2,Severe (about 1-in-10),3
+101,Q2,3,Severe (about 1-in-10),3
+102,Q2,4,Severe (about 1-in-10),4
+103,Q2,3,Severe (about 1-in-10),4
+104,Q2,3,Severe (about 1-in-10),4
+105,Q2,4,Severe (about 1-in-10),4
+106,Q2,1,Severe (about 1-in-10),1
+107,Q2,1,Severe (about 1-in-10),1
+108,Q2,4,Severe (about 1-in-10),4
+109,Q2,3,Severe (about 1-in-10),4
+110,Q2,3,Severe (about 1-in-10),4
+111,Q2,3,Severe (about 1-in-10),3
+112,Q2,3,Severe (about 1-in-10),4
+113,Q2,4,Severe (about 1-in-10),4
+114,Q2,3,Severe (about 1-in-10),3
+115,Q2,2,Severe (about 1-in-10),2
+116,Q2,4,Severe (about 1-in-10),4
+117,Q2,4,Severe (about 1-in-10),4
+118,Q2,2,Severe (about 1-in-10),4
+119,Q2,1,Severe (about 1-in-10),1
+120,Q2,4,Severe (about 1-in-10),4
+121,Q2,3,Severe (about 1-in-10),3
+122,Q2,4,Severe (about 1-in-10),4
+123,Q2,2,Severe (about 1-in-10),3
+124,Q2,1,Severe (about 1-in-10),2
+125,Q2,4,Severe (about 1-in-10),4
+126,Q2,4,Severe (about 1-in-10),4
+127,Q2,4,Severe (about 1-in-10),4
+128,Q2,4,Severe (about 1-in-10),4
+129,Q2,4,Severe (about 1-in-10),4
+130,Q2,4,Severe (about 1-in-10),4
+131,Q2,2,Severe (about 1-in-10),3
+132,Q2,4,Severe (about 1-in-10),4
+133,Q2,3,Severe (about 1-in-10),3
+134,Q2,2,Severe (about 1-in-10),2
+135,Q2,4,Severe (about 1-in-10),4
+136,Q2,4,Severe (about 1-in-10),4
+137,Q2,2,Severe (about 1-in-10),2
+138,Q2,4,Severe (about 1-in-10),4
+139,Q2,3,Severe (about 1-in-10),4
+140,Q2,2,Severe (about 1-in-10),2
+141,Q2,2,Severe (about 1-in-10),3
+142,Q2,4,Severe (about 1-in-10),4
+143,Q2,4,Severe (about 1-in-10),4
+144,Q2,1,Severe (about 1-in-10),4
+145,Q2,4,Severe (about 1-in-10),4
+146,Q2,3,Severe (about 1-in-10),3
+147,Q2,1,Severe (about 1-in-10),3
+148,Q2,3,Severe (about 1-in-10),4
+149,Q2,3,Severe (about 1-in-10),4
+150,Q2,4,Severe (about 1-in-10),4
+151,Q2,3,Severe (about 1-in-10),4
+152,Q2,4,Severe (about 1-in-10),4
+153,Q2,4,Severe (about 1-in-10),4
+154,Q2,3,Severe (about 1-in-10),3
+155,Q2,4,Severe (about 1-in-10),4
+156,Q2,3,Severe (about 1-in-10),3
+157,Q2,4,Severe (about 1-in-10),4
+158,Q2,2,Severe (about 1-in-10),2
+159,Q2,2,Severe (about 1-in-10),3
+160,Q2,4,Severe (about 1-in-10),4
+161,Q2,4,Severe (about 1-in-10),4
+162,Q2,4,Severe (about 1-in-10),4
+163,Q2,2,Severe (about 1-in-10),3
+164,Q2,4,Severe (about 1-in-10),4
+165,Q2,1,Severe (about 1-in-10),2
+166,Q2,4,Severe (about 1-in-10),4
+167,Q2,4,Severe (about 1-in-10),4
+168,Q2,1,Severe (about 1-in-10),3
+169,Q2,3,Severe (about 1-in-10),3
+170,Q2,4,Severe (about 1-in-10),4
+171,Q2,3,Severe (about 1-in-10),4
+172,Q2,2,Severe (about 1-in-10),3
+173,Q2,1,Severe (about 1-in-10),1
+174,Q2,4,Severe (about 1-in-10),4
+175,Q2,4,Severe (about 1-in-10),4
+176,Q2,4,Severe (about 1-in-10),4
+177,Q2,4,Severe (about 1-in-10),4
+178,Q2,1,Severe (about 1-in-10),2
+179,Q2,4,Severe (about 1-in-10),4
+180,Q2,3,Severe (about 1-in-10),4
+181,Q2,4,Severe (about 1-in-10),4
+182,Q2,1,Severe (about 1-in-10),2
+183,Q2,3,Severe (about 1-in-10),3
+184,Q2,4,Severe (about 1-in-10),4
+185,Q2,2,Severe (about 1-in-10),3
+186,Q2,1,Severe (about 1-in-10),3
+187,Q2,3,Severe (about 1-in-10),3
+188,Q2,4,Severe (about 1-in-10),4
+189,Q2,4,Severe (about 1-in-10),4
+190,Q2,4,Severe (about 1-in-10),4
+191,Q2,4,Severe (about 1-in-10),4
+192,Q2,3,Severe (about 1-in-10),4
+193,Q2,1,Severe (about 1-in-10),2
+194,Q2,4,Severe (about 1-in-10),4
+195,Q2,4,Severe (about 1-in-10),4
+196,Q2,3,Severe (about 1-in-10),4
+197,Q2,3,Severe (about 1-in-10),3
+198,Q2,4,Severe (about 1-in-10),4
+199,Q2,1,Severe (about 1-in-10),2
+200,Q2,4,Severe (about 1-in-10),4
+1,Q3,1,Severe (about 1-in-10),1
+2,Q3,2,Severe (about 1-in-10),2
+3,Q3,1,Severe (about 1-in-10),1
+4,Q3,1,Severe (about 1-in-10),1
+5,Q3,3,Severe (about 1-in-10),3
+6,Q3,1,Severe (about 1-in-10),1
+7,Q3,2,Severe (about 1-in-10),2
+8,Q3,2,Severe (about 1-in-10),2
+9,Q3,2,Severe (about 1-in-10),3
+10,Q3,1,Severe (about 1-in-10),1
+11,Q3,2,Severe (about 1-in-10),2
+12,Q3,1,Severe (about 1-in-10),1
+13,Q3,2,Severe (about 1-in-10),1
+14,Q3,1,Severe (about 1-in-10),2
+15,Q3,2,Severe (about 1-in-10),3
+16,Q3,1,Severe (about 1-in-10),1
+17,Q3,4,Severe (about 1-in-10),4
+18,Q3,3,Severe (about 1-in-10),3
+19,Q3,1,Severe (about 1-in-10),1
+20,Q3,1,Severe (about 1-in-10),1
+21,Q3,1,Severe (about 1-in-10),1
+22,Q3,1,Severe (about 1-in-10),2
+23,Q3,2,Severe (about 1-in-10),2
+24,Q3,1,Severe (about 1-in-10),1
+25,Q3,1,Severe (about 1-in-10),2
+26,Q3,3,Severe (about 1-in-10),3
+27,Q3,2,Severe (about 1-in-10),3
+28,Q3,1,Severe (about 1-in-10),1
+29,Q3,2,Severe (about 1-in-10),3
+30,Q3,1,Severe (about 1-in-10),3
+31,Q3,1,Severe (about 1-in-10),3
+32,Q3,4,Severe (about 1-in-10),4
+33,Q3,1,Severe (about 1-in-10),1
+34,Q3,1,Severe (about 1-in-10),1
+35,Q3,1,Severe (about 1-in-10),3
+36,Q3,2,Severe (about 1-in-10),3
+37,Q3,1,Severe (about 1-in-10),1
+38,Q3,1,Severe (about 1-in-10),1
+39,Q3,1,Severe (about 1-in-10),1
+40,Q3,3,Severe (about 1-in-10),3
+41,Q3,3,Severe (about 1-in-10),3
+42,Q3,1,Severe (about 1-in-10),1
+43,Q3,1,Severe (about 1-in-10),1
+44,Q3,1,Severe (about 1-in-10),1
+45,Q3,3,Severe (about 1-in-10),3
+46,Q3,1,Severe (about 1-in-10),2
+47,Q3,1,Severe (about 1-in-10),2
+48,Q3,1,Severe (about 1-in-10),2
+49,Q3,2,Severe (about 1-in-10),3
+50,Q3,1,Severe (about 1-in-10),1
+51,Q3,1,Severe (about 1-in-10),1
+52,Q3,1,Severe (about 1-in-10),1
+53,Q3,1,Severe (about 1-in-10),1
+54,Q3,1,Severe (about 1-in-10),2
+55,Q3,1,Severe (about 1-in-10),1
+56,Q3,1,Severe (about 1-in-10),1
+57,Q3,1,Severe (about 1-in-10),1
+58,Q3,2,Severe (about 1-in-10),2
+59,Q3,3,Severe (about 1-in-10),3
+60,Q3,1,Severe (about 1-in-10),2
+61,Q3,2,Severe (about 1-in-10),3
+62,Q3,1,Severe (about 1-in-10),1
+63,Q3,2,Severe (about 1-in-10),3
+64,Q3,1,Severe (about 1-in-10),1
+65,Q3,1,Severe (about 1-in-10),1
+66,Q3,2,Severe (about 1-in-10),2
+67,Q3,4,Severe (about 1-in-10),4
+68,Q3,1,Severe (about 1-in-10),3
+69,Q3,2,Severe (about 1-in-10),3
+70,Q3,1,Severe (about 1-in-10),2
+71,Q3,1,Severe (about 1-in-10),1
+72,Q3,4,Severe (about 1-in-10),4
+73,Q3,2,Severe (about 1-in-10),3
+74,Q3,2,Severe (about 1-in-10),2
+75,Q3,1,Severe (about 1-in-10),1
+76,Q3,1,Severe (about 1-in-10),1
+77,Q3,1,Severe (about 1-in-10),1
+78,Q3,1,Severe (about 1-in-10),2
+79,Q3,3,Severe (about 1-in-10),3
+80,Q3,4,Severe (about 1-in-10),4
+81,Q3,1,Severe (about 1-in-10),2
+82,Q3,3,Severe (about 1-in-10),4
+83,Q3,1,Severe (about 1-in-10),1
+84,Q3,2,Severe (about 1-in-10),2
+85,Q3,3,Severe (about 1-in-10),4
+86,Q3,2,Severe (about 1-in-10),3
+87,Q3,3,Severe (about 1-in-10),3
+88,Q3,1,Severe (about 1-in-10),2
+89,Q3,1,Severe (about 1-in-10),1
+90,Q3,3,Severe (about 1-in-10),4
+91,Q3,4,Severe (about 1-in-10),4
+92,Q3,1,Severe (about 1-in-10),1
+93,Q3,1,Severe (about 1-in-10),2
+94,Q3,4,Severe (about 1-in-10),4
+95,Q3,1,Severe (about 1-in-10),2
+96,Q3,1,Severe (about 1-in-10),2
+97,Q3,4,Severe (about 1-in-10),4
+98,Q3,1,Severe (about 1-in-10),1
+99,Q3,1,Severe (about 1-in-10),1
+100,Q3,1,Severe (about 1-in-10),2
+101,Q3,1,Severe (about 1-in-10),1
+102,Q3,3,Severe (about 1-in-10),4
+103,Q3,2,Severe (about 1-in-10),2
+104,Q3,4,Severe (about 1-in-10),4
+105,Q3,1,Severe (about 1-in-10),3
+106,Q3,1,Severe (about 1-in-10),1
+107,Q3,2,Severe (about 1-in-10),2
+108,Q3,1,Severe (about 1-in-10),1
+109,Q3,3,Severe (about 1-in-10),3
+110,Q3,1,Severe (about 1-in-10),2
+111,Q3,1,Severe (about 1-in-10),2
+112,Q3,1,Severe (about 1-in-10),3
+113,Q3,1,Severe (about 1-in-10),4
+114,Q3,1,Severe (about 1-in-10),2
+115,Q3,1,Severe (about 1-in-10),1
+116,Q3,3,Severe (about 1-in-10),4
+117,Q3,1,Severe (about 1-in-10),2
+118,Q3,4,Severe (about 1-in-10),4
+119,Q3,1,Severe (about 1-in-10),1
+120,Q3,3,Severe (about 1-in-10),3
+121,Q3,1,Severe (about 1-in-10),2
+122,Q3,4,Severe (about 1-in-10),4
+123,Q3,3,Severe (about 1-in-10),3
+124,Q3,1,Severe (about 1-in-10),1
+125,Q3,4,Severe (about 1-in-10),4
+126,Q3,1,Severe (about 1-in-10),3
+127,Q3,4,Severe (about 1-in-10),4
+128,Q3,1,Severe (about 1-in-10),4
+129,Q3,1,Severe (about 1-in-10),4
+130,Q3,1,Severe (about 1-in-10),2
+131,Q3,2,Severe (about 1-in-10),2
+132,Q3,4,Severe (about 1-in-10),4
+133,Q3,2,Severe (about 1-in-10),2
+134,Q3,1,Severe (about 1-in-10),1
+135,Q3,3,Severe (about 1-in-10),3
+136,Q3,4,Severe (about 1-in-10),4
+137,Q3,1,Severe (about 1-in-10),1
+138,Q3,4,Severe (about 1-in-10),4
+139,Q3,2,Severe (about 1-in-10),3
+140,Q3,1,Severe (about 1-in-10),1
+141,Q3,1,Severe (about 1-in-10),2
+142,Q3,2,Severe (about 1-in-10),3
+143,Q3,2,Severe (about 1-in-10),3
+144,Q3,4,Severe (about 1-in-10),4
+145,Q3,1,Severe (about 1-in-10),4
+146,Q3,1,Severe (about 1-in-10),1
+147,Q3,2,Severe (about 1-in-10),2
+148,Q3,1,Severe (about 1-in-10),2
+149,Q3,3,Severe (about 1-in-10),3
+150,Q3,2,Severe (about 1-in-10),2
+151,Q3,4,Severe (about 1-in-10),4
+152,Q3,1,Severe (about 1-in-10),2
+153,Q3,2,Severe (about 1-in-10),2
+154,Q3,4,Severe (about 1-in-10),4
+155,Q3,3,Severe (about 1-in-10),4
+156,Q3,2,Severe (about 1-in-10),2
+157,Q3,2,Severe (about 1-in-10),2
+158,Q3,1,Severe (about 1-in-10),1
+159,Q3,1,Severe (about 1-in-10),1
+160,Q3,3,Severe (about 1-in-10),4
+161,Q3,3,Severe (about 1-in-10),4
+162,Q3,1,Severe (about 1-in-10),2
+163,Q3,1,Severe (about 1-in-10),1
+164,Q3,1,Severe (about 1-in-10),3
+165,Q3,1,Severe (about 1-in-10),1
+166,Q3,2,Severe (about 1-in-10),3
+167,Q3,4,Severe (about 1-in-10),4
+168,Q3,2,Severe (about 1-in-10),2
+169,Q3,1,Severe (about 1-in-10),1
+170,Q3,3,Severe (about 1-in-10),4
+171,Q3,1,Severe (about 1-in-10),2
+172,Q3,2,Severe (about 1-in-10),2
+173,Q3,1,Severe (about 1-in-10),1
+174,Q3,1,Severe (about 1-in-10),1
+175,Q3,2,Severe (about 1-in-10),4
+176,Q3,3,Severe (about 1-in-10),4
+177,Q3,2,Severe (about 1-in-10),4
+178,Q3,1,Severe (about 1-in-10),1
+179,Q3,3,Severe (about 1-in-10),4
+180,Q3,2,Severe (about 1-in-10),3
+181,Q3,3,Severe (about 1-in-10),4
+182,Q3,1,Severe (about 1-in-10),1
+183,Q3,1,Severe (about 1-in-10),1
+184,Q3,4,Severe (about 1-in-10),4
+185,Q3,2,Severe (about 1-in-10),2
+186,Q3,2,Severe (about 1-in-10),2
+187,Q3,2,Severe (about 1-in-10),2
+188,Q3,1,Severe (about 1-in-10),4
+189,Q3,4,Severe (about 1-in-10),4
+190,Q3,1,Severe (about 1-in-10),2
+191,Q3,2,Severe (about 1-in-10),2
+192,Q3,1,Severe (about 1-in-10),2
+193,Q3,2,Severe (about 1-in-10),2
+194,Q3,2,Severe (about 1-in-10),4
+195,Q3,1,Severe (about 1-in-10),3
+196,Q3,4,Severe (about 1-in-10),4
+197,Q3,1,Severe (about 1-in-10),2
+198,Q3,1,Severe (about 1-in-10),3
+199,Q3,1,Severe (about 1-in-10),1
+200,Q3,3,Severe (about 1-in-10),3
+1,Q4,1,Severe (about 1-in-10),1
+2,Q4,3,Severe (about 1-in-10),3
+3,Q4,3,Severe (about 1-in-10),3
+4,Q4,1,Severe (about 1-in-10),1
+5,Q4,4,Severe (about 1-in-10),4
+6,Q4,2,Severe (about 1-in-10),2
+7,Q4,4,Severe (about 1-in-10),4
+8,Q4,4,Severe (about 1-in-10),4
+9,Q4,4,Severe (about 1-in-10),4
+10,Q4,2,Severe (about 1-in-10),2
+11,Q4,2,Severe (about 1-in-10),2
+12,Q4,1,Severe (about 1-in-10),1
+13,Q4,4,Severe (about 1-in-10),3
+14,Q4,3,Severe (about 1-in-10),3
+15,Q4,4,Severe (about 1-in-10),4
+16,Q4,4,Severe (about 1-in-10),4
+17,Q4,4,Severe (about 1-in-10),4
+18,Q4,4,Severe (about 1-in-10),4
+19,Q4,4,Severe (about 1-in-10),4
+20,Q4,2,Severe (about 1-in-10),2
+21,Q4,2,Severe (about 1-in-10),2
+22,Q4,2,Severe (about 1-in-10),3
+23,Q4,2,Severe (about 1-in-10),2
+24,Q4,2,Severe (about 1-in-10),2
+25,Q4,4,Severe (about 1-in-10),4
+26,Q4,4,Severe (about 1-in-10),4
+27,Q4,4,Severe (about 1-in-10),4
+28,Q4,1,Severe (about 1-in-10),1
+29,Q4,3,Severe (about 1-in-10),4
+30,Q4,4,Severe (about 1-in-10),4
+31,Q4,4,Severe (about 1-in-10),4
+32,Q4,4,Severe (about 1-in-10),4
+33,Q4,1,Severe (about 1-in-10),1
+34,Q4,1,Severe (about 1-in-10),1
+35,Q4,3,Severe (about 1-in-10),4
+36,Q4,4,Severe (about 1-in-10),4
+37,Q4,4,Severe (about 1-in-10),4
+38,Q4,1,Severe (about 1-in-10),1
+39,Q4,1,Severe (about 1-in-10),1
+40,Q4,3,Severe (about 1-in-10),4
+41,Q4,4,Severe (about 1-in-10),4
+42,Q4,1,Severe (about 1-in-10),1
+43,Q4,1,Severe (about 1-in-10),1
+44,Q4,2,Severe (about 1-in-10),2
+45,Q4,4,Severe (about 1-in-10),4
+46,Q4,3,Severe (about 1-in-10),3
+47,Q4,2,Severe (about 1-in-10),2
+48,Q4,2,Severe (about 1-in-10),3
+49,Q4,3,Severe (about 1-in-10),3
+50,Q4,3,Severe (about 1-in-10),3
+51,Q4,4,Severe (about 1-in-10),4
+52,Q4,3,Severe (about 1-in-10),2
+53,Q4,1,Severe (about 1-in-10),2
+54,Q4,3,Severe (about 1-in-10),3
+55,Q4,1,Severe (about 1-in-10),2
+56,Q4,2,Severe (about 1-in-10),2
+57,Q4,4,Severe (about 1-in-10),4
+58,Q4,4,Severe (about 1-in-10),4
+59,Q4,2,Severe (about 1-in-10),3
+60,Q4,4,Severe (about 1-in-10),4
+61,Q4,3,Severe (about 1-in-10),4
+62,Q4,1,Severe (about 1-in-10),2
+63,Q4,4,Severe (about 1-in-10),4
+64,Q4,3,Severe (about 1-in-10),3
+65,Q4,3,Severe (about 1-in-10),3
+66,Q4,2,Severe (about 1-in-10),2
+67,Q4,4,Severe (about 1-in-10),4
+68,Q4,3,Severe (about 1-in-10),4
+69,Q4,4,Severe (about 1-in-10),4
+70,Q4,4,Severe (about 1-in-10),4
+71,Q4,4,Severe (about 1-in-10),4
+72,Q4,4,Severe (about 1-in-10),4
+73,Q4,3,Severe (about 1-in-10),4
+74,Q4,4,Severe (about 1-in-10),3
+75,Q4,1,Severe (about 1-in-10),1
+76,Q4,1,Severe (about 1-in-10),1
+77,Q4,2,Severe (about 1-in-10),2
+78,Q4,2,Severe (about 1-in-10),2
+79,Q4,4,Severe (about 1-in-10),4
+80,Q4,3,Severe (about 1-in-10),3
+81,Q4,2,Severe (about 1-in-10),3
+82,Q4,4,Severe (about 1-in-10),4
+83,Q4,2,Severe (about 1-in-10),2
+84,Q4,3,Severe (about 1-in-10),3
+85,Q4,4,Severe (about 1-in-10),4
+86,Q4,4,Severe (about 1-in-10),4
+87,Q4,1,Severe (about 1-in-10),1
+88,Q4,2,Severe (about 1-in-10),3
+89,Q4,2,Severe (about 1-in-10),2
+90,Q4,4,Severe (about 1-in-10),4
+91,Q4,4,Severe (about 1-in-10),4
+92,Q4,2,Severe (about 1-in-10),2
+93,Q4,4,Severe (about 1-in-10),4
+94,Q4,4,Severe (about 1-in-10),4
+95,Q4,4,Severe (about 1-in-10),4
+96,Q4,1,Severe (about 1-in-10),3
+97,Q4,3,Severe (about 1-in-10),3
+98,Q4,2,Severe (about 1-in-10),2
+99,Q4,2,Severe (about 1-in-10),2
+100,Q4,3,Severe (about 1-in-10),3
+101,Q4,2,Severe (about 1-in-10),2
+102,Q4,2,Severe (about 1-in-10),4
+103,Q4,4,Severe (about 1-in-10),4
+104,Q4,4,Severe (about 1-in-10),4
+105,Q4,4,Severe (about 1-in-10),4
+106,Q4,1,Severe (about 1-in-10),1
+107,Q4,2,Severe (about 1-in-10),2
+108,Q4,2,Severe (about 1-in-10),2
+109,Q4,2,Severe (about 1-in-10),3
+110,Q4,3,Severe (about 1-in-10),3
+111,Q4,2,Severe (about 1-in-10),3
+112,Q4,4,Severe (about 1-in-10),4
+113,Q4,4,Severe (about 1-in-10),4
+114,Q4,1,Severe (about 1-in-10),2
+115,Q4,1,Severe (about 1-in-10),1
+116,Q4,3,Severe (about 1-in-10),4
+117,Q4,3,Severe (about 1-in-10),3
+118,Q4,3,Severe (about 1-in-10),4
+119,Q4,1,Severe (about 1-in-10),1
+120,Q4,4,Severe (about 1-in-10),4
+121,Q4,3,Severe (about 1-in-10),3
+122,Q4,4,Severe (about 1-in-10),4
+123,Q4,1,Severe (about 1-in-10),2
+124,Q4,1,Severe (about 1-in-10),1
+125,Q4,4,Severe (about 1-in-10),4
+126,Q4,4,Severe (about 1-in-10),4
+127,Q4,2,Severe (about 1-in-10),4
+128,Q4,4,Severe (about 1-in-10),4
+129,Q4,3,Severe (about 1-in-10),4
+130,Q4,2,Severe (about 1-in-10),2
+131,Q4,2,Severe (about 1-in-10),2
+132,Q4,4,Severe (about 1-in-10),4
+133,Q4,2,Severe (about 1-in-10),2
+134,Q4,2,Severe (about 1-in-10),1
+135,Q4,4,Severe (about 1-in-10),4
+136,Q4,4,Severe (about 1-in-10),4
+137,Q4,1,Severe (about 1-in-10),1
+138,Q4,4,Severe (about 1-in-10),4
+139,Q4,4,Severe (about 1-in-10),4
+140,Q4,1,Severe (about 1-in-10),1
+141,Q4,4,Severe (about 1-in-10),4
+142,Q4,3,Severe (about 1-in-10),4
+143,Q4,3,Severe (about 1-in-10),3
+144,Q4,4,Severe (about 1-in-10),4
+145,Q4,4,Severe (about 1-in-10),4
+146,Q4,2,Severe (about 1-in-10),2
+147,Q4,3,Severe (about 1-in-10),3
+148,Q4,3,Severe (about 1-in-10),3
+149,Q4,2,Severe (about 1-in-10),3
+150,Q4,2,Severe (about 1-in-10),3
+151,Q4,4,Severe (about 1-in-10),4
+152,Q4,4,Severe (about 1-in-10),4
+153,Q4,1,Severe (about 1-in-10),2
+154,Q4,1,Severe (about 1-in-10),1
+155,Q4,2,Severe (about 1-in-10),4
+156,Q4,4,Severe (about 1-in-10),4
+157,Q4,1,Severe (about 1-in-10),1
+158,Q4,1,Severe (about 1-in-10),1
+159,Q4,2,Severe (about 1-in-10),2
+160,Q4,4,Severe (about 1-in-10),4
+161,Q4,3,Severe (about 1-in-10),4
+162,Q4,2,Severe (about 1-in-10),3
+163,Q4,3,Severe (about 1-in-10),3
+164,Q4,3,Severe (about 1-in-10),4
+165,Q4,4,Severe (about 1-in-10),4
+166,Q4,4,Severe (about 1-in-10),4
+167,Q4,4,Severe (about 1-in-10),4
+168,Q4,3,Severe (about 1-in-10),3
+169,Q4,2,Severe (about 1-in-10),2
+170,Q4,4,Severe (about 1-in-10),4
+171,Q4,2,Severe (about 1-in-10),3
+172,Q4,1,Severe (about 1-in-10),2
+173,Q4,2,Severe (about 1-in-10),2
+174,Q4,2,Severe (about 1-in-10),2
+175,Q4,4,Severe (about 1-in-10),4
+176,Q4,3,Severe (about 1-in-10),4
+177,Q4,4,Severe (about 1-in-10),4
+178,Q4,3,Severe (about 1-in-10),3
+179,Q4,4,Severe (about 1-in-10),4
+180,Q4,4,Severe (about 1-in-10),4
+181,Q4,4,Severe (about 1-in-10),4
+182,Q4,1,Severe (about 1-in-10),1
+183,Q4,1,Severe (about 1-in-10),1
+184,Q4,3,Severe (about 1-in-10),4
+185,Q4,3,Severe (about 1-in-10),3
+186,Q4,1,Severe (about 1-in-10),3
+187,Q4,1,Severe (about 1-in-10),1
+188,Q4,4,Severe (about 1-in-10),4
+189,Q4,4,Severe (about 1-in-10),4
+190,Q4,4,Severe (about 1-in-10),4
+191,Q4,3,Severe (about 1-in-10),3
+192,Q4,1,Severe (about 1-in-10),3
+193,Q4,2,Severe (about 1-in-10),2
+194,Q4,4,Severe (about 1-in-10),4
+195,Q4,3,Severe (about 1-in-10),4
+196,Q4,4,Severe (about 1-in-10),4
+197,Q4,4,Severe (about 1-in-10),4
+198,Q4,4,Severe (about 1-in-10),4
+199,Q4,3,Severe (about 1-in-10),3
+200,Q4,3,Severe (about 1-in-10),4
+1,Q5,1,Severe (about 1-in-10),1
+2,Q5,2,Severe (about 1-in-10),2
+3,Q5,3,Severe (about 1-in-10),3
+4,Q5,2,Severe (about 1-in-10),2
+5,Q5,3,Severe (about 1-in-10),4
+6,Q5,3,Severe (about 1-in-10),3
+7,Q5,4,Severe (about 1-in-10),4
+8,Q5,1,Severe (about 1-in-10),2
+9,Q5,3,Severe (about 1-in-10),4
+10,Q5,1,Severe (about 1-in-10),2
+11,Q5,3,Severe (about 1-in-10),3
+12,Q5,1,Severe (about 1-in-10),1
+13,Q5,1,Severe (about 1-in-10),1
+14,Q5,4,Severe (about 1-in-10),4
+15,Q5,4,Severe (about 1-in-10),4
+16,Q5,1,Severe (about 1-in-10),1
+17,Q5,4,Severe (about 1-in-10),4
+18,Q5,4,Severe (about 1-in-10),4
+19,Q5,1,Severe (about 1-in-10),2
+20,Q5,3,Severe (about 1-in-10),3
+21,Q5,4,Severe (about 1-in-10),4
+22,Q5,4,Severe (about 1-in-10),4
+23,Q5,3,Severe (about 1-in-10),3
+24,Q5,2,Severe (about 1-in-10),2
+25,Q5,2,Severe (about 1-in-10),3
+26,Q5,3,Severe (about 1-in-10),4
+27,Q5,4,Severe (about 1-in-10),4
+28,Q5,1,Severe (about 1-in-10),1
+29,Q5,4,Severe (about 1-in-10),4
+30,Q5,4,Severe (about 1-in-10),4
+31,Q5,3,Severe (about 1-in-10),4
+32,Q5,4,Severe (about 1-in-10),4
+33,Q5,1,Severe (about 1-in-10),1
+34,Q5,1,Severe (about 1-in-10),1
+35,Q5,4,Severe (about 1-in-10),4
+36,Q5,4,Severe (about 1-in-10),4
+37,Q5,1,Severe (about 1-in-10),2
+38,Q5,4,Severe (about 1-in-10),4
+39,Q5,4,Severe (about 1-in-10),4
+40,Q5,4,Severe (about 1-in-10),4
+41,Q5,3,Severe (about 1-in-10),4
+42,Q5,3,Severe (about 1-in-10),2
+43,Q5,1,Severe (about 1-in-10),2
+44,Q5,1,Severe (about 1-in-10),1
+45,Q5,3,Severe (about 1-in-10),3
+46,Q5,4,Severe (about 1-in-10),4
+47,Q5,3,Severe (about 1-in-10),3
+48,Q5,4,Severe (about 1-in-10),4
+49,Q5,4,Severe (about 1-in-10),4
+50,Q5,3,Severe (about 1-in-10),3
+51,Q5,4,Severe (about 1-in-10),4
+52,Q5,1,Severe (about 1-in-10),1
+53,Q5,2,Severe (about 1-in-10),2
+54,Q5,3,Severe (about 1-in-10),4
+55,Q5,4,Severe (about 1-in-10),4
+56,Q5,1,Severe (about 1-in-10),1
+57,Q5,4,Severe (about 1-in-10),4
+58,Q5,3,Severe (about 1-in-10),3
+59,Q5,1,Severe (about 1-in-10),3
+60,Q5,4,Severe (about 1-in-10),4
+61,Q5,4,Severe (about 1-in-10),4
+62,Q5,3,Severe (about 1-in-10),3
+63,Q5,4,Severe (about 1-in-10),4
+64,Q5,4,Severe (about 1-in-10),4
+65,Q5,2,Severe (about 1-in-10),2
+66,Q5,1,Severe (about 1-in-10),2
+67,Q5,3,Severe (about 1-in-10),4
+68,Q5,4,Severe (about 1-in-10),4
+69,Q5,3,Severe (about 1-in-10),4
+70,Q5,2,Severe (about 1-in-10),3
+71,Q5,4,Severe (about 1-in-10),4
+72,Q5,4,Severe (about 1-in-10),4
+73,Q5,3,Severe (about 1-in-10),4
+74,Q5,1,Severe (about 1-in-10),1
+75,Q5,4,Severe (about 1-in-10),4
+76,Q5,3,Severe (about 1-in-10),3
+77,Q5,1,Severe (about 1-in-10),1
+78,Q5,4,Severe (about 1-in-10),4
+79,Q5,1,Severe (about 1-in-10),3
+80,Q5,3,Severe (about 1-in-10),3
+81,Q5,2,Severe (about 1-in-10),3
+82,Q5,4,Severe (about 1-in-10),4
+83,Q5,4,Severe (about 1-in-10),4
+84,Q5,3,Severe (about 1-in-10),4
+85,Q5,4,Severe (about 1-in-10),4
+86,Q5,4,Severe (about 1-in-10),4
+87,Q5,3,Severe (about 1-in-10),3
+88,Q5,4,Severe (about 1-in-10),4
+89,Q5,4,Severe (about 1-in-10),3
+90,Q5,4,Severe (about 1-in-10),4
+91,Q5,4,Severe (about 1-in-10),4
+92,Q5,3,Severe (about 1-in-10),3
+93,Q5,3,Severe (about 1-in-10),4
+94,Q5,2,Severe (about 1-in-10),3
+95,Q5,4,Severe (about 1-in-10),4
+96,Q5,3,Severe (about 1-in-10),4
+97,Q5,2,Severe (about 1-in-10),3
+98,Q5,3,Severe (about 1-in-10),3
+99,Q5,3,Severe (about 1-in-10),3
+100,Q5,4,Severe (about 1-in-10),4
+101,Q5,1,Severe (about 1-in-10),2
+102,Q5,4,Severe (about 1-in-10),4
+103,Q5,4,Severe (about 1-in-10),4
+104,Q5,4,Severe (about 1-in-10),4
+105,Q5,4,Severe (about 1-in-10),4
+106,Q5,4,Severe (about 1-in-10),4
+107,Q5,1,Severe (about 1-in-10),1
+108,Q5,1,Severe (about 1-in-10),2
+109,Q5,3,Severe (about 1-in-10),4
+110,Q5,4,Severe (about 1-in-10),4
+111,Q5,4,Severe (about 1-in-10),4
+112,Q5,4,Severe (about 1-in-10),4
+113,Q5,2,Severe (about 1-in-10),4
+114,Q5,3,Severe (about 1-in-10),4
+115,Q5,4,Severe (about 1-in-10),4
+116,Q5,4,Severe (about 1-in-10),4
+117,Q5,3,Severe (about 1-in-10),4
+118,Q5,4,Severe (about 1-in-10),4
+119,Q5,1,Severe (about 1-in-10),1
+120,Q5,2,Severe (about 1-in-10),3
+121,Q5,4,Severe (about 1-in-10),4
+122,Q5,4,Severe (about 1-in-10),4
+123,Q5,3,Severe (about 1-in-10),3
+124,Q5,4,Severe (about 1-in-10),4
+125,Q5,4,Severe (about 1-in-10),4
+126,Q5,4,Severe (about 1-in-10),4
+127,Q5,3,Severe (about 1-in-10),4
+128,Q5,4,Severe (about 1-in-10),4
+129,Q5,3,Severe (about 1-in-10),4
+130,Q5,3,Severe (about 1-in-10),4
+131,Q5,4,Severe (about 1-in-10),4
+132,Q5,3,Severe (about 1-in-10),4
+133,Q5,3,Severe (about 1-in-10),3
+134,Q5,3,Severe (about 1-in-10),3
+135,Q5,1,Severe (about 1-in-10),4
+136,Q5,4,Severe (about 1-in-10),4
+137,Q5,2,Severe (about 1-in-10),2
+138,Q5,4,Severe (about 1-in-10),4
+139,Q5,4,Severe (about 1-in-10),4
+140,Q5,1,Severe (about 1-in-10),2
+141,Q5,4,Severe (about 1-in-10),4
+142,Q5,2,Severe (about 1-in-10),4
+143,Q5,4,Severe (about 1-in-10),4
+144,Q5,4,Severe (about 1-in-10),4
+145,Q5,4,Severe (about 1-in-10),4
+146,Q5,3,Severe (about 1-in-10),3
+147,Q5,4,Severe (about 1-in-10),4
+148,Q5,4,Severe (about 1-in-10),4
+149,Q5,3,Severe (about 1-in-10),4
+150,Q5,4,Severe (about 1-in-10),4
+151,Q5,4,Severe (about 1-in-10),4
+152,Q5,3,Severe (about 1-in-10),4
+153,Q5,4,Severe (about 1-in-10),4
+154,Q5,2,Severe (about 1-in-10),2
+155,Q5,4,Severe (about 1-in-10),4
+156,Q5,2,Severe (about 1-in-10),2
+157,Q5,3,Severe (about 1-in-10),3
+158,Q5,1,Severe (about 1-in-10),1
+159,Q5,3,Severe (about 1-in-10),3
+160,Q5,3,Severe (about 1-in-10),4
+161,Q5,4,Severe (about 1-in-10),4
+162,Q5,4,Severe (about 1-in-10),4
+163,Q5,4,Severe (about 1-in-10),4
+164,Q5,4,Severe (about 1-in-10),4
+165,Q5,4,Severe (about 1-in-10),4
+166,Q5,4,Severe (about 1-in-10),4
+167,Q5,4,Severe (about 1-in-10),4
+168,Q5,4,Severe (about 1-in-10),4
+169,Q5,4,Severe (about 1-in-10),4
+170,Q5,4,Severe (about 1-in-10),4
+171,Q5,3,Severe (about 1-in-10),4
+172,Q5,4,Severe (about 1-in-10),4
+173,Q5,3,Severe (about 1-in-10),3
+174,Q5,4,Severe (about 1-in-10),4
+175,Q5,4,Severe (about 1-in-10),4
+176,Q5,4,Severe (about 1-in-10),4
+177,Q5,4,Severe (about 1-in-10),4
+178,Q5,3,Severe (about 1-in-10),3
+179,Q5,4,Severe (about 1-in-10),4
+180,Q5,3,Severe (about 1-in-10),4
+181,Q5,4,Severe (about 1-in-10),4
+182,Q5,3,Severe (about 1-in-10),3
+183,Q5,2,Severe (about 1-in-10),2
+184,Q5,4,Severe (about 1-in-10),4
+185,Q5,4,Severe (about 1-in-10),4
+186,Q5,4,Severe (about 1-in-10),4
+187,Q5,3,Severe (about 1-in-10),3
+188,Q5,4,Severe (about 1-in-10),4
+189,Q5,4,Severe (about 1-in-10),4
+190,Q5,3,Severe (about 1-in-10),4
+191,Q5,3,Severe (about 1-in-10),3
+192,Q5,4,Severe (about 1-in-10),4
+193,Q5,3,Severe (about 1-in-10),3
+194,Q5,4,Severe (about 1-in-10),4
+195,Q5,3,Severe (about 1-in-10),4
+196,Q5,4,Severe (about 1-in-10),4
+197,Q5,4,Severe (about 1-in-10),4
+198,Q5,3,Severe (about 1-in-10),4
+199,Q5,4,Severe (about 1-in-10),4
+200,Q5,1,Severe (about 1-in-10),3
+1,Q6,2,Severe (about 1-in-10),1
+2,Q6,3,Severe (about 1-in-10),3
+3,Q6,3,Severe (about 1-in-10),3
+4,Q6,1,Severe (about 1-in-10),1
+5,Q6,3,Severe (about 1-in-10),3
+6,Q6,1,Severe (about 1-in-10),2
+7,Q6,2,Severe (about 1-in-10),3
+8,Q6,3,Severe (about 1-in-10),3
+9,Q6,3,Severe (about 1-in-10),3
+10,Q6,3,Severe (about 1-in-10),2
+11,Q6,1,Severe (about 1-in-10),2
+12,Q6,1,Severe (about 1-in-10),1
+13,Q6,1,Severe (about 1-in-10),1
+14,Q6,3,Severe (about 1-in-10),3
+15,Q6,3,Severe (about 1-in-10),3
+16,Q6,1,Severe (about 1-in-10),1
+17,Q6,3,Severe (about 1-in-10),3
+18,Q6,3,Severe (about 1-in-10),3
+19,Q6,1,Severe (about 1-in-10),1
+20,Q6,1,Severe (about 1-in-10),1
+21,Q6,1,Severe (about 1-in-10),2
+22,Q6,3,Severe (about 1-in-10),3
+23,Q6,1,Severe (about 1-in-10),1
+24,Q6,1,Severe (about 1-in-10),1
+25,Q6,3,Severe (about 1-in-10),3
+26,Q6,3,Severe (about 1-in-10),3
+27,Q6,2,Severe (about 1-in-10),3
+28,Q6,1,Severe (about 1-in-10),1
+29,Q6,3,Severe (about 1-in-10),3
+30,Q6,3,Severe (about 1-in-10),3
+31,Q6,3,Severe (about 1-in-10),3
+32,Q6,3,Severe (about 1-in-10),3
+33,Q6,2,Severe (about 1-in-10),2
+34,Q6,1,Severe (about 1-in-10),1
+35,Q6,3,Severe (about 1-in-10),3
+36,Q6,2,Severe (about 1-in-10),3
+37,Q6,3,Severe (about 1-in-10),3
+38,Q6,2,Severe (about 1-in-10),2
+39,Q6,1,Severe (about 1-in-10),1
+40,Q6,2,Severe (about 1-in-10),3
+41,Q6,1,Severe (about 1-in-10),3
+42,Q6,1,Severe (about 1-in-10),1
+43,Q6,3,Severe (about 1-in-10),3
+44,Q6,2,Severe (about 1-in-10),2
+45,Q6,2,Severe (about 1-in-10),2
+46,Q6,3,Severe (about 1-in-10),3
+47,Q6,3,Severe (about 1-in-10),3
+48,Q6,3,Severe (about 1-in-10),3
+49,Q6,3,Severe (about 1-in-10),3
+50,Q6,3,Severe (about 1-in-10),3
+51,Q6,1,Severe (about 1-in-10),2
+52,Q6,1,Severe (about 1-in-10),1
+53,Q6,3,Severe (about 1-in-10),3
+54,Q6,3,Severe (about 1-in-10),3
+55,Q6,2,Severe (about 1-in-10),2
+56,Q6,1,Severe (about 1-in-10),1
+57,Q6,1,Severe (about 1-in-10),2
+58,Q6,2,Severe (about 1-in-10),2
+59,Q6,3,Severe (about 1-in-10),3
+60,Q6,2,Severe (about 1-in-10),2
+61,Q6,3,Severe (about 1-in-10),3
+62,Q6,3,Severe (about 1-in-10),3
+63,Q6,2,Severe (about 1-in-10),3
+64,Q6,3,Severe (about 1-in-10),3
+65,Q6,3,Severe (about 1-in-10),3
+66,Q6,2,Severe (about 1-in-10),2
+67,Q6,3,Severe (about 1-in-10),3
+68,Q6,2,Severe (about 1-in-10),3
+69,Q6,3,Severe (about 1-in-10),3
+70,Q6,3,Severe (about 1-in-10),3
+71,Q6,1,Severe (about 1-in-10),3
+72,Q6,3,Severe (about 1-in-10),3
+73,Q6,2,Severe (about 1-in-10),3
+74,Q6,1,Severe (about 1-in-10),1
+75,Q6,3,Severe (about 1-in-10),3
+76,Q6,2,Severe (about 1-in-10),2
+77,Q6,1,Severe (about 1-in-10),1
+78,Q6,3,Severe (about 1-in-10),3
+79,Q6,3,Severe (about 1-in-10),3
+80,Q6,3,Severe (about 1-in-10),3
+81,Q6,3,Severe (about 1-in-10),3
+82,Q6,3,Severe (about 1-in-10),3
+83,Q6,2,Severe (about 1-in-10),2
+84,Q6,2,Severe (about 1-in-10),3
+85,Q6,3,Severe (about 1-in-10),3
+86,Q6,3,Severe (about 1-in-10),3
+87,Q6,1,Severe (about 1-in-10),1
+88,Q6,2,Severe (about 1-in-10),3
+89,Q6,1,Severe (about 1-in-10),1
+90,Q6,2,Severe (about 1-in-10),3
+91,Q6,3,Severe (about 1-in-10),3
+92,Q6,3,Severe (about 1-in-10),3
+93,Q6,2,Severe (about 1-in-10),3
+94,Q6,3,Severe (about 1-in-10),3
+95,Q6,3,Severe (about 1-in-10),3
+96,Q6,3,Severe (about 1-in-10),3
+97,Q6,3,Severe (about 1-in-10),3
+98,Q6,3,Severe (about 1-in-10),3
+99,Q6,2,Severe (about 1-in-10),2
+100,Q6,2,Severe (about 1-in-10),3
+101,Q6,3,Severe (about 1-in-10),3
+102,Q6,3,Severe (about 1-in-10),3
+103,Q6,3,Severe (about 1-in-10),3
+104,Q6,3,Severe (about 1-in-10),3
+105,Q6,3,Severe (about 1-in-10),3
+106,Q6,2,Severe (about 1-in-10),2
+107,Q6,1,Severe (about 1-in-10),1
+108,Q6,2,Severe (about 1-in-10),2
+109,Q6,3,Severe (about 1-in-10),3
+110,Q6,2,Severe (about 1-in-10),3
+111,Q6,1,Severe (about 1-in-10),3
+112,Q6,3,Severe (about 1-in-10),3
+113,Q6,3,Severe (about 1-in-10),3
+114,Q6,3,Severe (about 1-in-10),3
+115,Q6,1,Severe (about 1-in-10),2
+116,Q6,3,Severe (about 1-in-10),3
+117,Q6,3,Severe (about 1-in-10),3
+118,Q6,3,Severe (about 1-in-10),3
+119,Q6,3,Severe (about 1-in-10),2
+120,Q6,2,Severe (about 1-in-10),3
+121,Q6,3,Severe (about 1-in-10),3
+122,Q6,3,Severe (about 1-in-10),3
+123,Q6,3,Severe (about 1-in-10),3
+124,Q6,3,Severe (about 1-in-10),3
+125,Q6,3,Severe (about 1-in-10),3
+126,Q6,3,Severe (about 1-in-10),3
+127,Q6,3,Severe (about 1-in-10),3
+128,Q6,3,Severe (about 1-in-10),3
+129,Q6,3,Severe (about 1-in-10),3
+130,Q6,3,Severe (about 1-in-10),3
+131,Q6,1,Severe (about 1-in-10),3
+132,Q6,3,Severe (about 1-in-10),3
+133,Q6,1,Severe (about 1-in-10),1
+134,Q6,1,Severe (about 1-in-10),1
+135,Q6,3,Severe (about 1-in-10),3
+136,Q6,3,Severe (about 1-in-10),3
+137,Q6,3,Severe (about 1-in-10),3
+138,Q6,3,Severe (about 1-in-10),3
+139,Q6,3,Severe (about 1-in-10),3
+140,Q6,3,Severe (about 1-in-10),3
+141,Q6,3,Severe (about 1-in-10),3
+142,Q6,3,Severe (about 1-in-10),3
+143,Q6,2,Severe (about 1-in-10),3
+144,Q6,3,Severe (about 1-in-10),3
+145,Q6,3,Severe (about 1-in-10),3
+146,Q6,2,Severe (about 1-in-10),2
+147,Q6,2,Severe (about 1-in-10),2
+148,Q6,2,Severe (about 1-in-10),3
+149,Q6,2,Severe (about 1-in-10),3
+150,Q6,3,Severe (about 1-in-10),3
+151,Q6,3,Severe (about 1-in-10),3
+152,Q6,3,Severe (about 1-in-10),3
+153,Q6,3,Severe (about 1-in-10),3
+154,Q6,2,Severe (about 1-in-10),2
+155,Q6,3,Severe (about 1-in-10),3
+156,Q6,2,Severe (about 1-in-10),2
+157,Q6,1,Severe (about 1-in-10),2
+158,Q6,2,Severe (about 1-in-10),2
+159,Q6,1,Severe (about 1-in-10),2
+160,Q6,3,Severe (about 1-in-10),3
+161,Q6,3,Severe (about 1-in-10),3
+162,Q6,3,Severe (about 1-in-10),3
+163,Q6,2,Severe (about 1-in-10),2
+164,Q6,3,Severe (about 1-in-10),3
+165,Q6,3,Severe (about 1-in-10),3
+166,Q6,3,Severe (about 1-in-10),3
+167,Q6,3,Severe (about 1-in-10),3
+168,Q6,2,Severe (about 1-in-10),2
+169,Q6,3,Severe (about 1-in-10),3
+170,Q6,3,Severe (about 1-in-10),3
+171,Q6,3,Severe (about 1-in-10),3
+172,Q6,2,Severe (about 1-in-10),3
+173,Q6,1,Severe (about 1-in-10),1
+174,Q6,2,Severe (about 1-in-10),2
+175,Q6,3,Severe (about 1-in-10),3
+176,Q6,3,Severe (about 1-in-10),3
+177,Q6,3,Severe (about 1-in-10),3
+178,Q6,3,Severe (about 1-in-10),3
+179,Q6,3,Severe (about 1-in-10),3
+180,Q6,3,Severe (about 1-in-10),3
+181,Q6,3,Severe (about 1-in-10),3
+182,Q6,3,Severe (about 1-in-10),3
+183,Q6,3,Severe (about 1-in-10),3
+184,Q6,3,Severe (about 1-in-10),3
+185,Q6,3,Severe (about 1-in-10),3
+186,Q6,3,Severe (about 1-in-10),3
+187,Q6,2,Severe (about 1-in-10),2
+188,Q6,3,Severe (about 1-in-10),3
+189,Q6,3,Severe (about 1-in-10),3
+190,Q6,3,Severe (about 1-in-10),3
+191,Q6,2,Severe (about 1-in-10),2
+192,Q6,3,Severe (about 1-in-10),3
+193,Q6,1,Severe (about 1-in-10),2
+194,Q6,3,Severe (about 1-in-10),3
+195,Q6,3,Severe (about 1-in-10),3
+196,Q6,2,Severe (about 1-in-10),3
+197,Q6,3,Severe (about 1-in-10),3
+198,Q6,3,Severe (about 1-in-10),3
+199,Q6,3,Severe (about 1-in-10),3
+200,Q6,3,Severe (about 1-in-10),3
+1,Q7,1,Severe (about 1-in-10),1
+2,Q7,1,Severe (about 1-in-10),1
+3,Q7,1,Severe (about 1-in-10),2
+4,Q7,1,Severe (about 1-in-10),1
+5,Q7,2,Severe (about 1-in-10),3
+6,Q7,1,Severe (about 1-in-10),1
+7,Q7,2,Severe (about 1-in-10),2
+8,Q7,2,Severe (about 1-in-10),2
+9,Q7,1,Severe (about 1-in-10),2
+10,Q7,1,Severe (about 1-in-10),1
+11,Q7,2,Severe (about 1-in-10),2
+12,Q7,1,Severe (about 1-in-10),1
+13,Q7,1,Severe (about 1-in-10),1
+14,Q7,2,Severe (about 1-in-10),3
+15,Q7,2,Severe (about 1-in-10),3
+16,Q7,1,Severe (about 1-in-10),1
+17,Q7,3,Severe (about 1-in-10),3
+18,Q7,1,Severe (about 1-in-10),2
+19,Q7,1,Severe (about 1-in-10),1
+20,Q7,2,Severe (about 1-in-10),2
+21,Q7,3,Severe (about 1-in-10),3
+22,Q7,2,Severe (about 1-in-10),3
+23,Q7,1,Severe (about 1-in-10),1
+24,Q7,2,Severe (about 1-in-10),2
+25,Q7,3,Severe (about 1-in-10),3
+26,Q7,3,Severe (about 1-in-10),3
+27,Q7,3,Severe (about 1-in-10),3
+28,Q7,2,Severe (about 1-in-10),2
+29,Q7,1,Severe (about 1-in-10),3
+30,Q7,3,Severe (about 1-in-10),3
+31,Q7,1,Severe (about 1-in-10),3
+32,Q7,2,Severe (about 1-in-10),3
+33,Q7,2,Severe (about 1-in-10),1
+34,Q7,1,Severe (about 1-in-10),1
+35,Q7,3,Severe (about 1-in-10),3
+36,Q7,1,Severe (about 1-in-10),3
+37,Q7,1,Severe (about 1-in-10),1
+38,Q7,1,Severe (about 1-in-10),1
+39,Q7,2,Severe (about 1-in-10),2
+40,Q7,2,Severe (about 1-in-10),3
+41,Q7,3,Severe (about 1-in-10),3
+42,Q7,1,Severe (about 1-in-10),1
+43,Q7,3,Severe (about 1-in-10),3
+44,Q7,2,Severe (about 1-in-10),2
+45,Q7,1,Severe (about 1-in-10),1
+46,Q7,1,Severe (about 1-in-10),2
+47,Q7,3,Severe (about 1-in-10),3
+48,Q7,3,Severe (about 1-in-10),3
+49,Q7,1,Severe (about 1-in-10),2
+50,Q7,2,Severe (about 1-in-10),2
+51,Q7,1,Severe (about 1-in-10),1
+52,Q7,3,Severe (about 1-in-10),2
+53,Q7,3,Severe (about 1-in-10),3
+54,Q7,2,Severe (about 1-in-10),3
+55,Q7,2,Severe (about 1-in-10),2
+56,Q7,3,Severe (about 1-in-10),3
+57,Q7,1,Severe (about 1-in-10),1
+58,Q7,2,Severe (about 1-in-10),2
+59,Q7,3,Severe (about 1-in-10),3
+60,Q7,1,Severe (about 1-in-10),2
+61,Q7,2,Severe (about 1-in-10),3
+62,Q7,2,Severe (about 1-in-10),2
+63,Q7,1,Severe (about 1-in-10),2
+64,Q7,1,Severe (about 1-in-10),2
+65,Q7,2,Severe (about 1-in-10),2
+66,Q7,2,Severe (about 1-in-10),2
+67,Q7,2,Severe (about 1-in-10),3
+68,Q7,3,Severe (about 1-in-10),3
+69,Q7,2,Severe (about 1-in-10),3
+70,Q7,2,Severe (about 1-in-10),3
+71,Q7,1,Severe (about 1-in-10),2
+72,Q7,1,Severe (about 1-in-10),3
+73,Q7,3,Severe (about 1-in-10),3
+74,Q7,1,Severe (about 1-in-10),1
+75,Q7,2,Severe (about 1-in-10),2
+76,Q7,1,Severe (about 1-in-10),1
+77,Q7,1,Severe (about 1-in-10),1
+78,Q7,2,Severe (about 1-in-10),2
+79,Q7,2,Severe (about 1-in-10),3
+80,Q7,2,Severe (about 1-in-10),2
+81,Q7,3,Severe (about 1-in-10),3
+82,Q7,3,Severe (about 1-in-10),3
+83,Q7,2,Severe (about 1-in-10),2
+84,Q7,2,Severe (about 1-in-10),2
+85,Q7,2,Severe (about 1-in-10),3
+86,Q7,2,Severe (about 1-in-10),3
+87,Q7,1,Severe (about 1-in-10),1
+88,Q7,2,Severe (about 1-in-10),2
+89,Q7,1,Severe (about 1-in-10),1
+90,Q7,3,Severe (about 1-in-10),3
+91,Q7,3,Severe (about 1-in-10),3
+92,Q7,1,Severe (about 1-in-10),1
+93,Q7,2,Severe (about 1-in-10),2
+94,Q7,2,Severe (about 1-in-10),3
+95,Q7,1,Severe (about 1-in-10),2
+96,Q7,3,Severe (about 1-in-10),3
+97,Q7,1,Severe (about 1-in-10),2
+98,Q7,2,Severe (about 1-in-10),2
+99,Q7,1,Severe (about 1-in-10),1
+100,Q7,3,Severe (about 1-in-10),3
+101,Q7,2,Severe (about 1-in-10),2
+102,Q7,3,Severe (about 1-in-10),3
+103,Q7,2,Severe (about 1-in-10),2
+104,Q7,2,Severe (about 1-in-10),3
+105,Q7,1,Severe (about 1-in-10),3
+106,Q7,1,Severe (about 1-in-10),1
+107,Q7,2,Severe (about 1-in-10),2
+108,Q7,1,Severe (about 1-in-10),1
+109,Q7,2,Severe (about 1-in-10),2
+110,Q7,2,Severe (about 1-in-10),3
+111,Q7,3,Severe (about 1-in-10),3
+112,Q7,2,Severe (about 1-in-10),3
+113,Q7,3,Severe (about 1-in-10),3
+114,Q7,2,Severe (about 1-in-10),2
+115,Q7,2,Severe (about 1-in-10),2
+116,Q7,3,Severe (about 1-in-10),3
+117,Q7,2,Severe (about 1-in-10),2
+118,Q7,3,Severe (about 1-in-10),3
+119,Q7,1,Severe (about 1-in-10),1
+120,Q7,2,Severe (about 1-in-10),2
+121,Q7,1,Severe (about 1-in-10),2
+122,Q7,3,Severe (about 1-in-10),3
+123,Q7,3,Severe (about 1-in-10),3
+124,Q7,1,Severe (about 1-in-10),1
+125,Q7,3,Severe (about 1-in-10),3
+126,Q7,3,Severe (about 1-in-10),3
+127,Q7,1,Severe (about 1-in-10),3
+128,Q7,2,Severe (about 1-in-10),3
+129,Q7,3,Severe (about 1-in-10),3
+130,Q7,1,Severe (about 1-in-10),2
+131,Q7,3,Severe (about 1-in-10),3
+132,Q7,2,Severe (about 1-in-10),3
+133,Q7,1,Severe (about 1-in-10),1
+134,Q7,1,Severe (about 1-in-10),1
+135,Q7,2,Severe (about 1-in-10),3
+136,Q7,2,Severe (about 1-in-10),3
+137,Q7,3,Severe (about 1-in-10),3
+138,Q7,2,Severe (about 1-in-10),3
+139,Q7,1,Severe (about 1-in-10),3
+140,Q7,1,Severe (about 1-in-10),1
+141,Q7,1,Severe (about 1-in-10),2
+142,Q7,3,Severe (about 1-in-10),3
+143,Q7,2,Severe (about 1-in-10),3
+144,Q7,3,Severe (about 1-in-10),3
+145,Q7,3,Severe (about 1-in-10),3
+146,Q7,1,Severe (about 1-in-10),1
+147,Q7,2,Severe (about 1-in-10),2
+148,Q7,2,Severe (about 1-in-10),3
+149,Q7,3,Severe (about 1-in-10),3
+150,Q7,2,Severe (about 1-in-10),2
+151,Q7,3,Severe (about 1-in-10),3
+152,Q7,2,Severe (about 1-in-10),2
+153,Q7,1,Severe (about 1-in-10),2
+154,Q7,1,Severe (about 1-in-10),1
+155,Q7,2,Severe (about 1-in-10),3
+156,Q7,1,Severe (about 1-in-10),1
+157,Q7,2,Severe (about 1-in-10),2
+158,Q7,2,Severe (about 1-in-10),2
+159,Q7,3,Severe (about 1-in-10),3
+160,Q7,2,Severe (about 1-in-10),3
+161,Q7,2,Severe (about 1-in-10),3
+162,Q7,2,Severe (about 1-in-10),2
+163,Q7,2,Severe (about 1-in-10),2
+164,Q7,2,Severe (about 1-in-10),3
+165,Q7,2,Severe (about 1-in-10),2
+166,Q7,3,Severe (about 1-in-10),3
+167,Q7,3,Severe (about 1-in-10),3
+168,Q7,1,Severe (about 1-in-10),2
+169,Q7,1,Severe (about 1-in-10),1
+170,Q7,3,Severe (about 1-in-10),3
+171,Q7,3,Severe (about 1-in-10),3
+172,Q7,2,Severe (about 1-in-10),2
+173,Q7,1,Severe (about 1-in-10),1
+174,Q7,2,Severe (about 1-in-10),2
+175,Q7,2,Severe (about 1-in-10),3
+176,Q7,2,Severe (about 1-in-10),3
+177,Q7,3,Severe (about 1-in-10),3
+178,Q7,1,Severe (about 1-in-10),1
+179,Q7,3,Severe (about 1-in-10),3
+180,Q7,3,Severe (about 1-in-10),3
+181,Q7,3,Severe (about 1-in-10),3
+182,Q7,1,Severe (about 1-in-10),1
+183,Q7,2,Severe (about 1-in-10),2
+184,Q7,2,Severe (about 1-in-10),3
+185,Q7,2,Severe (about 1-in-10),3
+186,Q7,3,Severe (about 1-in-10),3
+187,Q7,3,Severe (about 1-in-10),3
+188,Q7,3,Severe (about 1-in-10),3
+189,Q7,2,Severe (about 1-in-10),3
+190,Q7,2,Severe (about 1-in-10),3
+191,Q7,1,Severe (about 1-in-10),2
+192,Q7,1,Severe (about 1-in-10),2
+193,Q7,1,Severe (about 1-in-10),1
+194,Q7,1,Severe (about 1-in-10),3
+195,Q7,3,Severe (about 1-in-10),3
+196,Q7,2,Severe (about 1-in-10),3
+197,Q7,1,Severe (about 1-in-10),2
+198,Q7,3,Severe (about 1-in-10),3
+199,Q7,1,Severe (about 1-in-10),2
+200,Q7,3,Severe (about 1-in-10),3
+1,Q8,1,Severe (about 1-in-10),1
+2,Q8,2,Severe (about 1-in-10),2
+3,Q8,1,Severe (about 1-in-10),1
+4,Q8,1,Severe (about 1-in-10),1
+5,Q8,2,Severe (about 1-in-10),3
+6,Q8,3,Severe (about 1-in-10),3
+7,Q8,2,Severe (about 1-in-10),2
+8,Q8,1,Severe (about 1-in-10),1
+9,Q8,2,Severe (about 1-in-10),3
+10,Q8,1,Severe (about 1-in-10),1
+11,Q8,2,Severe (about 1-in-10),2
+12,Q8,1,Severe (about 1-in-10),1
+13,Q8,1,Severe (about 1-in-10),1
+14,Q8,3,Severe (about 1-in-10),3
+15,Q8,2,Severe (about 1-in-10),3
+16,Q8,2,Severe (about 1-in-10),2
+17,Q8,3,Severe (about 1-in-10),3
+18,Q8,1,Severe (about 1-in-10),2
+19,Q8,3,Severe (about 1-in-10),2
+20,Q8,1,Severe (about 1-in-10),1
+21,Q8,1,Severe (about 1-in-10),1
+22,Q8,3,Severe (about 1-in-10),3
+23,Q8,1,Severe (about 1-in-10),1
+24,Q8,1,Severe (about 1-in-10),1
+25,Q8,3,Severe (about 1-in-10),3
+26,Q8,1,Severe (about 1-in-10),2
+27,Q8,2,Severe (about 1-in-10),3
+28,Q8,1,Severe (about 1-in-10),1
+29,Q8,3,Severe (about 1-in-10),3
+30,Q8,2,Severe (about 1-in-10),3
+31,Q8,3,Severe (about 1-in-10),3
+32,Q8,1,Severe (about 1-in-10),3
+33,Q8,1,Severe (about 1-in-10),1
+34,Q8,1,Severe (about 1-in-10),1
+35,Q8,3,Severe (about 1-in-10),3
+36,Q8,3,Severe (about 1-in-10),3
+37,Q8,1,Severe (about 1-in-10),1
+38,Q8,1,Severe (about 1-in-10),1
+39,Q8,3,Severe (about 1-in-10),3
+40,Q8,3,Severe (about 1-in-10),3
+41,Q8,3,Severe (about 1-in-10),3
+42,Q8,1,Severe (about 1-in-10),1
+43,Q8,1,Severe (about 1-in-10),1
+44,Q8,1,Severe (about 1-in-10),1
+45,Q8,2,Severe (about 1-in-10),2
+46,Q8,3,Severe (about 1-in-10),3
+47,Q8,1,Severe (about 1-in-10),2
+48,Q8,2,Severe (about 1-in-10),2
+49,Q8,3,Severe (about 1-in-10),3
+50,Q8,2,Severe (about 1-in-10),2
+51,Q8,1,Severe (about 1-in-10),1
+52,Q8,1,Severe (about 1-in-10),1
+53,Q8,3,Severe (about 1-in-10),3
+54,Q8,3,Severe (about 1-in-10),3
+55,Q8,3,Severe (about 1-in-10),3
+56,Q8,1,Severe (about 1-in-10),1
+57,Q8,1,Severe (about 1-in-10),1
+58,Q8,1,Severe (about 1-in-10),1
+59,Q8,3,Severe (about 1-in-10),3
+60,Q8,1,Severe (about 1-in-10),2
+61,Q8,3,Severe (about 1-in-10),3
+62,Q8,2,Severe (about 1-in-10),2
+63,Q8,3,Severe (about 1-in-10),3
+64,Q8,1,Severe (about 1-in-10),1
+65,Q8,2,Severe (about 1-in-10),2
+66,Q8,3,Severe (about 1-in-10),3
+67,Q8,3,Severe (about 1-in-10),3
+68,Q8,3,Severe (about 1-in-10),3
+69,Q8,2,Severe (about 1-in-10),3
+70,Q8,3,Severe (about 1-in-10),3
+71,Q8,3,Severe (about 1-in-10),3
+72,Q8,2,Severe (about 1-in-10),3
+73,Q8,3,Severe (about 1-in-10),3
+74,Q8,1,Severe (about 1-in-10),1
+75,Q8,3,Severe (about 1-in-10),3
+76,Q8,1,Severe (about 1-in-10),1
+77,Q8,1,Severe (about 1-in-10),1
+78,Q8,2,Severe (about 1-in-10),2
+79,Q8,2,Severe (about 1-in-10),3
+80,Q8,1,Severe (about 1-in-10),2
+81,Q8,3,Severe (about 1-in-10),3
+82,Q8,3,Severe (about 1-in-10),3
+83,Q8,1,Severe (about 1-in-10),1
+84,Q8,2,Severe (about 1-in-10),2
+85,Q8,3,Severe (about 1-in-10),3
+86,Q8,2,Severe (about 1-in-10),3
+87,Q8,1,Severe (about 1-in-10),1
+88,Q8,2,Severe (about 1-in-10),2
+89,Q8,1,Severe (about 1-in-10),1
+90,Q8,3,Severe (about 1-in-10),3
+91,Q8,2,Severe (about 1-in-10),3
+92,Q8,1,Severe (about 1-in-10),1
+93,Q8,2,Severe (about 1-in-10),2
+94,Q8,3,Severe (about 1-in-10),3
+95,Q8,1,Severe (about 1-in-10),2
+96,Q8,2,Severe (about 1-in-10),2
+97,Q8,2,Severe (about 1-in-10),2
+98,Q8,1,Severe (about 1-in-10),1
+99,Q8,2,Severe (about 1-in-10),2
+100,Q8,2,Severe (about 1-in-10),2
+101,Q8,3,Severe (about 1-in-10),3
+102,Q8,3,Severe (about 1-in-10),3
+103,Q8,1,Severe (about 1-in-10),2
+104,Q8,1,Severe (about 1-in-10),3
+105,Q8,2,Severe (about 1-in-10),3
+106,Q8,3,Severe (about 1-in-10),3
+107,Q8,2,Severe (about 1-in-10),2
+108,Q8,2,Severe (about 1-in-10),2
+109,Q8,1,Severe (about 1-in-10),2
+110,Q8,2,Severe (about 1-in-10),2
+111,Q8,3,Severe (about 1-in-10),3
+112,Q8,3,Severe (about 1-in-10),3
+113,Q8,3,Severe (about 1-in-10),3
+114,Q8,2,Severe (about 1-in-10),2
+115,Q8,1,Severe (about 1-in-10),1
+116,Q8,3,Severe (about 1-in-10),3
+117,Q8,1,Severe (about 1-in-10),2
+118,Q8,1,Severe (about 1-in-10),3
+119,Q8,2,Severe (about 1-in-10),1
+120,Q8,1,Severe (about 1-in-10),2
+121,Q8,2,Severe (about 1-in-10),2
+122,Q8,3,Severe (about 1-in-10),3
+123,Q8,1,Severe (about 1-in-10),1
+124,Q8,3,Severe (about 1-in-10),3
+125,Q8,3,Severe (about 1-in-10),3
+126,Q8,2,Severe (about 1-in-10),3
+127,Q8,3,Severe (about 1-in-10),3
+128,Q8,3,Severe (about 1-in-10),3
+129,Q8,3,Severe (about 1-in-10),3
+130,Q8,3,Severe (about 1-in-10),3
+131,Q8,2,Severe (about 1-in-10),2
+132,Q8,2,Severe (about 1-in-10),3
+133,Q8,1,Severe (about 1-in-10),1
+134,Q8,1,Severe (about 1-in-10),1
+135,Q8,3,Severe (about 1-in-10),3
+136,Q8,3,Severe (about 1-in-10),3
+137,Q8,2,Severe (about 1-in-10),2
+138,Q8,1,Severe (about 1-in-10),3
+139,Q8,3,Severe (about 1-in-10),3
+140,Q8,3,Severe (about 1-in-10),2
+141,Q8,3,Severe (about 1-in-10),3
+142,Q8,3,Severe (about 1-in-10),3
+143,Q8,2,Severe (about 1-in-10),2
+144,Q8,3,Severe (about 1-in-10),3
+145,Q8,2,Severe (about 1-in-10),3
+146,Q8,2,Severe (about 1-in-10),2
+147,Q8,3,Severe (about 1-in-10),3
+148,Q8,3,Severe (about 1-in-10),3
+149,Q8,2,Severe (about 1-in-10),2
+150,Q8,1,Severe (about 1-in-10),2
+151,Q8,2,Severe (about 1-in-10),3
+152,Q8,1,Severe (about 1-in-10),2
+153,Q8,2,Severe (about 1-in-10),2
+154,Q8,1,Severe (about 1-in-10),1
+155,Q8,3,Severe (about 1-in-10),3
+156,Q8,1,Severe (about 1-in-10),1
+157,Q8,1,Severe (about 1-in-10),1
+158,Q8,2,Severe (about 1-in-10),2
+159,Q8,3,Severe (about 1-in-10),3
+160,Q8,3,Severe (about 1-in-10),3
+161,Q8,3,Severe (about 1-in-10),3
+162,Q8,1,Severe (about 1-in-10),2
+163,Q8,1,Severe (about 1-in-10),1
+164,Q8,3,Severe (about 1-in-10),3
+165,Q8,1,Severe (about 1-in-10),1
+166,Q8,1,Severe (about 1-in-10),3
+167,Q8,3,Severe (about 1-in-10),3
+168,Q8,3,Severe (about 1-in-10),3
+169,Q8,3,Severe (about 1-in-10),3
+170,Q8,3,Severe (about 1-in-10),3
+171,Q8,2,Severe (about 1-in-10),2
+172,Q8,3,Severe (about 1-in-10),3
+173,Q8,1,Severe (about 1-in-10),1
+174,Q8,1,Severe (about 1-in-10),1
+175,Q8,3,Severe (about 1-in-10),3
+176,Q8,3,Severe (about 1-in-10),3
+177,Q8,3,Severe (about 1-in-10),3
+178,Q8,3,Severe (about 1-in-10),3
+179,Q8,3,Severe (about 1-in-10),3
+180,Q8,2,Severe (about 1-in-10),3
+181,Q8,3,Severe (about 1-in-10),3
+182,Q8,3,Severe (about 1-in-10),3
+183,Q8,1,Severe (about 1-in-10),1
+184,Q8,3,Severe (about 1-in-10),3
+185,Q8,2,Severe (about 1-in-10),2
+186,Q8,3,Severe (about 1-in-10),3
+187,Q8,1,Severe (about 1-in-10),1
+188,Q8,2,Severe (about 1-in-10),3
+189,Q8,3,Severe (about 1-in-10),3
+190,Q8,3,Severe (about 1-in-10),3
+191,Q8,2,Severe (about 1-in-10),2
+192,Q8,3,Severe (about 1-in-10),3
+193,Q8,3,Severe (about 1-in-10),3
+194,Q8,3,Severe (about 1-in-10),3
+195,Q8,3,Severe (about 1-in-10),3
+196,Q8,3,Severe (about 1-in-10),3
+197,Q8,2,Severe (about 1-in-10),2
+198,Q8,3,Severe (about 1-in-10),3
+199,Q8,3,Severe (about 1-in-10),3
+200,Q8,1,Severe (about 1-in-10),2
+1,Q1,2,Extreme (about 1-in-20),2
+2,Q1,2,Extreme (about 1-in-20),3
+3,Q1,3,Extreme (about 1-in-20),4
+4,Q1,1,Extreme (about 1-in-20),1
+5,Q1,2,Extreme (about 1-in-20),4
+6,Q1,3,Extreme (about 1-in-20),4
+7,Q1,3,Extreme (about 1-in-20),4
+8,Q1,3,Extreme (about 1-in-20),4
+9,Q1,4,Extreme (about 1-in-20),4
+10,Q1,2,Extreme (about 1-in-20),3
+11,Q1,2,Extreme (about 1-in-20),3
+12,Q1,2,Extreme (about 1-in-20),2
+13,Q1,2,Extreme (about 1-in-20),3
+14,Q1,3,Extreme (about 1-in-20),4
+15,Q1,3,Extreme (about 1-in-20),4
+16,Q1,1,Extreme (about 1-in-20),2
+17,Q1,4,Extreme (about 1-in-20),4
+18,Q1,4,Extreme (about 1-in-20),4
+19,Q1,1,Extreme (about 1-in-20),2
+20,Q1,1,Extreme (about 1-in-20),2
+21,Q1,3,Extreme (about 1-in-20),3
+22,Q1,3,Extreme (about 1-in-20),4
+23,Q1,3,Extreme (about 1-in-20),3
+24,Q1,2,Extreme (about 1-in-20),3
+25,Q1,2,Extreme (about 1-in-20),4
+26,Q1,2,Extreme (about 1-in-20),4
+27,Q1,4,Extreme (about 1-in-20),4
+28,Q1,2,Extreme (about 1-in-20),2
+29,Q1,3,Extreme (about 1-in-20),4
+30,Q1,2,Extreme (about 1-in-20),4
+31,Q1,4,Extreme (about 1-in-20),4
+32,Q1,2,Extreme (about 1-in-20),4
+33,Q1,1,Extreme (about 1-in-20),1
+34,Q1,1,Extreme (about 1-in-20),1
+35,Q1,3,Extreme (about 1-in-20),4
+36,Q1,4,Extreme (about 1-in-20),4
+37,Q1,1,Extreme (about 1-in-20),3
+38,Q1,2,Extreme (about 1-in-20),3
+39,Q1,1,Extreme (about 1-in-20),3
+40,Q1,2,Extreme (about 1-in-20),4
+41,Q1,3,Extreme (about 1-in-20),4
+42,Q1,2,Extreme (about 1-in-20),2
+43,Q1,1,Extreme (about 1-in-20),2
+44,Q1,1,Extreme (about 1-in-20),2
+45,Q1,1,Extreme (about 1-in-20),4
+46,Q1,3,Extreme (about 1-in-20),4
+47,Q1,3,Extreme (about 1-in-20),4
+48,Q1,1,Extreme (about 1-in-20),4
+49,Q1,2,Extreme (about 1-in-20),4
+50,Q1,1,Extreme (about 1-in-20),3
+51,Q1,3,Extreme (about 1-in-20),3
+52,Q1,1,Extreme (about 1-in-20),2
+53,Q1,1,Extreme (about 1-in-20),3
+54,Q1,1,Extreme (about 1-in-20),4
+55,Q1,3,Extreme (about 1-in-20),4
+56,Q1,2,Extreme (about 1-in-20),3
+57,Q1,2,Extreme (about 1-in-20),3
+58,Q1,1,Extreme (about 1-in-20),3
+59,Q1,2,Extreme (about 1-in-20),4
+60,Q1,4,Extreme (about 1-in-20),4
+61,Q1,3,Extreme (about 1-in-20),4
+62,Q1,3,Extreme (about 1-in-20),4
+63,Q1,3,Extreme (about 1-in-20),4
+64,Q1,3,Extreme (about 1-in-20),4
+65,Q1,3,Extreme (about 1-in-20),4
+66,Q1,1,Extreme (about 1-in-20),3
+67,Q1,4,Extreme (about 1-in-20),4
+68,Q1,3,Extreme (about 1-in-20),4
+69,Q1,4,Extreme (about 1-in-20),4
+70,Q1,2,Extreme (about 1-in-20),4
+71,Q1,1,Extreme (about 1-in-20),3
+72,Q1,4,Extreme (about 1-in-20),4
+73,Q1,4,Extreme (about 1-in-20),4
+74,Q1,1,Extreme (about 1-in-20),2
+75,Q1,1,Extreme (about 1-in-20),3
+76,Q1,1,Extreme (about 1-in-20),2
+77,Q1,1,Extreme (about 1-in-20),1
+78,Q1,2,Extreme (about 1-in-20),4
+79,Q1,4,Extreme (about 1-in-20),4
+80,Q1,2,Extreme (about 1-in-20),4
+81,Q1,2,Extreme (about 1-in-20),4
+82,Q1,3,Extreme (about 1-in-20),4
+83,Q1,3,Extreme (about 1-in-20),4
+84,Q1,3,Extreme (about 1-in-20),4
+85,Q1,4,Extreme (about 1-in-20),4
+86,Q1,4,Extreme (about 1-in-20),4
+87,Q1,1,Extreme (about 1-in-20),1
+88,Q1,4,Extreme (about 1-in-20),4
+89,Q1,1,Extreme (about 1-in-20),2
+90,Q1,3,Extreme (about 1-in-20),4
+91,Q1,4,Extreme (about 1-in-20),4
+92,Q1,3,Extreme (about 1-in-20),4
+93,Q1,3,Extreme (about 1-in-20),4
+94,Q1,3,Extreme (about 1-in-20),4
+95,Q1,3,Extreme (about 1-in-20),4
+96,Q1,3,Extreme (about 1-in-20),4
+97,Q1,3,Extreme (about 1-in-20),4
+98,Q1,1,Extreme (about 1-in-20),3
+99,Q1,2,Extreme (about 1-in-20),3
+100,Q1,2,Extreme (about 1-in-20),4
+101,Q1,1,Extreme (about 1-in-20),3
+102,Q1,1,Extreme (about 1-in-20),4
+103,Q1,1,Extreme (about 1-in-20),4
+104,Q1,3,Extreme (about 1-in-20),4
+105,Q1,4,Extreme (about 1-in-20),4
+106,Q1,1,Extreme (about 1-in-20),3
+107,Q1,1,Extreme (about 1-in-20),2
+108,Q1,2,Extreme (about 1-in-20),3
+109,Q1,3,Extreme (about 1-in-20),4
+110,Q1,4,Extreme (about 1-in-20),4
+111,Q1,2,Extreme (about 1-in-20),4
+112,Q1,3,Extreme (about 1-in-20),4
+113,Q1,4,Extreme (about 1-in-20),4
+114,Q1,4,Extreme (about 1-in-20),4
+115,Q1,4,Extreme (about 1-in-20),4
+116,Q1,2,Extreme (about 1-in-20),4
+117,Q1,3,Extreme (about 1-in-20),4
+118,Q1,4,Extreme (about 1-in-20),4
+119,Q1,1,Extreme (about 1-in-20),2
+120,Q1,2,Extreme (about 1-in-20),4
+121,Q1,2,Extreme (about 1-in-20),3
+122,Q1,4,Extreme (about 1-in-20),4
+123,Q1,2,Extreme (about 1-in-20),3
+124,Q1,3,Extreme (about 1-in-20),4
+125,Q1,3,Extreme (about 1-in-20),4
+126,Q1,2,Extreme (about 1-in-20),4
+127,Q1,4,Extreme (about 1-in-20),4
+128,Q1,4,Extreme (about 1-in-20),4
+129,Q1,4,Extreme (about 1-in-20),4
+130,Q1,2,Extreme (about 1-in-20),4
+131,Q1,3,Extreme (about 1-in-20),4
+132,Q1,2,Extreme (about 1-in-20),4
+133,Q1,2,Extreme (about 1-in-20),3
+134,Q1,1,Extreme (about 1-in-20),1
+135,Q1,3,Extreme (about 1-in-20),4
+136,Q1,4,Extreme (about 1-in-20),4
+137,Q1,1,Extreme (about 1-in-20),3
+138,Q1,3,Extreme (about 1-in-20),4
+139,Q1,4,Extreme (about 1-in-20),4
+140,Q1,1,Extreme (about 1-in-20),2
+141,Q1,1,Extreme (about 1-in-20),4
+142,Q1,4,Extreme (about 1-in-20),4
+143,Q1,3,Extreme (about 1-in-20),4
+144,Q1,3,Extreme (about 1-in-20),4
+145,Q1,4,Extreme (about 1-in-20),4
+146,Q1,3,Extreme (about 1-in-20),3
+147,Q1,1,Extreme (about 1-in-20),3
+148,Q1,4,Extreme (about 1-in-20),4
+149,Q1,1,Extreme (about 1-in-20),4
+150,Q1,2,Extreme (about 1-in-20),4
+151,Q1,1,Extreme (about 1-in-20),4
+152,Q1,2,Extreme (about 1-in-20),4
+153,Q1,2,Extreme (about 1-in-20),3
+154,Q1,1,Extreme (about 1-in-20),3
+155,Q1,4,Extreme (about 1-in-20),4
+156,Q1,1,Extreme (about 1-in-20),3
+157,Q1,3,Extreme (about 1-in-20),3
+158,Q1,1,Extreme (about 1-in-20),2
+159,Q1,3,Extreme (about 1-in-20),4
+160,Q1,3,Extreme (about 1-in-20),4
+161,Q1,4,Extreme (about 1-in-20),4
+162,Q1,3,Extreme (about 1-in-20),4
+163,Q1,3,Extreme (about 1-in-20),4
+164,Q1,3,Extreme (about 1-in-20),4
+165,Q1,2,Extreme (about 1-in-20),3
+166,Q1,3,Extreme (about 1-in-20),4
+167,Q1,3,Extreme (about 1-in-20),4
+168,Q1,3,Extreme (about 1-in-20),4
+169,Q1,1,Extreme (about 1-in-20),3
+170,Q1,4,Extreme (about 1-in-20),4
+171,Q1,4,Extreme (about 1-in-20),4
+172,Q1,3,Extreme (about 1-in-20),4
+173,Q1,2,Extreme (about 1-in-20),2
+174,Q1,2,Extreme (about 1-in-20),3
+175,Q1,3,Extreme (about 1-in-20),4
+176,Q1,3,Extreme (about 1-in-20),4
+177,Q1,1,Extreme (about 1-in-20),4
+178,Q1,2,Extreme (about 1-in-20),3
+179,Q1,3,Extreme (about 1-in-20),4
+180,Q1,4,Extreme (about 1-in-20),4
+181,Q1,4,Extreme (about 1-in-20),4
+182,Q1,1,Extreme (about 1-in-20),3
+183,Q1,3,Extreme (about 1-in-20),3
+184,Q1,1,Extreme (about 1-in-20),4
+185,Q1,3,Extreme (about 1-in-20),4
+186,Q1,3,Extreme (about 1-in-20),4
+187,Q1,3,Extreme (about 1-in-20),4
+188,Q1,4,Extreme (about 1-in-20),4
+189,Q1,4,Extreme (about 1-in-20),4
+190,Q1,1,Extreme (about 1-in-20),4
+191,Q1,2,Extreme (about 1-in-20),3
+192,Q1,4,Extreme (about 1-in-20),4
+193,Q1,3,Extreme (about 1-in-20),3
+194,Q1,4,Extreme (about 1-in-20),4
+195,Q1,3,Extreme (about 1-in-20),4
+196,Q1,4,Extreme (about 1-in-20),4
+197,Q1,1,Extreme (about 1-in-20),4
+198,Q1,2,Extreme (about 1-in-20),4
+199,Q1,2,Extreme (about 1-in-20),3
+200,Q1,4,Extreme (about 1-in-20),4
+1,Q2,1,Extreme (about 1-in-20),1
+2,Q2,1,Extreme (about 1-in-20),3
+3,Q2,4,Extreme (about 1-in-20),4
+4,Q2,2,Extreme (about 1-in-20),2
+5,Q2,4,Extreme (about 1-in-20),4
+6,Q2,3,Extreme (about 1-in-20),3
+7,Q2,2,Extreme (about 1-in-20),4
+8,Q2,3,Extreme (about 1-in-20),4
+9,Q2,4,Extreme (about 1-in-20),4
+10,Q2,2,Extreme (about 1-in-20),3
+11,Q2,2,Extreme (about 1-in-20),3
+12,Q2,2,Extreme (about 1-in-20),2
+13,Q2,1,Extreme (about 1-in-20),1
+14,Q2,2,Extreme (about 1-in-20),4
+15,Q2,3,Extreme (about 1-in-20),4
+16,Q2,2,Extreme (about 1-in-20),2
+17,Q2,4,Extreme (about 1-in-20),4
+18,Q2,3,Extreme (about 1-in-20),4
+19,Q2,1,Extreme (about 1-in-20),2
+20,Q2,3,Extreme (about 1-in-20),3
+21,Q2,1,Extreme (about 1-in-20),2
+22,Q2,3,Extreme (about 1-in-20),4
+23,Q2,1,Extreme (about 1-in-20),2
+24,Q2,3,Extreme (about 1-in-20),3
+25,Q2,3,Extreme (about 1-in-20),4
+26,Q2,3,Extreme (about 1-in-20),4
+27,Q2,4,Extreme (about 1-in-20),4
+28,Q2,3,Extreme (about 1-in-20),3
+29,Q2,4,Extreme (about 1-in-20),4
+30,Q2,3,Extreme (about 1-in-20),4
+31,Q2,4,Extreme (about 1-in-20),4
+32,Q2,3,Extreme (about 1-in-20),4
+33,Q2,1,Extreme (about 1-in-20),1
+34,Q2,2,Extreme (about 1-in-20),2
+35,Q2,4,Extreme (about 1-in-20),4
+36,Q2,4,Extreme (about 1-in-20),4
+37,Q2,4,Extreme (about 1-in-20),4
+38,Q2,1,Extreme (about 1-in-20),2
+39,Q2,1,Extreme (about 1-in-20),2
+40,Q2,4,Extreme (about 1-in-20),4
+41,Q2,3,Extreme (about 1-in-20),4
+42,Q2,1,Extreme (about 1-in-20),1
+43,Q2,1,Extreme (about 1-in-20),2
+44,Q2,3,Extreme (about 1-in-20),3
+45,Q2,3,Extreme (about 1-in-20),4
+46,Q2,3,Extreme (about 1-in-20),4
+47,Q2,3,Extreme (about 1-in-20),4
+48,Q2,4,Extreme (about 1-in-20),4
+49,Q2,4,Extreme (about 1-in-20),4
+50,Q2,3,Extreme (about 1-in-20),4
+51,Q2,1,Extreme (about 1-in-20),2
+52,Q2,1,Extreme (about 1-in-20),2
+53,Q2,3,Extreme (about 1-in-20),4
+54,Q2,4,Extreme (about 1-in-20),4
+55,Q2,2,Extreme (about 1-in-20),3
+56,Q2,2,Extreme (about 1-in-20),3
+57,Q2,3,Extreme (about 1-in-20),3
+58,Q2,2,Extreme (about 1-in-20),3
+59,Q2,4,Extreme (about 1-in-20),4
+60,Q2,3,Extreme (about 1-in-20),4
+61,Q2,3,Extreme (about 1-in-20),4
+62,Q2,3,Extreme (about 1-in-20),4
+63,Q2,4,Extreme (about 1-in-20),4
+64,Q2,3,Extreme (about 1-in-20),4
+65,Q2,2,Extreme (about 1-in-20),3
+66,Q2,1,Extreme (about 1-in-20),2
+67,Q2,4,Extreme (about 1-in-20),4
+68,Q2,3,Extreme (about 1-in-20),4
+69,Q2,3,Extreme (about 1-in-20),4
+70,Q2,4,Extreme (about 1-in-20),4
+71,Q2,4,Extreme (about 1-in-20),4
+72,Q2,4,Extreme (about 1-in-20),4
+73,Q2,4,Extreme (about 1-in-20),4
+74,Q2,2,Extreme (about 1-in-20),2
+75,Q2,1,Extreme (about 1-in-20),3
+76,Q2,3,Extreme (about 1-in-20),3
+77,Q2,4,Extreme (about 1-in-20),4
+78,Q2,3,Extreme (about 1-in-20),4
+79,Q2,4,Extreme (about 1-in-20),4
+80,Q2,1,Extreme (about 1-in-20),3
+81,Q2,3,Extreme (about 1-in-20),4
+82,Q2,3,Extreme (about 1-in-20),4
+83,Q2,3,Extreme (about 1-in-20),4
+84,Q2,3,Extreme (about 1-in-20),4
+85,Q2,3,Extreme (about 1-in-20),4
+86,Q2,4,Extreme (about 1-in-20),4
+87,Q2,1,Extreme (about 1-in-20),1
+88,Q2,3,Extreme (about 1-in-20),4
+89,Q2,2,Extreme (about 1-in-20),2
+90,Q2,4,Extreme (about 1-in-20),4
+91,Q2,2,Extreme (about 1-in-20),4
+92,Q2,4,Extreme (about 1-in-20),4
+93,Q2,4,Extreme (about 1-in-20),4
+94,Q2,2,Extreme (about 1-in-20),4
+95,Q2,4,Extreme (about 1-in-20),4
+96,Q2,3,Extreme (about 1-in-20),4
+97,Q2,4,Extreme (about 1-in-20),4
+98,Q2,3,Extreme (about 1-in-20),3
+99,Q2,4,Extreme (about 1-in-20),4
+100,Q2,2,Extreme (about 1-in-20),4
+101,Q2,3,Extreme (about 1-in-20),4
+102,Q2,4,Extreme (about 1-in-20),4
+103,Q2,3,Extreme (about 1-in-20),4
+104,Q2,3,Extreme (about 1-in-20),4
+105,Q2,4,Extreme (about 1-in-20),4
+106,Q2,1,Extreme (about 1-in-20),2
+107,Q2,1,Extreme (about 1-in-20),1
+108,Q2,4,Extreme (about 1-in-20),4
+109,Q2,3,Extreme (about 1-in-20),4
+110,Q2,3,Extreme (about 1-in-20),4
+111,Q2,3,Extreme (about 1-in-20),4
+112,Q2,3,Extreme (about 1-in-20),4
+113,Q2,4,Extreme (about 1-in-20),4
+114,Q2,3,Extreme (about 1-in-20),4
+115,Q2,2,Extreme (about 1-in-20),3
+116,Q2,4,Extreme (about 1-in-20),4
+117,Q2,4,Extreme (about 1-in-20),4
+118,Q2,2,Extreme (about 1-in-20),4
+119,Q2,1,Extreme (about 1-in-20),1
+120,Q2,4,Extreme (about 1-in-20),4
+121,Q2,3,Extreme (about 1-in-20),4
+122,Q2,4,Extreme (about 1-in-20),4
+123,Q2,2,Extreme (about 1-in-20),3
+124,Q2,1,Extreme (about 1-in-20),3
+125,Q2,4,Extreme (about 1-in-20),4
+126,Q2,4,Extreme (about 1-in-20),4
+127,Q2,4,Extreme (about 1-in-20),4
+128,Q2,4,Extreme (about 1-in-20),4
+129,Q2,4,Extreme (about 1-in-20),4
+130,Q2,4,Extreme (about 1-in-20),4
+131,Q2,2,Extreme (about 1-in-20),4
+132,Q2,4,Extreme (about 1-in-20),4
+133,Q2,3,Extreme (about 1-in-20),3
+134,Q2,2,Extreme (about 1-in-20),2
+135,Q2,4,Extreme (about 1-in-20),4
+136,Q2,4,Extreme (about 1-in-20),4
+137,Q2,2,Extreme (about 1-in-20),3
+138,Q2,4,Extreme (about 1-in-20),4
+139,Q2,3,Extreme (about 1-in-20),4
+140,Q2,2,Extreme (about 1-in-20),3
+141,Q2,2,Extreme (about 1-in-20),4
+142,Q2,4,Extreme (about 1-in-20),4
+143,Q2,4,Extreme (about 1-in-20),4
+144,Q2,1,Extreme (about 1-in-20),4
+145,Q2,4,Extreme (about 1-in-20),4
+146,Q2,3,Extreme (about 1-in-20),3
+147,Q2,1,Extreme (about 1-in-20),3
+148,Q2,3,Extreme (about 1-in-20),4
+149,Q2,3,Extreme (about 1-in-20),4
+150,Q2,4,Extreme (about 1-in-20),4
+151,Q2,3,Extreme (about 1-in-20),4
+152,Q2,4,Extreme (about 1-in-20),4
+153,Q2,4,Extreme (about 1-in-20),4
+154,Q2,3,Extreme (about 1-in-20),3
+155,Q2,4,Extreme (about 1-in-20),4
+156,Q2,3,Extreme (about 1-in-20),3
+157,Q2,4,Extreme (about 1-in-20),4
+158,Q2,2,Extreme (about 1-in-20),3
+159,Q2,2,Extreme (about 1-in-20),3
+160,Q2,4,Extreme (about 1-in-20),4
+161,Q2,4,Extreme (about 1-in-20),4
+162,Q2,4,Extreme (about 1-in-20),4
+163,Q2,2,Extreme (about 1-in-20),3
+164,Q2,4,Extreme (about 1-in-20),4
+165,Q2,1,Extreme (about 1-in-20),3
+166,Q2,4,Extreme (about 1-in-20),4
+167,Q2,4,Extreme (about 1-in-20),4
+168,Q2,1,Extreme (about 1-in-20),3
+169,Q2,3,Extreme (about 1-in-20),4
+170,Q2,4,Extreme (about 1-in-20),4
+171,Q2,3,Extreme (about 1-in-20),4
+172,Q2,2,Extreme (about 1-in-20),4
+173,Q2,1,Extreme (about 1-in-20),1
+174,Q2,4,Extreme (about 1-in-20),4
+175,Q2,4,Extreme (about 1-in-20),4
+176,Q2,4,Extreme (about 1-in-20),4
+177,Q2,4,Extreme (about 1-in-20),4
+178,Q2,1,Extreme (about 1-in-20),3
+179,Q2,4,Extreme (about 1-in-20),4
+180,Q2,3,Extreme (about 1-in-20),4
+181,Q2,4,Extreme (about 1-in-20),4
+182,Q2,1,Extreme (about 1-in-20),2
+183,Q2,3,Extreme (about 1-in-20),3
+184,Q2,4,Extreme (about 1-in-20),4
+185,Q2,2,Extreme (about 1-in-20),4
+186,Q2,1,Extreme (about 1-in-20),4
+187,Q2,3,Extreme (about 1-in-20),4
+188,Q2,4,Extreme (about 1-in-20),4
+189,Q2,4,Extreme (about 1-in-20),4
+190,Q2,4,Extreme (about 1-in-20),4
+191,Q2,4,Extreme (about 1-in-20),4
+192,Q2,3,Extreme (about 1-in-20),4
+193,Q2,1,Extreme (about 1-in-20),3
+194,Q2,4,Extreme (about 1-in-20),4
+195,Q2,4,Extreme (about 1-in-20),4
+196,Q2,3,Extreme (about 1-in-20),4
+197,Q2,3,Extreme (about 1-in-20),4
+198,Q2,4,Extreme (about 1-in-20),4
+199,Q2,1,Extreme (about 1-in-20),3
+200,Q2,4,Extreme (about 1-in-20),4
+1,Q3,1,Extreme (about 1-in-20),1
+2,Q3,2,Extreme (about 1-in-20),2
+3,Q3,1,Extreme (about 1-in-20),2
+4,Q3,1,Extreme (about 1-in-20),1
+5,Q3,3,Extreme (about 1-in-20),4
+6,Q3,1,Extreme (about 1-in-20),2
+7,Q3,2,Extreme (about 1-in-20),3
+8,Q3,2,Extreme (about 1-in-20),3
+9,Q3,2,Extreme (about 1-in-20),3
+10,Q3,1,Extreme (about 1-in-20),1
+11,Q3,2,Extreme (about 1-in-20),2
+12,Q3,1,Extreme (about 1-in-20),1
+13,Q3,2,Extreme (about 1-in-20),2
+14,Q3,1,Extreme (about 1-in-20),3
+15,Q3,2,Extreme (about 1-in-20),3
+16,Q3,1,Extreme (about 1-in-20),1
+17,Q3,4,Extreme (about 1-in-20),4
+18,Q3,3,Extreme (about 1-in-20),3
+19,Q3,1,Extreme (about 1-in-20),1
+20,Q3,1,Extreme (about 1-in-20),1
+21,Q3,1,Extreme (about 1-in-20),1
+22,Q3,1,Extreme (about 1-in-20),3
+23,Q3,2,Extreme (about 1-in-20),2
+24,Q3,1,Extreme (about 1-in-20),1
+25,Q3,1,Extreme (about 1-in-20),3
+26,Q3,3,Extreme (about 1-in-20),4
+27,Q3,2,Extreme (about 1-in-20),4
+28,Q3,1,Extreme (about 1-in-20),1
+29,Q3,2,Extreme (about 1-in-20),3
+30,Q3,1,Extreme (about 1-in-20),3
+31,Q3,1,Extreme (about 1-in-20),4
+32,Q3,4,Extreme (about 1-in-20),4
+33,Q3,1,Extreme (about 1-in-20),1
+34,Q3,1,Extreme (about 1-in-20),1
+35,Q3,1,Extreme (about 1-in-20),4
+36,Q3,2,Extreme (about 1-in-20),3
+37,Q3,1,Extreme (about 1-in-20),1
+38,Q3,1,Extreme (about 1-in-20),1
+39,Q3,1,Extreme (about 1-in-20),1
+40,Q3,3,Extreme (about 1-in-20),4
+41,Q3,3,Extreme (about 1-in-20),4
+42,Q3,1,Extreme (about 1-in-20),1
+43,Q3,1,Extreme (about 1-in-20),1
+44,Q3,1,Extreme (about 1-in-20),1
+45,Q3,3,Extreme (about 1-in-20),3
+46,Q3,1,Extreme (about 1-in-20),3
+47,Q3,1,Extreme (about 1-in-20),2
+48,Q3,1,Extreme (about 1-in-20),3
+49,Q3,2,Extreme (about 1-in-20),3
+50,Q3,1,Extreme (about 1-in-20),2
+51,Q3,1,Extreme (about 1-in-20),1
+52,Q3,1,Extreme (about 1-in-20),1
+53,Q3,1,Extreme (about 1-in-20),2
+54,Q3,1,Extreme (about 1-in-20),3
+55,Q3,1,Extreme (about 1-in-20),2
+56,Q3,1,Extreme (about 1-in-20),1
+57,Q3,1,Extreme (about 1-in-20),1
+58,Q3,2,Extreme (about 1-in-20),2
+59,Q3,3,Extreme (about 1-in-20),3
+60,Q3,1,Extreme (about 1-in-20),2
+61,Q3,2,Extreme (about 1-in-20),3
+62,Q3,1,Extreme (about 1-in-20),2
+63,Q3,2,Extreme (about 1-in-20),3
+64,Q3,1,Extreme (about 1-in-20),2
+65,Q3,1,Extreme (about 1-in-20),2
+66,Q3,2,Extreme (about 1-in-20),2
+67,Q3,4,Extreme (about 1-in-20),4
+68,Q3,1,Extreme (about 1-in-20),4
+69,Q3,2,Extreme (about 1-in-20),3
+70,Q3,1,Extreme (about 1-in-20),3
+71,Q3,1,Extreme (about 1-in-20),2
+72,Q3,4,Extreme (about 1-in-20),4
+73,Q3,2,Extreme (about 1-in-20),3
+74,Q3,2,Extreme (about 1-in-20),2
+75,Q3,1,Extreme (about 1-in-20),2
+76,Q3,1,Extreme (about 1-in-20),1
+77,Q3,1,Extreme (about 1-in-20),1
+78,Q3,1,Extreme (about 1-in-20),2
+79,Q3,3,Extreme (about 1-in-20),4
+80,Q3,4,Extreme (about 1-in-20),4
+81,Q3,1,Extreme (about 1-in-20),3
+82,Q3,3,Extreme (about 1-in-20),4
+83,Q3,1,Extreme (about 1-in-20),2
+84,Q3,2,Extreme (about 1-in-20),3
+85,Q3,3,Extreme (about 1-in-20),4
+86,Q3,2,Extreme (about 1-in-20),4
+87,Q3,3,Extreme (about 1-in-20),3
+88,Q3,1,Extreme (about 1-in-20),2
+89,Q3,1,Extreme (about 1-in-20),1
+90,Q3,3,Extreme (about 1-in-20),4
+91,Q3,4,Extreme (about 1-in-20),4
+92,Q3,1,Extreme (about 1-in-20),2
+93,Q3,1,Extreme (about 1-in-20),3
+94,Q3,4,Extreme (about 1-in-20),4
+95,Q3,1,Extreme (about 1-in-20),3
+96,Q3,1,Extreme (about 1-in-20),3
+97,Q3,4,Extreme (about 1-in-20),4
+98,Q3,1,Extreme (about 1-in-20),2
+99,Q3,1,Extreme (about 1-in-20),2
+100,Q3,1,Extreme (about 1-in-20),2
+101,Q3,1,Extreme (about 1-in-20),2
+102,Q3,3,Extreme (about 1-in-20),4
+103,Q3,2,Extreme (about 1-in-20),3
+104,Q3,4,Extreme (about 1-in-20),4
+105,Q3,1,Extreme (about 1-in-20),3
+106,Q3,1,Extreme (about 1-in-20),1
+107,Q3,2,Extreme (about 1-in-20),2
+108,Q3,1,Extreme (about 1-in-20),1
+109,Q3,3,Extreme (about 1-in-20),3
+110,Q3,1,Extreme (about 1-in-20),3
+111,Q3,1,Extreme (about 1-in-20),2
+112,Q3,1,Extreme (about 1-in-20),4
+113,Q3,1,Extreme (about 1-in-20),4
+114,Q3,1,Extreme (about 1-in-20),2
+115,Q3,1,Extreme (about 1-in-20),1
+116,Q3,3,Extreme (about 1-in-20),4
+117,Q3,1,Extreme (about 1-in-20),3
+118,Q3,4,Extreme (about 1-in-20),4
+119,Q3,1,Extreme (about 1-in-20),1
+120,Q3,3,Extreme (about 1-in-20),3
+121,Q3,1,Extreme (about 1-in-20),2
+122,Q3,4,Extreme (about 1-in-20),4
+123,Q3,3,Extreme (about 1-in-20),3
+124,Q3,1,Extreme (about 1-in-20),2
+125,Q3,4,Extreme (about 1-in-20),4
+126,Q3,1,Extreme (about 1-in-20),4
+127,Q3,4,Extreme (about 1-in-20),4
+128,Q3,1,Extreme (about 1-in-20),4
+129,Q3,1,Extreme (about 1-in-20),4
+130,Q3,1,Extreme (about 1-in-20),2
+131,Q3,2,Extreme (about 1-in-20),3
+132,Q3,4,Extreme (about 1-in-20),4
+133,Q3,2,Extreme (about 1-in-20),2
+134,Q3,1,Extreme (about 1-in-20),1
+135,Q3,3,Extreme (about 1-in-20),4
+136,Q3,4,Extreme (about 1-in-20),4
+137,Q3,1,Extreme (about 1-in-20),1
+138,Q3,4,Extreme (about 1-in-20),4
+139,Q3,2,Extreme (about 1-in-20),3
+140,Q3,1,Extreme (about 1-in-20),1
+141,Q3,1,Extreme (about 1-in-20),2
+142,Q3,2,Extreme (about 1-in-20),4
+143,Q3,2,Extreme (about 1-in-20),3
+144,Q3,4,Extreme (about 1-in-20),4
+145,Q3,1,Extreme (about 1-in-20),4
+146,Q3,1,Extreme (about 1-in-20),2
+147,Q3,2,Extreme (about 1-in-20),2
+148,Q3,1,Extreme (about 1-in-20),3
+149,Q3,3,Extreme (about 1-in-20),3
+150,Q3,2,Extreme (about 1-in-20),3
+151,Q3,4,Extreme (about 1-in-20),4
+152,Q3,1,Extreme (about 1-in-20),2
+153,Q3,2,Extreme (about 1-in-20),3
+154,Q3,4,Extreme (about 1-in-20),4
+155,Q3,3,Extreme (about 1-in-20),4
+156,Q3,2,Extreme (about 1-in-20),2
+157,Q3,2,Extreme (about 1-in-20),2
+158,Q3,1,Extreme (about 1-in-20),1
+159,Q3,1,Extreme (about 1-in-20),2
+160,Q3,3,Extreme (about 1-in-20),4
+161,Q3,3,Extreme (about 1-in-20),4
+162,Q3,1,Extreme (about 1-in-20),2
+163,Q3,1,Extreme (about 1-in-20),2
+164,Q3,1,Extreme (about 1-in-20),4
+165,Q3,1,Extreme (about 1-in-20),2
+166,Q3,2,Extreme (about 1-in-20),3
+167,Q3,4,Extreme (about 1-in-20),4
+168,Q3,2,Extreme (about 1-in-20),2
+169,Q3,1,Extreme (about 1-in-20),2
+170,Q3,3,Extreme (about 1-in-20),4
+171,Q3,1,Extreme (about 1-in-20),3
+172,Q3,2,Extreme (about 1-in-20),3
+173,Q3,1,Extreme (about 1-in-20),1
+174,Q3,1,Extreme (about 1-in-20),2
+175,Q3,2,Extreme (about 1-in-20),4
+176,Q3,3,Extreme (about 1-in-20),4
+177,Q3,2,Extreme (about 1-in-20),4
+178,Q3,1,Extreme (about 1-in-20),2
+179,Q3,3,Extreme (about 1-in-20),4
+180,Q3,2,Extreme (about 1-in-20),3
+181,Q3,3,Extreme (about 1-in-20),4
+182,Q3,1,Extreme (about 1-in-20),1
+183,Q3,1,Extreme (about 1-in-20),1
+184,Q3,4,Extreme (about 1-in-20),4
+185,Q3,2,Extreme (about 1-in-20),3
+186,Q3,2,Extreme (about 1-in-20),3
+187,Q3,2,Extreme (about 1-in-20),2
+188,Q3,1,Extreme (about 1-in-20),4
+189,Q3,4,Extreme (about 1-in-20),4
+190,Q3,1,Extreme (about 1-in-20),3
+191,Q3,2,Extreme (about 1-in-20),2
+192,Q3,1,Extreme (about 1-in-20),3
+193,Q3,2,Extreme (about 1-in-20),2
+194,Q3,2,Extreme (about 1-in-20),4
+195,Q3,1,Extreme (about 1-in-20),4
+196,Q3,4,Extreme (about 1-in-20),4
+197,Q3,1,Extreme (about 1-in-20),2
+198,Q3,1,Extreme (about 1-in-20),4
+199,Q3,1,Extreme (about 1-in-20),2
+200,Q3,3,Extreme (about 1-in-20),3
+1,Q4,1,Extreme (about 1-in-20),1
+2,Q4,3,Extreme (about 1-in-20),3
+3,Q4,3,Extreme (about 1-in-20),3
+4,Q4,1,Extreme (about 1-in-20),1
+5,Q4,4,Extreme (about 1-in-20),4
+6,Q4,2,Extreme (about 1-in-20),2
+7,Q4,4,Extreme (about 1-in-20),4
+8,Q4,4,Extreme (about 1-in-20),4
+9,Q4,4,Extreme (about 1-in-20),4
+10,Q4,2,Extreme (about 1-in-20),2
+11,Q4,2,Extreme (about 1-in-20),2
+12,Q4,1,Extreme (about 1-in-20),1
+13,Q4,4,Extreme (about 1-in-20),4
+14,Q4,3,Extreme (about 1-in-20),4
+15,Q4,4,Extreme (about 1-in-20),4
+16,Q4,4,Extreme (about 1-in-20),4
+17,Q4,4,Extreme (about 1-in-20),4
+18,Q4,4,Extreme (about 1-in-20),4
+19,Q4,4,Extreme (about 1-in-20),4
+20,Q4,2,Extreme (about 1-in-20),2
+21,Q4,2,Extreme (about 1-in-20),2
+22,Q4,2,Extreme (about 1-in-20),4
+23,Q4,2,Extreme (about 1-in-20),2
+24,Q4,2,Extreme (about 1-in-20),2
+25,Q4,4,Extreme (about 1-in-20),4
+26,Q4,4,Extreme (about 1-in-20),4
+27,Q4,4,Extreme (about 1-in-20),4
+28,Q4,1,Extreme (about 1-in-20),1
+29,Q4,3,Extreme (about 1-in-20),4
+30,Q4,4,Extreme (about 1-in-20),4
+31,Q4,4,Extreme (about 1-in-20),4
+32,Q4,4,Extreme (about 1-in-20),4
+33,Q4,1,Extreme (about 1-in-20),1
+34,Q4,1,Extreme (about 1-in-20),1
+35,Q4,3,Extreme (about 1-in-20),4
+36,Q4,4,Extreme (about 1-in-20),4
+37,Q4,4,Extreme (about 1-in-20),4
+38,Q4,1,Extreme (about 1-in-20),1
+39,Q4,1,Extreme (about 1-in-20),1
+40,Q4,3,Extreme (about 1-in-20),4
+41,Q4,4,Extreme (about 1-in-20),4
+42,Q4,1,Extreme (about 1-in-20),1
+43,Q4,1,Extreme (about 1-in-20),1
+44,Q4,2,Extreme (about 1-in-20),2
+45,Q4,4,Extreme (about 1-in-20),4
+46,Q4,3,Extreme (about 1-in-20),4
+47,Q4,2,Extreme (about 1-in-20),3
+48,Q4,2,Extreme (about 1-in-20),3
+49,Q4,3,Extreme (about 1-in-20),4
+50,Q4,3,Extreme (about 1-in-20),3
+51,Q4,4,Extreme (about 1-in-20),4
+52,Q4,3,Extreme (about 1-in-20),3
+53,Q4,1,Extreme (about 1-in-20),2
+54,Q4,3,Extreme (about 1-in-20),3
+55,Q4,1,Extreme (about 1-in-20),2
+56,Q4,2,Extreme (about 1-in-20),2
+57,Q4,4,Extreme (about 1-in-20),4
+58,Q4,4,Extreme (about 1-in-20),4
+59,Q4,2,Extreme (about 1-in-20),4
+60,Q4,4,Extreme (about 1-in-20),4
+61,Q4,3,Extreme (about 1-in-20),4
+62,Q4,1,Extreme (about 1-in-20),2
+63,Q4,4,Extreme (about 1-in-20),4
+64,Q4,3,Extreme (about 1-in-20),3
+65,Q4,3,Extreme (about 1-in-20),3
+66,Q4,2,Extreme (about 1-in-20),2
+67,Q4,4,Extreme (about 1-in-20),4
+68,Q4,3,Extreme (about 1-in-20),4
+69,Q4,4,Extreme (about 1-in-20),4
+70,Q4,4,Extreme (about 1-in-20),4
+71,Q4,4,Extreme (about 1-in-20),4
+72,Q4,4,Extreme (about 1-in-20),4
+73,Q4,3,Extreme (about 1-in-20),4
+74,Q4,4,Extreme (about 1-in-20),3
+75,Q4,1,Extreme (about 1-in-20),2
+76,Q4,1,Extreme (about 1-in-20),1
+77,Q4,2,Extreme (about 1-in-20),2
+78,Q4,2,Extreme (about 1-in-20),3
+79,Q4,4,Extreme (about 1-in-20),4
+80,Q4,3,Extreme (about 1-in-20),3
+81,Q4,2,Extreme (about 1-in-20),3
+82,Q4,4,Extreme (about 1-in-20),4
+83,Q4,2,Extreme (about 1-in-20),2
+84,Q4,3,Extreme (about 1-in-20),3
+85,Q4,4,Extreme (about 1-in-20),4
+86,Q4,4,Extreme (about 1-in-20),4
+87,Q4,1,Extreme (about 1-in-20),1
+88,Q4,2,Extreme (about 1-in-20),3
+89,Q4,2,Extreme (about 1-in-20),2
+90,Q4,4,Extreme (about 1-in-20),4
+91,Q4,4,Extreme (about 1-in-20),4
+92,Q4,2,Extreme (about 1-in-20),3
+93,Q4,4,Extreme (about 1-in-20),4
+94,Q4,4,Extreme (about 1-in-20),4
+95,Q4,4,Extreme (about 1-in-20),4
+96,Q4,1,Extreme (about 1-in-20),3
+97,Q4,3,Extreme (about 1-in-20),4
+98,Q4,2,Extreme (about 1-in-20),2
+99,Q4,2,Extreme (about 1-in-20),2
+100,Q4,3,Extreme (about 1-in-20),3
+101,Q4,2,Extreme (about 1-in-20),2
+102,Q4,2,Extreme (about 1-in-20),4
+103,Q4,4,Extreme (about 1-in-20),4
+104,Q4,4,Extreme (about 1-in-20),4
+105,Q4,4,Extreme (about 1-in-20),4
+106,Q4,1,Extreme (about 1-in-20),1
+107,Q4,2,Extreme (about 1-in-20),2
+108,Q4,2,Extreme (about 1-in-20),2
+109,Q4,2,Extreme (about 1-in-20),3
+110,Q4,3,Extreme (about 1-in-20),3
+111,Q4,2,Extreme (about 1-in-20),3
+112,Q4,4,Extreme (about 1-in-20),4
+113,Q4,4,Extreme (about 1-in-20),4
+114,Q4,1,Extreme (about 1-in-20),3
+115,Q4,1,Extreme (about 1-in-20),1
+116,Q4,3,Extreme (about 1-in-20),4
+117,Q4,3,Extreme (about 1-in-20),3
+118,Q4,3,Extreme (about 1-in-20),4
+119,Q4,1,Extreme (about 1-in-20),1
+120,Q4,4,Extreme (about 1-in-20),4
+121,Q4,3,Extreme (about 1-in-20),3
+122,Q4,4,Extreme (about 1-in-20),4
+123,Q4,1,Extreme (about 1-in-20),2
+124,Q4,1,Extreme (about 1-in-20),2
+125,Q4,4,Extreme (about 1-in-20),4
+126,Q4,4,Extreme (about 1-in-20),4
+127,Q4,2,Extreme (about 1-in-20),4
+128,Q4,4,Extreme (about 1-in-20),4
+129,Q4,3,Extreme (about 1-in-20),4
+130,Q4,2,Extreme (about 1-in-20),3
+131,Q4,2,Extreme (about 1-in-20),3
+132,Q4,4,Extreme (about 1-in-20),4
+133,Q4,2,Extreme (about 1-in-20),2
+134,Q4,2,Extreme (about 1-in-20),2
+135,Q4,4,Extreme (about 1-in-20),4
+136,Q4,4,Extreme (about 1-in-20),4
+137,Q4,1,Extreme (about 1-in-20),2
+138,Q4,4,Extreme (about 1-in-20),4
+139,Q4,4,Extreme (about 1-in-20),4
+140,Q4,1,Extreme (about 1-in-20),1
+141,Q4,4,Extreme (about 1-in-20),4
+142,Q4,3,Extreme (about 1-in-20),4
+143,Q4,3,Extreme (about 1-in-20),4
+144,Q4,4,Extreme (about 1-in-20),4
+145,Q4,4,Extreme (about 1-in-20),4
+146,Q4,2,Extreme (about 1-in-20),2
+147,Q4,3,Extreme (about 1-in-20),3
+148,Q4,3,Extreme (about 1-in-20),4
+149,Q4,2,Extreme (about 1-in-20),3
+150,Q4,2,Extreme (about 1-in-20),3
+151,Q4,4,Extreme (about 1-in-20),4
+152,Q4,4,Extreme (about 1-in-20),4
+153,Q4,1,Extreme (about 1-in-20),2
+154,Q4,1,Extreme (about 1-in-20),1
+155,Q4,2,Extreme (about 1-in-20),4
+156,Q4,4,Extreme (about 1-in-20),4
+157,Q4,1,Extreme (about 1-in-20),2
+158,Q4,1,Extreme (about 1-in-20),1
+159,Q4,2,Extreme (about 1-in-20),3
+160,Q4,4,Extreme (about 1-in-20),4
+161,Q4,3,Extreme (about 1-in-20),4
+162,Q4,2,Extreme (about 1-in-20),3
+163,Q4,3,Extreme (about 1-in-20),3
+164,Q4,3,Extreme (about 1-in-20),4
+165,Q4,4,Extreme (about 1-in-20),4
+166,Q4,4,Extreme (about 1-in-20),4
+167,Q4,4,Extreme (about 1-in-20),4
+168,Q4,3,Extreme (about 1-in-20),3
+169,Q4,2,Extreme (about 1-in-20),3
+170,Q4,4,Extreme (about 1-in-20),4
+171,Q4,2,Extreme (about 1-in-20),3
+172,Q4,1,Extreme (about 1-in-20),3
+173,Q4,2,Extreme (about 1-in-20),2
+174,Q4,2,Extreme (about 1-in-20),3
+175,Q4,4,Extreme (about 1-in-20),4
+176,Q4,3,Extreme (about 1-in-20),4
+177,Q4,4,Extreme (about 1-in-20),4
+178,Q4,3,Extreme (about 1-in-20),3
+179,Q4,4,Extreme (about 1-in-20),4
+180,Q4,4,Extreme (about 1-in-20),4
+181,Q4,4,Extreme (about 1-in-20),4
+182,Q4,1,Extreme (about 1-in-20),1
+183,Q4,1,Extreme (about 1-in-20),2
+184,Q4,3,Extreme (about 1-in-20),4
+185,Q4,3,Extreme (about 1-in-20),4
+186,Q4,1,Extreme (about 1-in-20),4
+187,Q4,1,Extreme (about 1-in-20),2
+188,Q4,4,Extreme (about 1-in-20),4
+189,Q4,4,Extreme (about 1-in-20),4
+190,Q4,4,Extreme (about 1-in-20),4
+191,Q4,3,Extreme (about 1-in-20),3
+192,Q4,1,Extreme (about 1-in-20),3
+193,Q4,2,Extreme (about 1-in-20),2
+194,Q4,4,Extreme (about 1-in-20),4
+195,Q4,3,Extreme (about 1-in-20),4
+196,Q4,4,Extreme (about 1-in-20),4
+197,Q4,4,Extreme (about 1-in-20),4
+198,Q4,4,Extreme (about 1-in-20),4
+199,Q4,3,Extreme (about 1-in-20),3
+200,Q4,3,Extreme (about 1-in-20),4
+1,Q5,1,Extreme (about 1-in-20),1
+2,Q5,2,Extreme (about 1-in-20),2
+3,Q5,3,Extreme (about 1-in-20),4
+4,Q5,2,Extreme (about 1-in-20),2
+5,Q5,3,Extreme (about 1-in-20),4
+6,Q5,3,Extreme (about 1-in-20),3
+7,Q5,4,Extreme (about 1-in-20),4
+8,Q5,1,Extreme (about 1-in-20),3
+9,Q5,3,Extreme (about 1-in-20),4
+10,Q5,1,Extreme (about 1-in-20),2
+11,Q5,3,Extreme (about 1-in-20),3
+12,Q5,1,Extreme (about 1-in-20),1
+13,Q5,1,Extreme (about 1-in-20),2
+14,Q5,4,Extreme (about 1-in-20),4
+15,Q5,4,Extreme (about 1-in-20),4
+16,Q5,1,Extreme (about 1-in-20),2
+17,Q5,4,Extreme (about 1-in-20),4
+18,Q5,4,Extreme (about 1-in-20),4
+19,Q5,1,Extreme (about 1-in-20),2
+20,Q5,3,Extreme (about 1-in-20),3
+21,Q5,4,Extreme (about 1-in-20),4
+22,Q5,4,Extreme (about 1-in-20),4
+23,Q5,3,Extreme (about 1-in-20),3
+24,Q5,2,Extreme (about 1-in-20),2
+25,Q5,2,Extreme (about 1-in-20),4
+26,Q5,3,Extreme (about 1-in-20),4
+27,Q5,4,Extreme (about 1-in-20),4
+28,Q5,1,Extreme (about 1-in-20),1
+29,Q5,4,Extreme (about 1-in-20),4
+30,Q5,4,Extreme (about 1-in-20),4
+31,Q5,3,Extreme (about 1-in-20),4
+32,Q5,4,Extreme (about 1-in-20),4
+33,Q5,1,Extreme (about 1-in-20),1
+34,Q5,1,Extreme (about 1-in-20),1
+35,Q5,4,Extreme (about 1-in-20),4
+36,Q5,4,Extreme (about 1-in-20),4
+37,Q5,1,Extreme (about 1-in-20),3
+38,Q5,4,Extreme (about 1-in-20),4
+39,Q5,4,Extreme (about 1-in-20),4
+40,Q5,4,Extreme (about 1-in-20),4
+41,Q5,3,Extreme (about 1-in-20),4
+42,Q5,3,Extreme (about 1-in-20),3
+43,Q5,1,Extreme (about 1-in-20),2
+44,Q5,1,Extreme (about 1-in-20),2
+45,Q5,3,Extreme (about 1-in-20),4
+46,Q5,4,Extreme (about 1-in-20),4
+47,Q5,3,Extreme (about 1-in-20),4
+48,Q5,4,Extreme (about 1-in-20),4
+49,Q5,4,Extreme (about 1-in-20),4
+50,Q5,3,Extreme (about 1-in-20),4
+51,Q5,4,Extreme (about 1-in-20),4
+52,Q5,1,Extreme (about 1-in-20),1
+53,Q5,2,Extreme (about 1-in-20),3
+54,Q5,3,Extreme (about 1-in-20),4
+55,Q5,4,Extreme (about 1-in-20),4
+56,Q5,1,Extreme (about 1-in-20),2
+57,Q5,4,Extreme (about 1-in-20),4
+58,Q5,3,Extreme (about 1-in-20),4
+59,Q5,1,Extreme (about 1-in-20),3
+60,Q5,4,Extreme (about 1-in-20),4
+61,Q5,4,Extreme (about 1-in-20),4
+62,Q5,3,Extreme (about 1-in-20),4
+63,Q5,4,Extreme (about 1-in-20),4
+64,Q5,4,Extreme (about 1-in-20),4
+65,Q5,2,Extreme (about 1-in-20),3
+66,Q5,1,Extreme (about 1-in-20),3
+67,Q5,3,Extreme (about 1-in-20),4
+68,Q5,4,Extreme (about 1-in-20),4
+69,Q5,3,Extreme (about 1-in-20),4
+70,Q5,2,Extreme (about 1-in-20),3
+71,Q5,4,Extreme (about 1-in-20),4
+72,Q5,4,Extreme (about 1-in-20),4
+73,Q5,3,Extreme (about 1-in-20),4
+74,Q5,1,Extreme (about 1-in-20),2
+75,Q5,4,Extreme (about 1-in-20),4
+76,Q5,3,Extreme (about 1-in-20),3
+77,Q5,1,Extreme (about 1-in-20),1
+78,Q5,4,Extreme (about 1-in-20),4
+79,Q5,1,Extreme (about 1-in-20),4
+80,Q5,3,Extreme (about 1-in-20),4
+81,Q5,2,Extreme (about 1-in-20),3
+82,Q5,4,Extreme (about 1-in-20),4
+83,Q5,4,Extreme (about 1-in-20),4
+84,Q5,3,Extreme (about 1-in-20),4
+85,Q5,4,Extreme (about 1-in-20),4
+86,Q5,4,Extreme (about 1-in-20),4
+87,Q5,3,Extreme (about 1-in-20),3
+88,Q5,4,Extreme (about 1-in-20),4
+89,Q5,4,Extreme (about 1-in-20),3
+90,Q5,4,Extreme (about 1-in-20),4
+91,Q5,4,Extreme (about 1-in-20),4
+92,Q5,3,Extreme (about 1-in-20),4
+93,Q5,3,Extreme (about 1-in-20),4
+94,Q5,2,Extreme (about 1-in-20),4
+95,Q5,4,Extreme (about 1-in-20),4
+96,Q5,3,Extreme (about 1-in-20),4
+97,Q5,2,Extreme (about 1-in-20),3
+98,Q5,3,Extreme (about 1-in-20),3
+99,Q5,3,Extreme (about 1-in-20),3
+100,Q5,4,Extreme (about 1-in-20),4
+101,Q5,1,Extreme (about 1-in-20),3
+102,Q5,4,Extreme (about 1-in-20),4
+103,Q5,4,Extreme (about 1-in-20),4
+104,Q5,4,Extreme (about 1-in-20),4
+105,Q5,4,Extreme (about 1-in-20),4
+106,Q5,4,Extreme (about 1-in-20),4
+107,Q5,1,Extreme (about 1-in-20),2
+108,Q5,1,Extreme (about 1-in-20),2
+109,Q5,3,Extreme (about 1-in-20),4
+110,Q5,4,Extreme (about 1-in-20),4
+111,Q5,4,Extreme (about 1-in-20),4
+112,Q5,4,Extreme (about 1-in-20),4
+113,Q5,2,Extreme (about 1-in-20),4
+114,Q5,3,Extreme (about 1-in-20),4
+115,Q5,4,Extreme (about 1-in-20),4
+116,Q5,4,Extreme (about 1-in-20),4
+117,Q5,3,Extreme (about 1-in-20),4
+118,Q5,4,Extreme (about 1-in-20),4
+119,Q5,1,Extreme (about 1-in-20),1
+120,Q5,2,Extreme (about 1-in-20),3
+121,Q5,4,Extreme (about 1-in-20),4
+122,Q5,4,Extreme (about 1-in-20),4
+123,Q5,3,Extreme (about 1-in-20),4
+124,Q5,4,Extreme (about 1-in-20),4
+125,Q5,4,Extreme (about 1-in-20),4
+126,Q5,4,Extreme (about 1-in-20),4
+127,Q5,3,Extreme (about 1-in-20),4
+128,Q5,4,Extreme (about 1-in-20),4
+129,Q5,3,Extreme (about 1-in-20),4
+130,Q5,3,Extreme (about 1-in-20),4
+131,Q5,4,Extreme (about 1-in-20),4
+132,Q5,3,Extreme (about 1-in-20),4
+133,Q5,3,Extreme (about 1-in-20),3
+134,Q5,3,Extreme (about 1-in-20),3
+135,Q5,1,Extreme (about 1-in-20),4
+136,Q5,4,Extreme (about 1-in-20),4
+137,Q5,2,Extreme (about 1-in-20),3
+138,Q5,4,Extreme (about 1-in-20),4
+139,Q5,4,Extreme (about 1-in-20),4
+140,Q5,1,Extreme (about 1-in-20),2
+141,Q5,4,Extreme (about 1-in-20),4
+142,Q5,2,Extreme (about 1-in-20),4
+143,Q5,4,Extreme (about 1-in-20),4
+144,Q5,4,Extreme (about 1-in-20),4
+145,Q5,4,Extreme (about 1-in-20),4
+146,Q5,3,Extreme (about 1-in-20),3
+147,Q5,4,Extreme (about 1-in-20),4
+148,Q5,4,Extreme (about 1-in-20),4
+149,Q5,3,Extreme (about 1-in-20),4
+150,Q5,4,Extreme (about 1-in-20),4
+151,Q5,4,Extreme (about 1-in-20),4
+152,Q5,3,Extreme (about 1-in-20),4
+153,Q5,4,Extreme (about 1-in-20),4
+154,Q5,2,Extreme (about 1-in-20),2
+155,Q5,4,Extreme (about 1-in-20),4
+156,Q5,2,Extreme (about 1-in-20),2
+157,Q5,3,Extreme (about 1-in-20),3
+158,Q5,1,Extreme (about 1-in-20),2
+159,Q5,3,Extreme (about 1-in-20),4
+160,Q5,3,Extreme (about 1-in-20),4
+161,Q5,4,Extreme (about 1-in-20),4
+162,Q5,4,Extreme (about 1-in-20),4
+163,Q5,4,Extreme (about 1-in-20),4
+164,Q5,4,Extreme (about 1-in-20),4
+165,Q5,4,Extreme (about 1-in-20),4
+166,Q5,4,Extreme (about 1-in-20),4
+167,Q5,4,Extreme (about 1-in-20),4
+168,Q5,4,Extreme (about 1-in-20),4
+169,Q5,4,Extreme (about 1-in-20),4
+170,Q5,4,Extreme (about 1-in-20),4
+171,Q5,3,Extreme (about 1-in-20),4
+172,Q5,4,Extreme (about 1-in-20),4
+173,Q5,3,Extreme (about 1-in-20),3
+174,Q5,4,Extreme (about 1-in-20),4
+175,Q5,4,Extreme (about 1-in-20),4
+176,Q5,4,Extreme (about 1-in-20),4
+177,Q5,4,Extreme (about 1-in-20),4
+178,Q5,3,Extreme (about 1-in-20),4
+179,Q5,4,Extreme (about 1-in-20),4
+180,Q5,3,Extreme (about 1-in-20),4
+181,Q5,4,Extreme (about 1-in-20),4
+182,Q5,3,Extreme (about 1-in-20),3
+183,Q5,2,Extreme (about 1-in-20),3
+184,Q5,4,Extreme (about 1-in-20),4
+185,Q5,4,Extreme (about 1-in-20),4
+186,Q5,4,Extreme (about 1-in-20),4
+187,Q5,3,Extreme (about 1-in-20),4
+188,Q5,4,Extreme (about 1-in-20),4
+189,Q5,4,Extreme (about 1-in-20),4
+190,Q5,3,Extreme (about 1-in-20),4
+191,Q5,3,Extreme (about 1-in-20),4
+192,Q5,4,Extreme (about 1-in-20),4
+193,Q5,3,Extreme (about 1-in-20),3
+194,Q5,4,Extreme (about 1-in-20),4
+195,Q5,3,Extreme (about 1-in-20),4
+196,Q5,4,Extreme (about 1-in-20),4
+197,Q5,4,Extreme (about 1-in-20),4
+198,Q5,3,Extreme (about 1-in-20),4
+199,Q5,4,Extreme (about 1-in-20),4
+200,Q5,1,Extreme (about 1-in-20),3
+1,Q6,2,Extreme (about 1-in-20),2
+2,Q6,3,Extreme (about 1-in-20),3
+3,Q6,3,Extreme (about 1-in-20),3
+4,Q6,1,Extreme (about 1-in-20),1
+5,Q6,3,Extreme (about 1-in-20),3
+6,Q6,1,Extreme (about 1-in-20),3
+7,Q6,2,Extreme (about 1-in-20),3
+8,Q6,3,Extreme (about 1-in-20),3
+9,Q6,3,Extreme (about 1-in-20),3
+10,Q6,3,Extreme (about 1-in-20),3
+11,Q6,1,Extreme (about 1-in-20),2
+12,Q6,1,Extreme (about 1-in-20),1
+13,Q6,1,Extreme (about 1-in-20),1
+14,Q6,3,Extreme (about 1-in-20),3
+15,Q6,3,Extreme (about 1-in-20),3
+16,Q6,1,Extreme (about 1-in-20),2
+17,Q6,3,Extreme (about 1-in-20),3
+18,Q6,3,Extreme (about 1-in-20),3
+19,Q6,1,Extreme (about 1-in-20),2
+20,Q6,1,Extreme (about 1-in-20),2
+21,Q6,1,Extreme (about 1-in-20),3
+22,Q6,3,Extreme (about 1-in-20),3
+23,Q6,1,Extreme (about 1-in-20),2
+24,Q6,1,Extreme (about 1-in-20),2
+25,Q6,3,Extreme (about 1-in-20),3
+26,Q6,3,Extreme (about 1-in-20),3
+27,Q6,2,Extreme (about 1-in-20),3
+28,Q6,1,Extreme (about 1-in-20),1
+29,Q6,3,Extreme (about 1-in-20),3
+30,Q6,3,Extreme (about 1-in-20),3
+31,Q6,3,Extreme (about 1-in-20),3
+32,Q6,3,Extreme (about 1-in-20),3
+33,Q6,2,Extreme (about 1-in-20),2
+34,Q6,1,Extreme (about 1-in-20),1
+35,Q6,3,Extreme (about 1-in-20),3
+36,Q6,2,Extreme (about 1-in-20),3
+37,Q6,3,Extreme (about 1-in-20),3
+38,Q6,2,Extreme (about 1-in-20),2
+39,Q6,1,Extreme (about 1-in-20),2
+40,Q6,2,Extreme (about 1-in-20),3
+41,Q6,1,Extreme (about 1-in-20),3
+42,Q6,1,Extreme (about 1-in-20),1
+43,Q6,3,Extreme (about 1-in-20),3
+44,Q6,2,Extreme (about 1-in-20),2
+45,Q6,2,Extreme (about 1-in-20),3
+46,Q6,3,Extreme (about 1-in-20),3
+47,Q6,3,Extreme (about 1-in-20),3
+48,Q6,3,Extreme (about 1-in-20),3
+49,Q6,3,Extreme (about 1-in-20),3
+50,Q6,3,Extreme (about 1-in-20),3
+51,Q6,1,Extreme (about 1-in-20),2
+52,Q6,1,Extreme (about 1-in-20),1
+53,Q6,3,Extreme (about 1-in-20),3
+54,Q6,3,Extreme (about 1-in-20),3
+55,Q6,2,Extreme (about 1-in-20),3
+56,Q6,1,Extreme (about 1-in-20),2
+57,Q6,1,Extreme (about 1-in-20),3
+58,Q6,2,Extreme (about 1-in-20),2
+59,Q6,3,Extreme (about 1-in-20),3
+60,Q6,2,Extreme (about 1-in-20),3
+61,Q6,3,Extreme (about 1-in-20),3
+62,Q6,3,Extreme (about 1-in-20),3
+63,Q6,2,Extreme (about 1-in-20),3
+64,Q6,3,Extreme (about 1-in-20),3
+65,Q6,3,Extreme (about 1-in-20),3
+66,Q6,2,Extreme (about 1-in-20),2
+67,Q6,3,Extreme (about 1-in-20),3
+68,Q6,2,Extreme (about 1-in-20),3
+69,Q6,3,Extreme (about 1-in-20),3
+70,Q6,3,Extreme (about 1-in-20),3
+71,Q6,1,Extreme (about 1-in-20),3
+72,Q6,3,Extreme (about 1-in-20),3
+73,Q6,2,Extreme (about 1-in-20),3
+74,Q6,1,Extreme (about 1-in-20),1
+75,Q6,3,Extreme (about 1-in-20),3
+76,Q6,2,Extreme (about 1-in-20),2
+77,Q6,1,Extreme (about 1-in-20),1
+78,Q6,3,Extreme (about 1-in-20),3
+79,Q6,3,Extreme (about 1-in-20),3
+80,Q6,3,Extreme (about 1-in-20),3
+81,Q6,3,Extreme (about 1-in-20),3
+82,Q6,3,Extreme (about 1-in-20),3
+83,Q6,2,Extreme (about 1-in-20),3
+84,Q6,2,Extreme (about 1-in-20),3
+85,Q6,3,Extreme (about 1-in-20),3
+86,Q6,3,Extreme (about 1-in-20),3
+87,Q6,1,Extreme (about 1-in-20),1
+88,Q6,2,Extreme (about 1-in-20),3
+89,Q6,1,Extreme (about 1-in-20),1
+90,Q6,2,Extreme (about 1-in-20),3
+91,Q6,3,Extreme (about 1-in-20),3
+92,Q6,3,Extreme (about 1-in-20),3
+93,Q6,2,Extreme (about 1-in-20),3
+94,Q6,3,Extreme (about 1-in-20),3
+95,Q6,3,Extreme (about 1-in-20),3
+96,Q6,3,Extreme (about 1-in-20),3
+97,Q6,3,Extreme (about 1-in-20),3
+98,Q6,3,Extreme (about 1-in-20),3
+99,Q6,2,Extreme (about 1-in-20),2
+100,Q6,2,Extreme (about 1-in-20),3
+101,Q6,3,Extreme (about 1-in-20),3
+102,Q6,3,Extreme (about 1-in-20),3
+103,Q6,3,Extreme (about 1-in-20),3
+104,Q6,3,Extreme (about 1-in-20),3
+105,Q6,3,Extreme (about 1-in-20),3
+106,Q6,2,Extreme (about 1-in-20),2
+107,Q6,1,Extreme (about 1-in-20),1
+108,Q6,2,Extreme (about 1-in-20),2
+109,Q6,3,Extreme (about 1-in-20),3
+110,Q6,2,Extreme (about 1-in-20),3
+111,Q6,1,Extreme (about 1-in-20),3
+112,Q6,3,Extreme (about 1-in-20),3
+113,Q6,3,Extreme (about 1-in-20),3
+114,Q6,3,Extreme (about 1-in-20),3
+115,Q6,1,Extreme (about 1-in-20),2
+116,Q6,3,Extreme (about 1-in-20),3
+117,Q6,3,Extreme (about 1-in-20),3
+118,Q6,3,Extreme (about 1-in-20),3
+119,Q6,3,Extreme (about 1-in-20),2
+120,Q6,2,Extreme (about 1-in-20),3
+121,Q6,3,Extreme (about 1-in-20),3
+122,Q6,3,Extreme (about 1-in-20),3
+123,Q6,3,Extreme (about 1-in-20),3
+124,Q6,3,Extreme (about 1-in-20),3
+125,Q6,3,Extreme (about 1-in-20),3
+126,Q6,3,Extreme (about 1-in-20),3
+127,Q6,3,Extreme (about 1-in-20),3
+128,Q6,3,Extreme (about 1-in-20),3
+129,Q6,3,Extreme (about 1-in-20),3
+130,Q6,3,Extreme (about 1-in-20),3
+131,Q6,1,Extreme (about 1-in-20),3
+132,Q6,3,Extreme (about 1-in-20),3
+133,Q6,1,Extreme (about 1-in-20),2
+134,Q6,1,Extreme (about 1-in-20),1
+135,Q6,3,Extreme (about 1-in-20),3
+136,Q6,3,Extreme (about 1-in-20),3
+137,Q6,3,Extreme (about 1-in-20),3
+138,Q6,3,Extreme (about 1-in-20),3
+139,Q6,3,Extreme (about 1-in-20),3
+140,Q6,3,Extreme (about 1-in-20),3
+141,Q6,3,Extreme (about 1-in-20),3
+142,Q6,3,Extreme (about 1-in-20),3
+143,Q6,2,Extreme (about 1-in-20),3
+144,Q6,3,Extreme (about 1-in-20),3
+145,Q6,3,Extreme (about 1-in-20),3
+146,Q6,2,Extreme (about 1-in-20),2
+147,Q6,2,Extreme (about 1-in-20),3
+148,Q6,2,Extreme (about 1-in-20),3
+149,Q6,2,Extreme (about 1-in-20),3
+150,Q6,3,Extreme (about 1-in-20),3
+151,Q6,3,Extreme (about 1-in-20),3
+152,Q6,3,Extreme (about 1-in-20),3
+153,Q6,3,Extreme (about 1-in-20),3
+154,Q6,2,Extreme (about 1-in-20),2
+155,Q6,3,Extreme (about 1-in-20),3
+156,Q6,2,Extreme (about 1-in-20),2
+157,Q6,1,Extreme (about 1-in-20),3
+158,Q6,2,Extreme (about 1-in-20),2
+159,Q6,1,Extreme (about 1-in-20),3
+160,Q6,3,Extreme (about 1-in-20),3
+161,Q6,3,Extreme (about 1-in-20),3
+162,Q6,3,Extreme (about 1-in-20),3
+163,Q6,2,Extreme (about 1-in-20),3
+164,Q6,3,Extreme (about 1-in-20),3
+165,Q6,3,Extreme (about 1-in-20),3
+166,Q6,3,Extreme (about 1-in-20),3
+167,Q6,3,Extreme (about 1-in-20),3
+168,Q6,2,Extreme (about 1-in-20),3
+169,Q6,3,Extreme (about 1-in-20),3
+170,Q6,3,Extreme (about 1-in-20),3
+171,Q6,3,Extreme (about 1-in-20),3
+172,Q6,2,Extreme (about 1-in-20),3
+173,Q6,1,Extreme (about 1-in-20),1
+174,Q6,2,Extreme (about 1-in-20),2
+175,Q6,3,Extreme (about 1-in-20),3
+176,Q6,3,Extreme (about 1-in-20),3
+177,Q6,3,Extreme (about 1-in-20),3
+178,Q6,3,Extreme (about 1-in-20),3
+179,Q6,3,Extreme (about 1-in-20),3
+180,Q6,3,Extreme (about 1-in-20),3
+181,Q6,3,Extreme (about 1-in-20),3
+182,Q6,3,Extreme (about 1-in-20),3
+183,Q6,3,Extreme (about 1-in-20),3
+184,Q6,3,Extreme (about 1-in-20),3
+185,Q6,3,Extreme (about 1-in-20),3
+186,Q6,3,Extreme (about 1-in-20),3
+187,Q6,2,Extreme (about 1-in-20),3
+188,Q6,3,Extreme (about 1-in-20),3
+189,Q6,3,Extreme (about 1-in-20),3
+190,Q6,3,Extreme (about 1-in-20),3
+191,Q6,2,Extreme (about 1-in-20),3
+192,Q6,3,Extreme (about 1-in-20),3
+193,Q6,1,Extreme (about 1-in-20),2
+194,Q6,3,Extreme (about 1-in-20),3
+195,Q6,3,Extreme (about 1-in-20),3
+196,Q6,2,Extreme (about 1-in-20),3
+197,Q6,3,Extreme (about 1-in-20),3
+198,Q6,3,Extreme (about 1-in-20),3
+199,Q6,3,Extreme (about 1-in-20),3
+200,Q6,3,Extreme (about 1-in-20),3
+1,Q7,1,Extreme (about 1-in-20),1
+2,Q7,1,Extreme (about 1-in-20),2
+3,Q7,1,Extreme (about 1-in-20),2
+4,Q7,1,Extreme (about 1-in-20),1
+5,Q7,2,Extreme (about 1-in-20),3
+6,Q7,1,Extreme (about 1-in-20),2
+7,Q7,2,Extreme (about 1-in-20),3
+8,Q7,2,Extreme (about 1-in-20),3
+9,Q7,1,Extreme (about 1-in-20),3
+10,Q7,1,Extreme (about 1-in-20),1
+11,Q7,2,Extreme (about 1-in-20),2
+12,Q7,1,Extreme (about 1-in-20),1
+13,Q7,1,Extreme (about 1-in-20),1
+14,Q7,2,Extreme (about 1-in-20),3
+15,Q7,2,Extreme (about 1-in-20),3
+16,Q7,1,Extreme (about 1-in-20),1
+17,Q7,3,Extreme (about 1-in-20),3
+18,Q7,1,Extreme (about 1-in-20),3
+19,Q7,1,Extreme (about 1-in-20),1
+20,Q7,2,Extreme (about 1-in-20),2
+21,Q7,3,Extreme (about 1-in-20),3
+22,Q7,2,Extreme (about 1-in-20),3
+23,Q7,1,Extreme (about 1-in-20),1
+24,Q7,2,Extreme (about 1-in-20),2
+25,Q7,3,Extreme (about 1-in-20),3
+26,Q7,3,Extreme (about 1-in-20),3
+27,Q7,3,Extreme (about 1-in-20),3
+28,Q7,2,Extreme (about 1-in-20),2
+29,Q7,1,Extreme (about 1-in-20),3
+30,Q7,3,Extreme (about 1-in-20),3
+31,Q7,1,Extreme (about 1-in-20),3
+32,Q7,2,Extreme (about 1-in-20),3
+33,Q7,2,Extreme (about 1-in-20),2
+34,Q7,1,Extreme (about 1-in-20),1
+35,Q7,3,Extreme (about 1-in-20),3
+36,Q7,1,Extreme (about 1-in-20),3
+37,Q7,1,Extreme (about 1-in-20),2
+38,Q7,1,Extreme (about 1-in-20),1
+39,Q7,2,Extreme (about 1-in-20),2
+40,Q7,2,Extreme (about 1-in-20),3
+41,Q7,3,Extreme (about 1-in-20),3
+42,Q7,1,Extreme (about 1-in-20),1
+43,Q7,3,Extreme (about 1-in-20),3
+44,Q7,2,Extreme (about 1-in-20),2
+45,Q7,1,Extreme (about 1-in-20),2
+46,Q7,1,Extreme (about 1-in-20),3
+47,Q7,3,Extreme (about 1-in-20),3
+48,Q7,3,Extreme (about 1-in-20),3
+49,Q7,1,Extreme (about 1-in-20),3
+50,Q7,2,Extreme (about 1-in-20),3
+51,Q7,1,Extreme (about 1-in-20),2
+52,Q7,3,Extreme (about 1-in-20),3
+53,Q7,3,Extreme (about 1-in-20),3
+54,Q7,2,Extreme (about 1-in-20),3
+55,Q7,2,Extreme (about 1-in-20),2
+56,Q7,3,Extreme (about 1-in-20),3
+57,Q7,1,Extreme (about 1-in-20),2
+58,Q7,2,Extreme (about 1-in-20),2
+59,Q7,3,Extreme (about 1-in-20),3
+60,Q7,1,Extreme (about 1-in-20),3
+61,Q7,2,Extreme (about 1-in-20),3
+62,Q7,2,Extreme (about 1-in-20),2
+63,Q7,1,Extreme (about 1-in-20),3
+64,Q7,1,Extreme (about 1-in-20),2
+65,Q7,2,Extreme (about 1-in-20),3
+66,Q7,2,Extreme (about 1-in-20),2
+67,Q7,2,Extreme (about 1-in-20),3
+68,Q7,3,Extreme (about 1-in-20),3
+69,Q7,2,Extreme (about 1-in-20),3
+70,Q7,2,Extreme (about 1-in-20),3
+71,Q7,1,Extreme (about 1-in-20),2
+72,Q7,1,Extreme (about 1-in-20),3
+73,Q7,3,Extreme (about 1-in-20),3
+74,Q7,1,Extreme (about 1-in-20),1
+75,Q7,2,Extreme (about 1-in-20),2
+76,Q7,1,Extreme (about 1-in-20),1
+77,Q7,1,Extreme (about 1-in-20),1
+78,Q7,2,Extreme (about 1-in-20),3
+79,Q7,2,Extreme (about 1-in-20),3
+80,Q7,2,Extreme (about 1-in-20),3
+81,Q7,3,Extreme (about 1-in-20),3
+82,Q7,3,Extreme (about 1-in-20),3
+83,Q7,2,Extreme (about 1-in-20),2
+84,Q7,2,Extreme (about 1-in-20),3
+85,Q7,2,Extreme (about 1-in-20),3
+86,Q7,2,Extreme (about 1-in-20),3
+87,Q7,1,Extreme (about 1-in-20),1
+88,Q7,2,Extreme (about 1-in-20),3
+89,Q7,1,Extreme (about 1-in-20),1
+90,Q7,3,Extreme (about 1-in-20),3
+91,Q7,3,Extreme (about 1-in-20),3
+92,Q7,1,Extreme (about 1-in-20),2
+93,Q7,2,Extreme (about 1-in-20),3
+94,Q7,2,Extreme (about 1-in-20),3
+95,Q7,1,Extreme (about 1-in-20),3
+96,Q7,3,Extreme (about 1-in-20),3
+97,Q7,1,Extreme (about 1-in-20),3
+98,Q7,2,Extreme (about 1-in-20),2
+99,Q7,1,Extreme (about 1-in-20),2
+100,Q7,3,Extreme (about 1-in-20),3
+101,Q7,2,Extreme (about 1-in-20),2
+102,Q7,3,Extreme (about 1-in-20),3
+103,Q7,2,Extreme (about 1-in-20),3
+104,Q7,2,Extreme (about 1-in-20),3
+105,Q7,1,Extreme (about 1-in-20),3
+106,Q7,1,Extreme (about 1-in-20),2
+107,Q7,2,Extreme (about 1-in-20),2
+108,Q7,1,Extreme (about 1-in-20),2
+109,Q7,2,Extreme (about 1-in-20),3
+110,Q7,2,Extreme (about 1-in-20),3
+111,Q7,3,Extreme (about 1-in-20),3
+112,Q7,2,Extreme (about 1-in-20),3
+113,Q7,3,Extreme (about 1-in-20),3
+114,Q7,2,Extreme (about 1-in-20),3
+115,Q7,2,Extreme (about 1-in-20),2
+116,Q7,3,Extreme (about 1-in-20),3
+117,Q7,2,Extreme (about 1-in-20),3
+118,Q7,3,Extreme (about 1-in-20),3
+119,Q7,1,Extreme (about 1-in-20),1
+120,Q7,2,Extreme (about 1-in-20),3
+121,Q7,1,Extreme (about 1-in-20),2
+122,Q7,3,Extreme (about 1-in-20),3
+123,Q7,3,Extreme (about 1-in-20),3
+124,Q7,1,Extreme (about 1-in-20),2
+125,Q7,3,Extreme (about 1-in-20),3
+126,Q7,3,Extreme (about 1-in-20),3
+127,Q7,1,Extreme (about 1-in-20),3
+128,Q7,2,Extreme (about 1-in-20),3
+129,Q7,3,Extreme (about 1-in-20),3
+130,Q7,1,Extreme (about 1-in-20),3
+131,Q7,3,Extreme (about 1-in-20),3
+132,Q7,2,Extreme (about 1-in-20),3
+133,Q7,1,Extreme (about 1-in-20),1
+134,Q7,1,Extreme (about 1-in-20),1
+135,Q7,2,Extreme (about 1-in-20),3
+136,Q7,2,Extreme (about 1-in-20),3
+137,Q7,3,Extreme (about 1-in-20),3
+138,Q7,2,Extreme (about 1-in-20),3
+139,Q7,1,Extreme (about 1-in-20),3
+140,Q7,1,Extreme (about 1-in-20),1
+141,Q7,1,Extreme (about 1-in-20),3
+142,Q7,3,Extreme (about 1-in-20),3
+143,Q7,2,Extreme (about 1-in-20),3
+144,Q7,3,Extreme (about 1-in-20),3
+145,Q7,3,Extreme (about 1-in-20),3
+146,Q7,1,Extreme (about 1-in-20),2
+147,Q7,2,Extreme (about 1-in-20),2
+148,Q7,2,Extreme (about 1-in-20),3
+149,Q7,3,Extreme (about 1-in-20),3
+150,Q7,2,Extreme (about 1-in-20),3
+151,Q7,3,Extreme (about 1-in-20),3
+152,Q7,2,Extreme (about 1-in-20),3
+153,Q7,1,Extreme (about 1-in-20),2
+154,Q7,1,Extreme (about 1-in-20),1
+155,Q7,2,Extreme (about 1-in-20),3
+156,Q7,1,Extreme (about 1-in-20),2
+157,Q7,2,Extreme (about 1-in-20),2
+158,Q7,2,Extreme (about 1-in-20),2
+159,Q7,3,Extreme (about 1-in-20),3
+160,Q7,2,Extreme (about 1-in-20),3
+161,Q7,2,Extreme (about 1-in-20),3
+162,Q7,2,Extreme (about 1-in-20),3
+163,Q7,2,Extreme (about 1-in-20),2
+164,Q7,2,Extreme (about 1-in-20),3
+165,Q7,2,Extreme (about 1-in-20),2
+166,Q7,3,Extreme (about 1-in-20),3
+167,Q7,3,Extreme (about 1-in-20),3
+168,Q7,1,Extreme (about 1-in-20),2
+169,Q7,1,Extreme (about 1-in-20),2
+170,Q7,3,Extreme (about 1-in-20),3
+171,Q7,3,Extreme (about 1-in-20),3
+172,Q7,2,Extreme (about 1-in-20),3
+173,Q7,1,Extreme (about 1-in-20),1
+174,Q7,2,Extreme (about 1-in-20),2
+175,Q7,2,Extreme (about 1-in-20),3
+176,Q7,2,Extreme (about 1-in-20),3
+177,Q7,3,Extreme (about 1-in-20),3
+178,Q7,1,Extreme (about 1-in-20),2
+179,Q7,3,Extreme (about 1-in-20),3
+180,Q7,3,Extreme (about 1-in-20),3
+181,Q7,3,Extreme (about 1-in-20),3
+182,Q7,1,Extreme (about 1-in-20),2
+183,Q7,2,Extreme (about 1-in-20),2
+184,Q7,2,Extreme (about 1-in-20),3
+185,Q7,2,Extreme (about 1-in-20),3
+186,Q7,3,Extreme (about 1-in-20),3
+187,Q7,3,Extreme (about 1-in-20),3
+188,Q7,3,Extreme (about 1-in-20),3
+189,Q7,2,Extreme (about 1-in-20),3
+190,Q7,2,Extreme (about 1-in-20),3
+191,Q7,1,Extreme (about 1-in-20),2
+192,Q7,1,Extreme (about 1-in-20),3
+193,Q7,1,Extreme (about 1-in-20),2
+194,Q7,1,Extreme (about 1-in-20),3
+195,Q7,3,Extreme (about 1-in-20),3
+196,Q7,2,Extreme (about 1-in-20),3
+197,Q7,1,Extreme (about 1-in-20),2
+198,Q7,3,Extreme (about 1-in-20),3
+199,Q7,1,Extreme (about 1-in-20),2
+200,Q7,3,Extreme (about 1-in-20),3
+1,Q8,1,Extreme (about 1-in-20),1
+2,Q8,2,Extreme (about 1-in-20),2
+3,Q8,1,Extreme (about 1-in-20),2
+4,Q8,1,Extreme (about 1-in-20),1
+5,Q8,2,Extreme (about 1-in-20),3
+6,Q8,3,Extreme (about 1-in-20),3
+7,Q8,2,Extreme (about 1-in-20),3
+8,Q8,1,Extreme (about 1-in-20),2
+9,Q8,2,Extreme (about 1-in-20),3
+10,Q8,1,Extreme (about 1-in-20),1
+11,Q8,2,Extreme (about 1-in-20),2
+12,Q8,1,Extreme (about 1-in-20),1
+13,Q8,1,Extreme (about 1-in-20),1
+14,Q8,3,Extreme (about 1-in-20),3
+15,Q8,2,Extreme (about 1-in-20),3
+16,Q8,2,Extreme (about 1-in-20),2
+17,Q8,3,Extreme (about 1-in-20),3
+18,Q8,1,Extreme (about 1-in-20),3
+19,Q8,3,Extreme (about 1-in-20),2
+20,Q8,1,Extreme (about 1-in-20),1
+21,Q8,1,Extreme (about 1-in-20),1
+22,Q8,3,Extreme (about 1-in-20),3
+23,Q8,1,Extreme (about 1-in-20),1
+24,Q8,1,Extreme (about 1-in-20),1
+25,Q8,3,Extreme (about 1-in-20),3
+26,Q8,1,Extreme (about 1-in-20),3
+27,Q8,2,Extreme (about 1-in-20),3
+28,Q8,1,Extreme (about 1-in-20),1
+29,Q8,3,Extreme (about 1-in-20),3
+30,Q8,2,Extreme (about 1-in-20),3
+31,Q8,3,Extreme (about 1-in-20),3
+32,Q8,1,Extreme (about 1-in-20),3
+33,Q8,1,Extreme (about 1-in-20),1
+34,Q8,1,Extreme (about 1-in-20),1
+35,Q8,3,Extreme (about 1-in-20),3
+36,Q8,3,Extreme (about 1-in-20),3
+37,Q8,1,Extreme (about 1-in-20),1
+38,Q8,1,Extreme (about 1-in-20),1
+39,Q8,3,Extreme (about 1-in-20),3
+40,Q8,3,Extreme (about 1-in-20),3
+41,Q8,3,Extreme (about 1-in-20),3
+42,Q8,1,Extreme (about 1-in-20),1
+43,Q8,1,Extreme (about 1-in-20),1
+44,Q8,1,Extreme (about 1-in-20),1
+45,Q8,2,Extreme (about 1-in-20),2
+46,Q8,3,Extreme (about 1-in-20),3
+47,Q8,1,Extreme (about 1-in-20),2
+48,Q8,2,Extreme (about 1-in-20),3
+49,Q8,3,Extreme (about 1-in-20),3
+50,Q8,2,Extreme (about 1-in-20),2
+51,Q8,1,Extreme (about 1-in-20),1
+52,Q8,1,Extreme (about 1-in-20),1
+53,Q8,3,Extreme (about 1-in-20),3
+54,Q8,3,Extreme (about 1-in-20),3
+55,Q8,3,Extreme (about 1-in-20),3
+56,Q8,1,Extreme (about 1-in-20),1
+57,Q8,1,Extreme (about 1-in-20),1
+58,Q8,1,Extreme (about 1-in-20),2
+59,Q8,3,Extreme (about 1-in-20),3
+60,Q8,1,Extreme (about 1-in-20),2
+61,Q8,3,Extreme (about 1-in-20),3
+62,Q8,2,Extreme (about 1-in-20),2
+63,Q8,3,Extreme (about 1-in-20),3
+64,Q8,1,Extreme (about 1-in-20),2
+65,Q8,2,Extreme (about 1-in-20),2
+66,Q8,3,Extreme (about 1-in-20),3
+67,Q8,3,Extreme (about 1-in-20),3
+68,Q8,3,Extreme (about 1-in-20),3
+69,Q8,2,Extreme (about 1-in-20),3
+70,Q8,3,Extreme (about 1-in-20),3
+71,Q8,3,Extreme (about 1-in-20),3
+72,Q8,2,Extreme (about 1-in-20),3
+73,Q8,3,Extreme (about 1-in-20),3
+74,Q8,1,Extreme (about 1-in-20),1
+75,Q8,3,Extreme (about 1-in-20),3
+76,Q8,1,Extreme (about 1-in-20),1
+77,Q8,1,Extreme (about 1-in-20),1
+78,Q8,2,Extreme (about 1-in-20),2
+79,Q8,2,Extreme (about 1-in-20),3
+80,Q8,1,Extreme (about 1-in-20),2
+81,Q8,3,Extreme (about 1-in-20),3
+82,Q8,3,Extreme (about 1-in-20),3
+83,Q8,1,Extreme (about 1-in-20),2
+84,Q8,2,Extreme (about 1-in-20),2
+85,Q8,3,Extreme (about 1-in-20),3
+86,Q8,2,Extreme (about 1-in-20),3
+87,Q8,1,Extreme (about 1-in-20),1
+88,Q8,2,Extreme (about 1-in-20),2
+89,Q8,1,Extreme (about 1-in-20),1
+90,Q8,3,Extreme (about 1-in-20),3
+91,Q8,2,Extreme (about 1-in-20),3
+92,Q8,1,Extreme (about 1-in-20),2
+93,Q8,2,Extreme (about 1-in-20),3
+94,Q8,3,Extreme (about 1-in-20),3
+95,Q8,1,Extreme (about 1-in-20),3
+96,Q8,2,Extreme (about 1-in-20),3
+97,Q8,2,Extreme (about 1-in-20),3
+98,Q8,1,Extreme (about 1-in-20),1
+99,Q8,2,Extreme (about 1-in-20),2
+100,Q8,2,Extreme (about 1-in-20),2
+101,Q8,3,Extreme (about 1-in-20),3
+102,Q8,3,Extreme (about 1-in-20),3
+103,Q8,1,Extreme (about 1-in-20),2
+104,Q8,1,Extreme (about 1-in-20),3
+105,Q8,2,Extreme (about 1-in-20),3
+106,Q8,3,Extreme (about 1-in-20),3
+107,Q8,2,Extreme (about 1-in-20),2
+108,Q8,2,Extreme (about 1-in-20),2
+109,Q8,1,Extreme (about 1-in-20),2
+110,Q8,2,Extreme (about 1-in-20),3
+111,Q8,3,Extreme (about 1-in-20),3
+112,Q8,3,Extreme (about 1-in-20),3
+113,Q8,3,Extreme (about 1-in-20),3
+114,Q8,2,Extreme (about 1-in-20),2
+115,Q8,1,Extreme (about 1-in-20),1
+116,Q8,3,Extreme (about 1-in-20),3
+117,Q8,1,Extreme (about 1-in-20),2
+118,Q8,1,Extreme (about 1-in-20),3
+119,Q8,2,Extreme (about 1-in-20),1
+120,Q8,1,Extreme (about 1-in-20),2
+121,Q8,2,Extreme (about 1-in-20),2
+122,Q8,3,Extreme (about 1-in-20),3
+123,Q8,1,Extreme (about 1-in-20),2
+124,Q8,3,Extreme (about 1-in-20),3
+125,Q8,3,Extreme (about 1-in-20),3
+126,Q8,2,Extreme (about 1-in-20),3
+127,Q8,3,Extreme (about 1-in-20),3
+128,Q8,3,Extreme (about 1-in-20),3
+129,Q8,3,Extreme (about 1-in-20),3
+130,Q8,3,Extreme (about 1-in-20),3
+131,Q8,2,Extreme (about 1-in-20),2
+132,Q8,2,Extreme (about 1-in-20),3
+133,Q8,1,Extreme (about 1-in-20),1
+134,Q8,1,Extreme (about 1-in-20),1
+135,Q8,3,Extreme (about 1-in-20),3
+136,Q8,3,Extreme (about 1-in-20),3
+137,Q8,2,Extreme (about 1-in-20),2
+138,Q8,1,Extreme (about 1-in-20),3
+139,Q8,3,Extreme (about 1-in-20),3
+140,Q8,3,Extreme (about 1-in-20),3
+141,Q8,3,Extreme (about 1-in-20),3
+142,Q8,3,Extreme (about 1-in-20),3
+143,Q8,2,Extreme (about 1-in-20),3
+144,Q8,3,Extreme (about 1-in-20),3
+145,Q8,2,Extreme (about 1-in-20),3
+146,Q8,2,Extreme (about 1-in-20),2
+147,Q8,3,Extreme (about 1-in-20),3
+148,Q8,3,Extreme (about 1-in-20),3
+149,Q8,2,Extreme (about 1-in-20),2
+150,Q8,1,Extreme (about 1-in-20),2
+151,Q8,2,Extreme (about 1-in-20),3
+152,Q8,1,Extreme (about 1-in-20),2
+153,Q8,2,Extreme (about 1-in-20),2
+154,Q8,1,Extreme (about 1-in-20),1
+155,Q8,3,Extreme (about 1-in-20),3
+156,Q8,1,Extreme (about 1-in-20),1
+157,Q8,1,Extreme (about 1-in-20),1
+158,Q8,2,Extreme (about 1-in-20),2
+159,Q8,3,Extreme (about 1-in-20),3
+160,Q8,3,Extreme (about 1-in-20),3
+161,Q8,3,Extreme (about 1-in-20),3
+162,Q8,1,Extreme (about 1-in-20),3
+163,Q8,1,Extreme (about 1-in-20),2
+164,Q8,3,Extreme (about 1-in-20),3
+165,Q8,1,Extreme (about 1-in-20),2
+166,Q8,1,Extreme (about 1-in-20),3
+167,Q8,3,Extreme (about 1-in-20),3
+168,Q8,3,Extreme (about 1-in-20),3
+169,Q8,3,Extreme (about 1-in-20),3
+170,Q8,3,Extreme (about 1-in-20),3
+171,Q8,2,Extreme (about 1-in-20),3
+172,Q8,3,Extreme (about 1-in-20),3
+173,Q8,1,Extreme (about 1-in-20),1
+174,Q8,1,Extreme (about 1-in-20),2
+175,Q8,3,Extreme (about 1-in-20),3
+176,Q8,3,Extreme (about 1-in-20),3
+177,Q8,3,Extreme (about 1-in-20),3
+178,Q8,3,Extreme (about 1-in-20),3
+179,Q8,3,Extreme (about 1-in-20),3
+180,Q8,2,Extreme (about 1-in-20),3
+181,Q8,3,Extreme (about 1-in-20),3
+182,Q8,3,Extreme (about 1-in-20),3
+183,Q8,1,Extreme (about 1-in-20),1
+184,Q8,3,Extreme (about 1-in-20),3
+185,Q8,2,Extreme (about 1-in-20),3
+186,Q8,3,Extreme (about 1-in-20),3
+187,Q8,1,Extreme (about 1-in-20),2
+188,Q8,2,Extreme (about 1-in-20),3
+189,Q8,3,Extreme (about 1-in-20),3
+190,Q8,3,Extreme (about 1-in-20),3
+191,Q8,2,Extreme (about 1-in-20),2
+192,Q8,3,Extreme (about 1-in-20),3
+193,Q8,3,Extreme (about 1-in-20),3
+194,Q8,3,Extreme (about 1-in-20),3
+195,Q8,3,Extreme (about 1-in-20),3
+196,Q8,3,Extreme (about 1-in-20),3
+197,Q8,2,Extreme (about 1-in-20),2
+198,Q8,3,Extreme (about 1-in-20),3
+199,Q8,3,Extreme (about 1-in-20),3
+200,Q8,1,Extreme (about 1-in-20),3

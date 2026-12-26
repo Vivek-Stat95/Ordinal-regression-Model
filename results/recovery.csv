@@ -1,0 +1,9 @@
+question,K,true_mevs,est_mevs,true_a,est_a,true_b,est_b
+Q1,4,MEV_GB_Unemployment_yoy (+0.80) | MEV_US_House prices_yoy (-0.50),MEV_GB_Unemployment_yoy (+0.82) | MEV_US_House prices_yoy (-0.46),0.35,0.38759639410286423,0.25,0.224143497743832
+Q2,4,MEV_US_GDP_yoy_4QMA (-0.70) | MEV_EU_Government debt_yoy (+0.40),MEV_US_GDP_yoy_4QMA (-0.73) | MEV_EU_Government debt_yoy (+0.36),0.3,0.2625861421036277,0.3,0.27145668760235053
+Q3,4,MEV_EU_Unemployment_yoy (+0.80),MEV_EU_Unemployment_yoy (+0.74),0.4,0.5443186814603465,0.2,0.006241794283480816
+Q4,4,MEV_GB_Equity_yoy_lag_1 (-0.70) | MEV_US_Policy rate_yoy (+0.40),MEV_GB_Retail sales_yoy_4QMA (-0.40) | MEV_US_CPI_yoy (+0.27),0.25,0.24718622945957863,0.3,0.4474277310738201
+Q5,4,MEV_US_Retail sales_yoy_4QMA (-0.60) | MEV_GB_CPI_yoy (+0.40),MEV_US_Retail sales_yoy (-0.49) | MEV_US_Real income_yoy_lag_1 (-0.44),0.35,0.2945343515350524,0.25,0.34236608446162536
+Q6,3,MEV_EU_GDP_yoy (-0.80),MEV_EU_GDP_yoy (-0.60) | MEV_US_GDP_yoy_lag_1 (-0.18),0.3,0.34229546665644445,0.25,0.15778371532986762
+Q7,3,MEV_US_Unemployment_yoy_4QMA (+0.70) | MEV_EU_Exports_yoy (-0.40),MEV_US_Unemployment_yoy_4QMA (+0.69) | MEV_GB_Retail sales_yoy (-0.25),0.4,0.2845577230526558,0.2,0.3296204861198071
+Q8,3,MEV_GB_Real income_yoy_lag_1 (-0.70),MEV_GB_Real income_yoy_lag_1 (-0.62),0.3,0.3130989294721411,0.3,0.3091138802719178
