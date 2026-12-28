@@ -98,7 +98,4 @@ and `summary_by_level.csv`. `scripts/08_experiment_figures.py` draws the paper f
   portfolios with many obligors per quarter.
 * Results on simulated data do not carry over to real portfolios without testing.
 
-## Licence and citation
 
-Add a licence file of your choice before publishing. Cite the paper and the references in
-`references.md`.
