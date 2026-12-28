@@ -1,8 +1,7 @@
 # References
 
-Format: author, year, title, venue. Entries marked **checked** were matched against an
-online record while preparing this repository. All other entries come from memory.
- `references.bib` holds the same list in BibTeX.
+Format: author, year, title, venue. 
+`references.bib` holds the same list in BibTeX.
 
 ## Cited in the paper
 
@@ -16,12 +15,12 @@ online record while preparing this repository. All other entries come from memor
 
 **Credit risk, migration and the business cycle**
 
-* Vasicek, O. (2002). The distribution of loan portfolio value. *Risk* 15(12), 160–162. **checked**
+* Vasicek, O. (2002). The distribution of loan portfolio value. *Risk* 15(12), 160–162. 
 * Gordy, M. B. (2003). A risk-factor model foundation for ratings-based bank capital rules. *Journal of Financial Intermediation* 12(3), 199–232.
 * Belkin, B., Suchower, S. and Forest, L. R. (1998). A one-parameter representation of credit risk and transition matrices. *CreditMetrics Monitor*, Third Quarter. **checked** (issue and title; no page numbers given)
-* Wilson, T. C. (1998). Portfolio credit risk. *FRBNY Economic Policy Review* 4(3), 71–82. **checked** (journal, issue and title; page range from memory). Wilson's earlier two-part *Risk* articles (1997) are an alternative citation.
-* Bangia, A., Diebold, F. X., Kronimus, A., Schagen, C. and Schuermann, T. (2002). Ratings migration and the business cycle, with application to credit portfolio stress testing. *Journal of Banking & Finance* 26(2–3), 445–474. **checked**
-* Nickell, P., Perraudin, W. and Varotto, S. (2000). Stability of rating transitions. *Journal of Banking & Finance* 24(1–2), 203–227. **checked**
+* Wilson, T. C. (1998). Portfolio credit risk. *FRBNY Economic Policy Review* 4(3), 71–82. (journal, issue and title; page range from memory). Wilson's earlier two-part *Risk* articles (1997) are an alternative citation.
+* Bangia, A., Diebold, F. X., Kronimus, A., Schagen, C. and Schuermann, T. (2002). Ratings migration and the business cycle, with application to credit portfolio stress testing. *Journal of Banking & Finance* 26(2–3), 445–474. 
+* Nickell, P., Perraudin, W. and Varotto, S. (2000). Stability of rating transitions. *Journal of Banking & Finance* 24(1–2), 203–227. 
 * Basel Committee on Banking Supervision (2018). *Stress testing principles*. BCBS 450, Bank for International Settlements.
 
 **Numerical and statistical methods**
