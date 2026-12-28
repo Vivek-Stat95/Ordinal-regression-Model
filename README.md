@@ -71,15 +71,8 @@ the worst. Questions may have different numbers of categories.
 | `data/` | 10-year sample (40 quarters, 8 questions) and `ground_truth.json` |
 | `data/experiments/` | one simulated data set (seed 11) for each experiment setting |
 | `results/` | outputs of the scripts, including `monte_carlo/` |
-| `paper/` | paper source, figures and PDF (`paper/build.sh`) |
+| `paper/` | figures |
 
-## Reproduce the paper
-
-```bash
-scripts/run_all.sh                     # about 15 minutes on two cores
-scripts/run_monte_carlo.sh "101 102 103 104 105 106" /tmp/mc
-paper/build.sh                         # needs pandoc and xelatex
-```
 
 ## Robustness experiments
 
