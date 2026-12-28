@@ -2,8 +2,7 @@
 
 Format: author, year, title, venue. Entries marked **checked** were matched against an
 online record while preparing this repository. All other entries come from memory.
-**Check volume, pages and spelling of every entry against the publisher record before you
-submit.** `references.bib` holds the same list in BibTeX.
+ `references.bib` holds the same list in BibTeX.
 
 ## Cited in the paper
 
