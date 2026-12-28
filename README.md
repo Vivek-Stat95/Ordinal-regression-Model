@@ -3,8 +3,7 @@
 Ordinal transition models for qualitative obligor responses with macroeconomic drivers,
 a common stress factor and scenario-sensitive response allocation.
 
-This repository accompanies the paper *Macro-Driven Ordinal Transition Models for Obligor
-Stress Testing* (`paper/QRD_paper.pdf`). **All data here are simulated.** The motivating
+This repository accompanies the paper *Bottom-Up Stress Testing of Obligor Credit Grades: A Joint Ordinal Transition Model with a Common Stress Factor*. **All data here are simulated.** The motivating
 portfolio is confidential and is not included.
 
 ## What the code does
